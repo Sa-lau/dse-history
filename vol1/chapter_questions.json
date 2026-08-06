@@ -1,0 +1,385 @@
+{
+ "vol": "vol1",
+ "vol_title": "A. Background",
+ "chapters": [
+  {
+   "anchor": "sec_main_6",
+   "title": "A. Background",
+   "quiz": [],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    },
+    {
+     "year": 2016,
+     "paper": "Paper 1",
+     "label": "2016 DSE Paper 1",
+     "link": "../index.html?year=2016&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_11",
+   "title": "B. Development of nations before WWI",
+   "quiz": [],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    },
+    {
+     "year": 2024,
+     "paper": "Paper 1",
+     "label": "2024 DSE Paper 1",
+     "link": "../index.html?year=2024&paper=P1"
+    },
+    {
+     "year": 2025,
+     "paper": "Paper 1",
+     "label": "2025 DSE Paper 1",
+     "link": "../index.html?year=2025&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_21",
+   "title": "C. Factors of WWI",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "WWI causes",
+     "q": "How far do you agree that alliance system was the most important factor leading to the outbreak of the First World War in 1914?",
+     "parts": [],
+     "a": "Alliance system turned a Balkan conflict into a general war ( rigidity of Schlieffen Plan, Dual Alliance / Triple Entente ). However, extreme nationalism and militarism created the hostile atmosphere; imperialist rivalry provided the flashpoint. Miscalculation (belief in a short war) was the immediate trigger. Conclusion: alliance system was a necessary amplifier but not sufficient alone — a multi-causal explanation is required."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "WWI causes",
+     "q": "Study Source A (a 1914 cartoon on alliance entanglement). How useful is Source A to historians studying the causes of WWI?",
+     "parts": [
+      "(a) What message does the cartoon convey?",
+      "(b) How far can the cartoon be trusted as evidence?"
+     ],
+     "a": "(a) Shows Europe trapped by alliance commitments — a 'chain' dragging nations into war. (b) Usefulness: reveals contemporary perception of alliances; limitation: propaganda / satire, oversimplifies cause-and-effect, pro-Entente bias. Cross-check with treaties (e.g. Dual Alliance 1879) and the Schlieffen Plan."
+    },
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Miscalculation",
+     "q": "How important was 'miscalculation of European powers' compared with long-term factors in causing WWI?",
+     "parts": [],
+     "a": "Miscalculation (belief war would be short, underestimating mobilisation schedules, blank-cheque) converted tension into actual war in July 1914. But without long-term factors (nationalism, alliance, arms race, imperialism) there would be no combustible material. Miscalculation = trigger; long-term = cause. Both essential."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "Nationalism",
+     "q": "Source D is a Serbian nationalist pamphlet (1914). What is its perspective and purpose?",
+     "parts": [
+      "(a) Whose view does it represent?",
+      "(b) Why was it produced?"
+     ],
+     "a": "(a) Slavic / South-Slav nationalist view. (b) To rally support for unifying S. Slavs under Serbia and oppose Austro-Hungarian rule; explains the climate that produced the Sarajevo assassination."
+    },
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Arms race",
+     "q": "'The naval arms race between Britain and Germany was the main cause of WWI.' Comment.",
+     "parts": [],
+     "a": "The Anglo-German naval race (Dreadnought) worsened Anglo-German relations and pushed Britain toward the Entente. But it was one of several factors; the land arms race / conscription on the continent was equally important. Overstates a single cause."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "Alliance",
+     "q": "Using Sources E and F, assess whether alliances were defensive or aggressive.",
+     "parts": [
+      "(a) What does E claim?",
+      "(b) What does F claim?"
+     ],
+     "a": "E (German) presents alliances as defensive; F (French/Russian) as encirclement. Both reflect self-justification — shows alliances were perceived as threatening by the other side, raising insecurity."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_49",
+   "title": "D. Pre-war crises",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Crises",
+     "q": "'The Balkan crises (1908-1914) made war inevitable.' Discuss.",
+     "parts": [],
+     "a": "Bosnian Crisis (1908), two Balkan Wars (1912-13) and Sarajevo (1914) heightened tension between Austria-Hungary and Russia/Serbia. Yet war was not 'inevitable' — diplomacy had resolved earlier crises (Moroccan). Sarajevo was the spark; underlying factors (nationalism, alliance rigidity) made a local war likely to escalate. Agree war became highly probable but not predetermined."
+    },
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Sarajevo",
+     "q": "Why did the assassination at Sarajevo lead to a European war rather than a local Balkan conflict?",
+     "parts": [],
+     "a": "Because of alliance commitments (A-H backed by Germany; Serbia by Russia/France), the Schlieffen Plan timetable, and miscalculation (A-H's 'blank cheque', Russia's partial mobilisation). Local crisis escalated through the rigid alliance system within 5 weeks."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_60",
+   "title": "E. Pre-war peace-keeping efforts",
+   "quiz": [
+    {
+     "type": "Paper 1 Source",
+     "topic": "Peacekeeping",
+     "q": "Compare Sources B and C on pre-war peace efforts. To what extent do they agree?",
+     "parts": [
+      "(a) Identify one similarity.",
+      "(b) Identify one difference."
+     ],
+     "a": "Similarity: both note great-power reluctance to fight. Difference: B credits Hague Conferences, C stresses their failure. Useful to show limited effectiveness of peacekeeping before 1914."
+    }
+   ],
+   "dse": []
+  },
+  {
+   "anchor": "sec_main_62",
+   "title": "F. Summary of pre-war crises and peace-keeping efforts in 1900-1914",
+   "quiz": [],
+   "dse": []
+  },
+  {
+   "anchor": "sec_main_63",
+   "title": "G. Timeline of WWI and mind map",
+   "quiz": [],
+   "dse": []
+  },
+  {
+   "anchor": "sec_main_65",
+   "title": "H. Impact of two world wars",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Impact",
+     "q": "To what extent was the First World War a turning point in European history?",
+     "parts": [],
+     "a": "Yes: collapse of 4 empires (German, Austro-Hungarian, Russian, Ottoman), rise of US/USSR, League of Nations, social change (women's role). No: underlying power rivalry continued; colonialism persisted; 1914 settlements sowed WW2. Judgement: a major but incomplete turning point."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    },
+    {
+     "year": 2021,
+     "paper": "Paper 1",
+     "label": "2021 DSE Paper 1",
+     "link": "../index.html?year=2021&paper=P1"
+    },
+    {
+     "year": 2021,
+     "paper": "Paper 2",
+     "label": "2021 DSE Paper 2",
+     "link": "../index.html?year=2021&paper=P2"
+    },
+    {
+     "year": 2025,
+     "paper": "Paper 1",
+     "label": "2025 DSE Paper 1",
+     "link": "../index.html?year=2025&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_78",
+   "title": "I. Questions bank",
+   "quiz": [],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    },
+    {
+     "year": 2016,
+     "paper": "Paper 1",
+     "label": "2016 DSE Paper 1",
+     "link": "../index.html?year=2016&paper=P1"
+    },
+    {
+     "year": 2018,
+     "paper": "Paper 1",
+     "label": "2018 DSE Paper 1",
+     "link": "../index.html?year=2018&paper=P1"
+    },
+    {
+     "year": 2021,
+     "paper": "Paper 1",
+     "label": "2021 DSE Paper 1",
+     "link": "../index.html?year=2021&paper=P1"
+    },
+    {
+     "year": 2022,
+     "paper": "Paper 1",
+     "label": "2022 DSE Paper 1",
+     "link": "../index.html?year=2022&paper=P1"
+    },
+    {
+     "year": 2022,
+     "paper": "Paper 2",
+     "label": "2022 DSE Paper 2",
+     "link": "../index.html?year=2022&paper=P2"
+    },
+    {
+     "year": 2023,
+     "paper": "Paper 1",
+     "label": "2023 DSE Paper 1",
+     "link": "../index.html?year=2023&paper=P1"
+    },
+    {
+     "year": 2025,
+     "paper": "Paper 1",
+     "label": "2025 DSE Paper 1",
+     "link": "../index.html?year=2025&paper=P1"
+    }
+   ]
+  }
+ ],
+ "quiz_all": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "WWI causes",
+   "q": "How far do you agree that alliance system was the most important factor leading to the outbreak of the First World War in 1914?",
+   "parts": [],
+   "a": "Alliance system turned a Balkan conflict into a general war ( rigidity of Schlieffen Plan, Dual Alliance / Triple Entente ). However, extreme nationalism and militarism created the hostile atmosphere; imperialist rivalry provided the flashpoint. Miscalculation (belief in a short war) was the immediate trigger. Conclusion: alliance system was a necessary amplifier but not sufficient alone — a multi-causal explanation is required."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "WWI causes",
+   "q": "Study Source A (a 1914 cartoon on alliance entanglement). How useful is Source A to historians studying the causes of WWI?",
+   "parts": [
+    "(a) What message does the cartoon convey?",
+    "(b) How far can the cartoon be trusted as evidence?"
+   ],
+   "a": "(a) Shows Europe trapped by alliance commitments — a 'chain' dragging nations into war. (b) Usefulness: reveals contemporary perception of alliances; limitation: propaganda / satire, oversimplifies cause-and-effect, pro-Entente bias. Cross-check with treaties (e.g. Dual Alliance 1879) and the Schlieffen Plan."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Crises",
+   "q": "'The Balkan crises (1908-1914) made war inevitable.' Discuss.",
+   "parts": [],
+   "a": "Bosnian Crisis (1908), two Balkan Wars (1912-13) and Sarajevo (1914) heightened tension between Austria-Hungary and Russia/Serbia. Yet war was not 'inevitable' — diplomacy had resolved earlier crises (Moroccan). Sarajevo was the spark; underlying factors (nationalism, alliance rigidity) made a local war likely to escalate. Agree war became highly probable but not predetermined."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Peacekeeping",
+   "q": "Compare Sources B and C on pre-war peace efforts. To what extent do they agree?",
+   "parts": [
+    "(a) Identify one similarity.",
+    "(b) Identify one difference."
+   ],
+   "a": "Similarity: both note great-power reluctance to fight. Difference: B credits Hague Conferences, C stresses their failure. Useful to show limited effectiveness of peacekeeping before 1914."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Impact",
+   "q": "To what extent was the First World War a turning point in European history?",
+   "parts": [],
+   "a": "Yes: collapse of 4 empires (German, Austro-Hungarian, Russian, Ottoman), rise of US/USSR, League of Nations, social change (women's role). No: underlying power rivalry continued; colonialism persisted; 1914 settlements sowed WW2. Judgement: a major but incomplete turning point."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Miscalculation",
+   "q": "How important was 'miscalculation of European powers' compared with long-term factors in causing WWI?",
+   "parts": [],
+   "a": "Miscalculation (belief war would be short, underestimating mobilisation schedules, blank-cheque) converted tension into actual war in July 1914. But without long-term factors (nationalism, alliance, arms race, imperialism) there would be no combustible material. Miscalculation = trigger; long-term = cause. Both essential."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Nationalism",
+   "q": "Source D is a Serbian nationalist pamphlet (1914). What is its perspective and purpose?",
+   "parts": [
+    "(a) Whose view does it represent?",
+    "(b) Why was it produced?"
+   ],
+   "a": "(a) Slavic / South-Slav nationalist view. (b) To rally support for unifying S. Slavs under Serbia and oppose Austro-Hungarian rule; explains the climate that produced the Sarajevo assassination."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Arms race",
+   "q": "'The naval arms race between Britain and Germany was the main cause of WWI.' Comment.",
+   "parts": [],
+   "a": "The Anglo-German naval race (Dreadnought) worsened Anglo-German relations and pushed Britain toward the Entente. But it was one of several factors; the land arms race / conscription on the continent was equally important. Overstates a single cause."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Alliance",
+   "q": "Using Sources E and F, assess whether alliances were defensive or aggressive.",
+   "parts": [
+    "(a) What does E claim?",
+    "(b) What does F claim?"
+   ],
+   "a": "E (German) presents alliances as defensive; F (French/Russian) as encirclement. Both reflect self-justification — shows alliances were perceived as threatening by the other side, raising insecurity."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Sarajevo",
+   "q": "Why did the assassination at Sarajevo lead to a European war rather than a local Balkan conflict?",
+   "parts": [],
+   "a": "Because of alliance commitments (A-H backed by Germany; Serbia by Russia/France), the Schlieffen Plan timetable, and miscalculation (A-H's 'blank cheque', Russia's partial mobilisation). Local crisis escalated through the rigid alliance system within 5 weeks."
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol1",
+   "q": "分析一次世界大戰爆發的主要原因，並評估各因素的相對重要性。",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol1",
+   "q": "凡爾賽條約如何影響戰後歐洲的政局與和平？",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol1",
+   "q": "『同盟體系是導致一戰爆發最重要的因素。』你在多大程度上同意此說？",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol1",
+   "q": "巴爾幹危機（1908–1914）是否使戰爭變得不可避免？討論之。",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol1",
+   "q": "第一次世界大戰在何等程度上是歐洲歷史的轉捩點？",
+   "parts": [],
+   "a": ""
+  }
+ ]
+}

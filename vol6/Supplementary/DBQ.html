@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 6 · China — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 6 · China — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_107">DBQ Bank — China</a><ul><li><a href="#sub_dbq_107">DSE 2012 Q.3</a></li><li><a href="#sub_dbq_123">DSE 2013 Q.1</a></li><li><a href="#sub_dbq_130">DSE 2014 Q.3</a></li><li><a href="#sub_dbq_139">DSE 2015 Q.1</a></li><li><a href="#sub_dbq_145">DSE 2016 Q.3</a></li><li><a href="#sub_dbq_153">DSE 2017 Q.2</a></li><li><a href="#sub_dbq_165">DSE 2018 Q.2</a></li><li><a href="#sub_dbq_173">DSE 2020 Q.2</a></li><li><a href="#sub_dbq_181">HKDSE 2021 Q.2</a></li><li><a href="#sub_dbq_193">HKDSE 2023 Q.1</a></li><li><a href="#sub_dbq_207">HKDSE 2024 Q.1</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_107"><h2 class="bigtopic">DBQ Bank — China</h2><div class="subtopic" id="sub_dbq_107"><h3>DSE 2012 Q.3</h3></div><div class="page" id="dbq_p107"><div class="pagenum">Page 107</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2012</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>DSE Sample Paper Q.2 A. Chinese development in the 1910s: Was Sun satisfied with the development in the 1912 – 20?</th>
+    <th>P. 108</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE Practice Paper Q.2 C. Maoist Period: Impact of the Cultural Revolution</strong></td>
+    <td>P. 115</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2012 Q.3 C. Maoist Period: Impact of the Cultural Revolution</strong></td>
+    <td>P. 119</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2013 Q.1 A. Chinese development in the 1910s: Was China modernized in the period 1912 – 20?</strong></td>
+    <td>P. 123</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2014 Q.3 C. Maoist Period: Intention and impact of the 2nd Five Year Plan and Cultural Revolution</strong></td>
+    <td>P. 130</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2015 Q.1 A. Chinese development in the 1910s: Impact of the revolutions</strong></td>
+    <td>P. 139</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2016 Q.3 C. Maoist Period: Impact of the Cultural Revolution & D. Post-Mao period: Impact of the Reform and Opening-up</strong></td>
+    <td>P. 145</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2017 Q.2 C. Maoist Period: Change of China after the establishment of the PRC</strong></td>
+    <td>P. 153</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2018 Q.2 A. Chinese development in the 1910s: Impact of the Ling Qing reform and revolution.</strong></td>
+    <td>P. 165</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2020 Q.2 A. China before 1945: Impact of Japan to China in 1900 – 45</strong></td>
+    <td>P. 173</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2021 Q.2 D. Post-Mao Period: Success of the Reform and Opening-up</strong></td>
+    <td>P. 181</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2023 Q.1 A. Chinese development in the 1900 – 1910s</strong></td>
+    <td>P. 193</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2024 Q.1 B. Rule of Nanjing government in the period 1927 - 37</strong></td>
+    <td>P. 207</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p108"><div class="pagenum">Page 108</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Study Sources B, C and D. SOURCE B The following passage is adapted from ‘The True Solution of Chinese Question’, written by Sun Yat-sen (Sun Yizian) in 1904. Now it is evident that a new, enlightened and progressive government must be substituted for the old one. Carefully thought-out plans have long been drawn up for the transformation of this out-of-date Manchu monarchy into a Republic of China. The general masses of the people are also ready to accept a new order and are longing for a change for the better so as to uplift them from their present deplorable condition of life. China is now on the eve of a great national movement. A new era would dawn on our beautiful country. SOURCE C The following passage is adapted from ‘Lessons Learnt from the Past Five Years’, written by Liang Qichao in 1916 after Yuan Shikai’s death.</p>
+<h4 class="sec-header">I have been pondering the purpose of setting up the Republic, which took place five</h4>
+<p class="prose">years ago. This change in the form of government was originally meant to remedy the political ills of the time. However, in the past five years, the form of government was altered and became unstable. This is because none of the political ills have been eliminated, and many have been worsened. Indeed, nothing of what happened in these years lives up to our expectations. Any obsession with the idea of restoring the past has no place in today’s world. Let’s look at what Yuan Shikai did after 1914. He resorted to every conceivable means to promote old ideas and institutions. Apart from restoring the monarchy, what did he bring about? DSE Sample Paper Q.2</p></div></div><div class="page" id="dbq_p109"><div class="pagenum">Page 109</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE D The following cartoon is taken from a Shanghai magazine in 1918. The magazine was published by a group of intellectuals.</p></div><div class="figure"><img src="../images/dbq_p109_1014.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p110"><div class="pagenum">Page 110</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>4</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) According to Source B, what was the ‘true solution of the Chinese question’? (2 marks) (b) Discuss the limitations of Source B in reflecting Sun Yat-sen’s revolutionary ideas in the first decade of the 20th century.                               (4 marks) (c) What can you infer from Source D about the purpose of the cartoon? Explain your answer.                                                       (3 marks) (d) Do you think that Sun Yat-sen would have been satisfied with the development of China in the period 1912-20? Explain your answer with reference to Sources C and D, and using your own knowledge.                                   (8 marks)</p></div></div><div class="page" id="dbq_p111"><div class="pagenum">Page 111</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(2 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>According to Source B, the ‘true solution of the Chinese question’ means that overthrowing the Qing government and establishing the Republic of China.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>Sun Yat-sen directly indicated that ‘transformation of this out-of-date Manchu monarchy into the Republic of China.’ It shows that establishing the Republic of China was the key to solve the Chinese problem.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Discuss the limitations of Source B in reflecting Sun Yat-sen’s revolutionary ideas in the first decade of the 20th century. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ideas in the first decade of the 20th century. (4 marks)</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. First Limitation</strong></td>
+    <td></td>
+    <td></td>
+    <td>The first limitation of Source B is that it did not explain detailed content of ‘principle of democracy’ (民權主義). The Source only indicates ‘transformation of this out-of-date manchu monarchy into a Republic of China’. // However, it did not elaborate the detailed content of the ‘idea of democracy’. For exmaple, Sun Yat-sen suggested that a constitutional government with five Yuans - Legislative Yuan (立法院), the Executive Yuan (行政院), Judicial Yuan (司法院), Examination Yuan (考試院) and Control Yuan (監察院) should be estalished to realize separation of powers.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second Limitation</strong></td>
+    <td></td>
+    <td></td>
+    <td>The second limitation of Source B is that it did not mention anything about ‘principle of people’s livelihood’. Sun Yat-sen proposed suggested to promote the industrial development and equalize the land ownership to the people to allieviate the economic disparity.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p112"><div class="pagenum">Page 112</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your answer. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Purpose</strong></td>
+    <td></td>
+    <td>The purpose is to criticize the warlords of worsening the livelihood of the Chinese and trigger the people’s anti-warlords sentiment.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. First clue + explain</th>
+    <th>Firstly, the cartoon mentions, ‘Who says the Chinese people can still enjoy freedom and happiness?’ This is a rhetorical question and reflects that the people did not enjoy freedom and the livelihood was poor. Therefore, the cartoonists aimed to criticize the warlords that caused the poor livelihood of the people and trigger their i-warlords sentiment.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second clue + explain</strong></td>
+    <td>Secondly, the Chinese was chained by warlords and bear many heavy burdens such as ‘foreign debt’ and ‘government bond’. Chinese people looked very painful. It shows that the financial burden of the people was very serious. The livelihood of Chinese was also very poor. Therefore, the cartoonist aimed to criticize the warlords that caused the poor livelihood of the people and trigger their i-warlords sentiment.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>*1 clue is enough for 3 marks question</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p113"><div class="pagenum">Page 113</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Sources C and D, and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>think that Sun Yat-sen (SYS) would not have been satisfied. According to Source C, Liang Qichao indicated that ‘the form of government was altered and ecame unstable because none of political ills have been eliminated’ and after 1914 ‘apart from estoring the monarchy, what did he bring about?’. It reflects that Yuan failed to solve the olitical issues and even attempted to restore monarchy, which set back the political evelopment. Therefore, it could not fulfil the ‘principle of democracy’ and Sun would not atisfy. According to Source D, the livelihood of Chinese people was still very poor in 1918 under the ule of warlords. They bear many taxes for the government such as “foreign debt”, “government onds” and different taxes. Therefore, they could not enjoy a prosperous livelihood. Moreover, he cartoon states that “Who says the Chinese people can still enjoy freedom and happiness?”. It eflects that the people did not enjoy freedom and happiness. Therefore, ‘principle of the people’s livelihood’ could not be fulfilled and Sun would not satisfy. From my own knowledge, the Chinese government failed to protect the Chinese sovereignty nd independence in 1910s. For example, Yuan Shikai accepted the ‘Twenty-one Demands’ to ransfer the rights of Shandong to Japan. It further harmed the China’s sovereignty. Therefore, he ‘principle of nationalism’ could not be fulfilled and Sun would not satisfy. From my own knowledge, China moved to the Warlordism in 1916. The political situation ecame unstable and civil wars became very frequent. Moreover, the Beiyang government set ack democratic development. For example, it organized the ‘Anfu Club’ (安福俱樂部) to ontrol the parliament, which made the Beiyang government easily pass the resolutions. It even aused the Constitutional Protection Movement. Therefore, the development could not fulfil he ‘principle of democracy’ and Sun would not satisfy. From my own knowledge, the Chinese economic development was very backward in 1912 – 0. 80% of Chinese still engaged in agriculture. Industrialization was limited. Moreover, civil wars became very frequent, which hindered economic and industrial development. Therefore, he development could not fulfil the ‘principle of people’s livelihood’ and Sun would not atisfy.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p114"><div class="pagenum">Page 114</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking scheme:</p></div><div class="figure"><img src="../images/dbq_p114_1056.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p115"><div class="pagenum">Page 115</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE C The following are the lyrics of a song entitled ‘The Battle Song of the Red Guards’. Which was written in the early stage of the Cultural Revolution (1966-76). We are Chairman Mao’s Red Guards. We steel our red hearts in great winds and waves. We arm ourselves with Mao Zedong’s thought. Dare to sweep away all pests that threaten. We are Chairman Mao’s Red Guards, Absolutely firm in our proletarian stand, Marching on the revolutionary road of our forbears, We shoulder the heavy task of our age. We are Chairman Mao’s Red Guards, Vanguards of the cultural revolution We unite with the masses and together plunge into the battle, To wipe out all the rightists. Dare to criticize and repudiate, dare to struggle, Revolutionary rebellion will never stop. We will smash the old world, And keep our revolutionary state red for ten thousand generations! (a) Infer from Source C two characteristics of the Red Guards. Support your answer with relevant clues from Source C.                                 (4 marks) (b) Do you agree that the Cultural Revolution was harmful to China’s modernization? Explain your answer with reference to Source C and using your own knowledge. (6 marks) DSE Practice Paper Q.2</p></div></div><div class="page" id="dbq_p116"><div class="pagenum">Page 116</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>answer with relevant clues from Source C. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. First cha. And explain</strong></td>
+    <td></td>
+    <td>Firstly, they were loyal to Mao. From Source C, they mentioned that ‘We are chairman Mao’s Red Guards’ and ‘we arm ourselves with the Mao’s thoughts.’ It reflects that they blindly followed Mao’s orders and did not have independent thinking.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second cha. And explain</strong></td>
+    <td></td>
+    <td>Secondly, they were violent. From Source C, they mentioned they would ‘dare to sweep away all pests that threaten them’ and ‘rebellion will never stop’. It reflects that they were violent to struggle against other Chinese and capitalist roaders.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p117"><div class="pagenum">Page 117</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>own knowledge. (6 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree that the Cultural Revolution was harmful to China’s modernization. Ideologically, modernization means that the people have critical, independent and diversified thinking. // From source C, the Red Guard mentioned that ‘we are chairman Mao’s Red Guards’ and ‘we arm ourselves with the Mao’s thoughts.’ It reflects that they blindly followed Mao’s order and did not have critical and independent thinking. Therefore, it was harmful to China’s modernization. Culturally, cultural modernization means that the country has diversified culture and respect different cultures. // From Source C, the Red Guard said they would ‘smash the old world’. It reflects that the Cultural Revolution destroyed the traditional Chinese culture. Therefore, it was harmful to diversified culture and cultural modernization. Socially, social modernization means that the society was united and stable. From Source C, the Red Guard ‘dare to sweep away all pests that threaten them’ and ‘rebellion will never stop’. It reflects that the Red Guard struggled against the Chinese who had opposite opinion on Mao’s thought. It caused chaotic society, which was harmful to the social modernization. Economically, economic modernization means that a country’s industrialization was mature and economic development was prosperous. However, from my own knowledge, production of many factories and villages ceased in the early stage of the Cultural Revolution. For example, industrial output of 1967 decreased by 15% compared to 1966. Therefore, it was harmful to industrialization and economic modernization. Diplomatically, diplomatic modernization means establishing an equal and diversified diplomacy with other countries. However, from my own knowledge, the Red Guard were anti-West and anti-Capitalism. They destroyed the consulate, which harmed diplomacy with other countries. Therefore, it was harmful to diplomatic modernization.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p118"><div class="pagenum">Page 118</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p118_1094.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p119"><div class="pagenum">Page 119</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2012</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE E The following poster was published in China in 1967. The people wore arm bands with Chinese characters meaning ‘Reg Guard’ or ‘rebel faction’; some of them held in their hands Selected Works of Mao Zedong. The two-headed beast under the foot of the man in the foreground is meant to represent Liu Shaoqi and Deng Xiaoping. (a) Infer the purpose of the poster. Explain your answer with reference to Source E. (4 marks) (b) With reference to Source E and using your own knowledge, discuss the short-term and long-term impact of the Cultural Revolution on China.              (6 marks) DSE 2012 Q.3</p></div><div class="figure"><img src="../images/dbq_p119_1104.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p120"><div class="pagenum">Page 120</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>E. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Purpose</strong></td>
+    <td></td>
+    <td>The purpose is to mobilize the Chinese to struggle against the capitalist roaders.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>1. First clue + explain</th>
+    <th>Firstly, a Red Guard had his feet on Liu Shaoqi and Deng Xiaoping and wanted to destroy them with a hammer. Since Liu and Deng were regarded as capitalist roaders and revisionists in the Cultural Revolution, the poster aimed to mobilize the people to fight against them like what the Red Guards did in the poster.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Second clue + explain</th>
+    <th>Secondly, the crowd who held in hands ‘Selected Works of Mao Zedong’ at the back was supporting the Red Guards. It shows that the poster aimed to mobilize more people to follow the order of Mao and support the action of Red Guards to struggle against the capitalist roaders.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p121"><div class="pagenum">Page 121</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) in the early stage of the Cultural Revolution. Long-term impact of Cultural Revolution Moreover, the Cultural Revolution caused the below long-term impacts. From source E, ideologically, most of the Chinese held the book ‘Selected Works of Mao Zedong’. It reflects that most of Chinese and the Red Guards blindly followed the idea and order of Mao and did not have independent thinking, which brought long-term harms to China. From my own knowledge, culturally, the Red Guards initiated the campaign to Destroy the Four Olds and Cultivate the Four News (破四舊立四新). The traditional Chinese culture was destroyed. It significantly harmed the cultural preservation and traditional Chinese culture in long-run. From my own knowledge, educationally, all schools and recruitment of universities were suspended in the early stage of the Cultural Revolution. Many students were mobilized to be the Red Guards. They lost the study opportunity. Therefore, it hindered the educational development for almost 10 years and caused loss of talents in long run.</p></div></div><div class="page" id="dbq_p122"><div class="pagenum">Page 122</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p122_1130.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_123"><h3>DSE 2013 Q.1</h3></div><div class="page" id="dbq_p123"><div class="pagenum">Page 123</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2013</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Study Sources A and B. SOURCE A The following extract is adapted from a speech made by Sun Yat-sen (Sun Yixian) to members of the Tongmenghui on 1 April 1912, immediately after he stepped down from the position of Provisional President of the Republic of China. Today, I resign from the post of Provisional President. Resigning is not leaving matters unattended to. After resigning, there are still matters more important than politics to attend to…Eight to nine years ago, the Tongmenghui formulated three major principles: 1. The Principle of Nationalism; 2. The Principle of Democracy; and 3. The Principle of People’s Livelihood. Today, the Manchu Qing emperor abdicates, and the Republic of China is established. Therefore, the two Principles of Nationalism and Democracy have both been achieved; only the Principle of People’s Livelihood is yet to be dealt with. From now on, this Principle is what we should strive for…Some people in the Tongmenghui have said that both nationalist and political revolutions are rather easy to achieve, but social revolution is the most difficult. This is because nationalist revolution can be achieved simply by removing an alien race, and political revolution can be achieved simply by reforming institutions. But as far as social revolution is concerned, people have to be the highest standard before they can carry it out. DSE 2013 Q.1</p></div></div><div class="page" id="dbq_p124"><div class="pagenum">Page 124</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE B The following extract is adapted from a telegram sent by a leader of a political campaign that was widespread in China in 1915. Four years have passed since our nation founded a republic. Although the people’s feelings are positive and the form of government is still new, Yuan Shikai attempts to make himself monarch due to his ambitions. As the evil chief culprit, he fools the entire nation in the palm of his hand. Being deceitful and dishonest, he hurts people within and without the country. Worse still, despite warnings from the five powers which suggest a generally dangerous situation; yet Yuan still rudely brushes the warnings aside and actively pushes forward his attempt, for which he is willing to sacrifice four hundred million people and pay the price of the entire nation’s territory. China never has such an evil person over the ages, and it has never experienced such a disaster. (a) According to Source A, were the Three People’s Principles achieved? Explain your answer with reference to Source A.                                 (2 marks) (b) What was the attitude of the author of Source B towards Yuan Shikai? Explain your answer with reference to the language and arguments used in Source B. (4 marks) (c) To what extent could China be regarded as a modernized country in the period 1912-20? Explain your answer with reference to Sources A and B, and using your own knowledge.                                                (7 marks)</p></div></div><div class="page" id="dbq_p125"><div class="pagenum">Page 125</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your answer with reference to Source A. (2 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td></td>
+    <td>According to Source A, only the Principles of Nationalism and Democracy were achieved. The principle of People’s Livelihood was not achieved.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Clue + explain</th>
+    <th></th>
+    <th>He mentioned directly that the Principles of Nationalism and Democracy have both been achieved but the principle of People’s Livelihood was not achieved because the former two principals were simpler and easier to achieve but the principle of People’s Livelihood had to take more time.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What was the attitude of the author of Source B towards Yuan Shikai? Explain your answer with reference to the language and arguments used in Source B. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Source B. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Attitude</strong></td>
+    <td></td>
+    <td>The author was hateful, critical and negative towards Yuan Shikai.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Language</strong></td>
+    <td></td>
+    <td>For language, he used negative wordings to describe Yuan Shikai such as ‘evil’, ‘deceitful’ and ‘dishonest’. It reflects that Yuan Shikai was not a good person and would bring negative impact to China and Chinese people. Therefore, he was hateful.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Argument</strong></td>
+    <td></td>
+    <td>For argument, the author suggested that Yuan Shikai ignored ‘warns from five powers’ to ‘make himself monarch’. His attempt would ‘sacrifice four hundred million people and pay the price of the entire nation’s territory.’ It shows that the Yuan’s restoration of monarch would harm the interest of Chinese and China. Therefore, he criticized Yuan of being selfish to pursuit his personal ambition and harm Chinese interest.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p126"><div class="pagenum">Page 126</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent I think that China could be regarded as a modernized country in the period 1912-20. A) Modernized I would explain why China was modernized below first. From Source A, Sun said ‘the two Principles of Nationalism and Democracy have both been achieved’ and ‘the Manchu Qing emperor abdicates, and the Republic of China is established.’ It reflects that China successfully established a Republican system and promoted political modernization. From my own knowledge, socially, the Republic of China created a more civilized society and wiped out the dispirited social manner. For example, men did not need to keep a queue (留辮) and foot-binding was banned. It also paved the way to the New Cultural Movement in the 1910s. Therefore, the government successfully created a more civilized and open-minded society, which promoted social modernization. B) NOT Modernized However, China did not achieve modernization in below aspects. From Source A, it stated that ‘only the Principles of People’s Livelihood is yet to be dealt with.’ It reflects that the people’s livelihood was still very poor, and the equalization of land was not yet achieved. Therefore, China did not achieve social modernization. From Source B, Yuan Shakai attempted to ‘make himself monarchy’ due to his ambitions. It shows that he attempted to restore monarchy, which destroyed the Republican system and set back the political development. Therefore, China did not achieve modernization politically. From my own knowledge, China did not achieve modernization. Economic development slowed down and the construction was destroyed due to civil wars of warlords in Warlordism after 1916. Moreover, the warlords imposed heavy taxation on the people. The people’s livelihood was still very poor. Therefore, China did not realize economic and social modernization. From my own knowledge, China still faced the foreign threat in this period. For example, Chain was forced by Japan to sign the 21 demands in 1915. Moreover, the foreign powers agreed to transfer the interest of Shandong to Japan in the Paris Peace Conference in 1919. It shows that China did not have equal diplomacy with other countries. Therefore, China was not modernized diplomatically.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p127"><div class="pagenum">Page 127</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p127_1172.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p128"><div class="pagenum">Page 128</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample: 12/13</p></div><div class="figure"><img src="../images/dbq_p128_1182.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p128_1183.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p129"><div class="pagenum">Page 129</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p129_1193.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_130"><h3>DSE 2014 Q.3</h3></div><div class="page" id="dbq_p130"><div class="pagenum">Page 130</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2014</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Source G The following table shows that growth rates in percentage (%) of some economic sectors of the People’s Republic of China in the period 1953-75.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>National income</strong></td>
+    <td>Agriculture Industry Commerce</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1953-57 (First Five Year Plan)</strong></td>
+    <td>8.9 3.7 19.6 8.0</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1958-62 (Second Five Year Plan)</strong></td>
+    <td>-3.1 -5.8 1.8 -4.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1963-65 (Readjustment)</strong></td>
+    <td>14.7 11.5 21.4 2.9</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1966-70 (Third Five Year Plan)</strong></td>
+    <td>8.3 3.0 12.3 9.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1971-75 (Fourth Five Year Plan)</strong></td>
+    <td>5.5 3.5 8.3 2.1</td>
+  </tr>
+</table></div><div class="figure"><img src="../images/dbq_p130_1203.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p131"><div class="pagenum">Page 131</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) Identify one view regarding the People’s Commune, as portrayed in Source F. Explain your answer with reference to Source F.                      (3 marks) (b) Describe two trends in China’s economic development in the period 1953-75 as shown in Source G.                                             (4 marks) (c) ‘Both the Great Leap Forward Movement and the Cultural Revolution had good intention but yielded bad results.’ Do you agree? Explain your answer with reference to Sources F and G, and using your own knowledge.                   (7 marks)</p></div></div><div class="page" id="dbq_p132"><div class="pagenum">Page 132</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source F. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>View</strong></td>
+    <td></td>
+    <td>The cartoonist thinks that the People’s Commune could bring economic prosperity to China.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Clues + explanation</th>
+    <th></th>
+    <th>From Source F, there are many symbols above the People’s Commune representing prosperity such as a large boat, firework and vegetables, which implies that the People’s Commune could improve people’s livelihood and bring prosperity to China. Moreover, the People were holding the People’s Commune on the dragon. Dragon implied prosperity and success in Chinese meaning. It shows the People’s Commune could bring prosperity to China and improve people’s livelihood.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Describe two trends in China’s economic development in the period 1953-75 as shown in Source G. (4 marks) First The first trend is that the industrial development continuously Trend expanded in the period 1953-75. 前 In 1953 – 57, industry recorded 19.6% growth. // 中 In 1963 – 65, industry recorded 21.4% growth. // 後 In 1971 – 75, industry recorded 8.3% growth. Even if national income recorded 3.1% negative growth in 1958 – 62, industry also recorded 1.8% growth. It shows that industrial development continuously expanded. Second The second trend is that the growth rate of agriculture and Trend commerce were much lower than industry. For example, 前 in period of 1953-57, growth rate of industry is 19.6% while agriculture and commerce are 3.7% and 8% respectively. // 中 In period of 1963-65, growth rate of industry is 21.4% while agriculture and commerce are 11.5% and 2.9% respectively. // 後 Moreover, in the period of 1971 – 75, growth rate of industry is 8.3% while agriculture and commerce are 3.5% and 2.1% respectively. It shows that the growth rate of industry is higher than agriculture and commerce.</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Second Trend</strong></td>
+    <td>The second trend is that the growth rate of agriculture and commerce were much lower than industry. For example, 前 in period of 1953-57, growth rate of industry is 19.6% while agriculture and commerce are 3.7% and 8% respectively. // 中 In period of 1963-65, growth rate of industry is 21.4% while agriculture and commerce are 11.5% and 2.9% respectively. // 後 Moreover, in the period of 1971 – 75, growth rate of industry is 8.3% while agriculture and commerce are 3.5% and 2.1% respectively. It shows that the growth rate of industry is higher than agriculture and commerce.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>First Trend</th>
+    <th>The first trend is that the industrial development continuously expanded in the period 1953-75. 前 In 1953 – 57, industry recorded 19.6% growth. // 中 In 1963 – 65, industry recorded 21.4% growth. // 後 In 1971 – 75, industry recorded 8.3% growth. Even if national income recorded 3.1% negative growth in 1958 – 62, industry also recorded 1.8% growth. It shows that industrial development continuously expanded.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p133"><div class="pagenum">Page 133</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Sources F and G, and using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. Subject A: Great Leap Forward Movement I will discuss the Great Leap Forward Movement first. From Source F, there were many prosperous goods and food in the big basket. It shows that the aim of the Great Leap Movement was to bring prosperity to China and improve the people’s livelihood. Therefore, it had good intension. However, it had bad results. From Source G, during the period of 1958-62, national income dropped by 3.1%. Agriculture and commerce also dropped by 5.8% and 4.3% respectively. Industry growth rate also dropped a lot from 19.6% in 1953-57 to 1.8% in 1958-62. The economic statistics were much lower than the last period. Therefore, it brought negative impact to economic development. Moreover, from my own knowledge, agricultural production dropped drastically and most of the backyard iron and steel were low-quality and could not be used. It also caused the Three Years of Great Chinese Famine in 1959-61. It is estimated that about 15 to 40 million people were dead due to famine. It reflects that the Great Leap Forward Movement yielded a bad result. Subject B: Cultural Revolution After that, I will discuss the Cultural Revolution. From my own knowledge, Mao thought that revisionism and capitalism were harmful to the socialist construction of China. To prevent China from going back to capitalism, he initiated the Cultural Revolution to mobilize the Red Guards to struggle against the capitalist roaders. Therefore, the intention was good. However, it had bad results. From Source G, national income’s growth rate is only 8.3% and 5.5% in the period 1966-70 and 1971-75 respectively. It was much lower than the 14.7% growth of the last period (Readjustment period, 1963-65). The growth rates of agriculture, commerce and industry were lower than the Readjustment (1963-65). Therefore, it slowed down the economic development and brought negative impact to Chinese economic development. From my own knowledge, the Cultural Revolution caused political struggle and instability. It greatly disrupted the operation of the government and caused a stage of anarchy. Many people were struggled without legal trial. It also caused the Three Beliefs Crises. Therefore, it yielded a bad result. From my own knowledge, all schools and recruitment of universities were suspended in the early stage of the Cultural Revolution. Many students were mobilized to be the Red Guard and lost a study opportunity. Therefore, it caused the loss of talents and hindered the educational development.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p134"><div class="pagenum">Page 134</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p134_1237.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p135"><div class="pagenum">Page 135</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample: 12/14</p></div><div class="figure"><img src="../images/dbq_p135_1251.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p135_1252.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p136"><div class="pagenum">Page 136</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p136_1262.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p137"><div class="pagenum">Page 137</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p137_1272.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p138"><div class="pagenum">Page 138</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p138_1282.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_139"><h3>DSE 2015 Q.1</h3></div><div class="page" id="dbq_p139"><div class="pagenum">Page 139</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2015</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE A The following is adapted from a letter by Kang Youwei to Chinese merchants in the USA in 1902. The method of government that has enabled countries in Europe and America to become strong and their people to achieve self-rule is, in the final analysis, to adopt constitutions and define the power of the rulers and the people. That is indeed the ultimate method of government…As far as revolution is concerned, it is not a lucky or good thing for a country. Due to the vastness of China and its huge population, different provinces and countries have their own dialects incomprehensible to one another. People harbour selfish interest and care for their own native regions only. Before revolution achieves its aims, different provinces and countries will definitely become independent, compete with and attack one another. They will have their own leaders, annex one another, and slaughter one another. Blood will be shed and flow like rivers and many people will die like flies. What happened during the last years of the Qin, Sui, Tang and Yuan dynasties will definitely be seen again in our present time. Moreover, the power of guns and canons is unlike that of swords and spears in ancient times they will cause death to half of our four hundred million compatriots. DSE 2015 Q.1</p></div></div><div class="page" id="dbq_p140"><div class="pagenum">Page 140</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE B The following is adapted from a booklet by Zou Rong, a revolutionary in the late Qing, published in 1903. We must eliminate absolutism and slavery, which have lasted several thousand years, exterminate five million hairy and horned Manchu people, and redress the 260-year-long disgrace and humiliation of cruel torture, so as to turn China into a clean land and all descendants of Emperor Huang into George Washington…Alas! Our China today cannot afford not to have revolution. For our China today to break away from Manchu rule, we cannot do without revolution. For our China to become independent, we cannot do without revolution. For our China to gain equal status with powers in the world, we cannot do without revolution. For our China to survive in the new world of the 20th century, we cannot do without revolution. For our China to become a famous country in the world and become its master, we cannot do without revolution…Revolution is the common truth of the world. Revolution is essential in a transitory era of fighting for survival. Revolution follows the mandate of heaven and complies with the wishes of the people. Revolution eliminates corruption and preserves goodness. Revolution is a progress from being barbarous to being civilized. Revolution is removing slavery and making oneself one’s own master. … Revolutions can be barbarous or civilized. Barbarous revolutions destroy and bring no construction. They are cruel and despotic, capable of bringing about an era of terror, like the Boxers in 1900, and more disasters and chaos to the people. Civilized revolutions destroy, but bring construction. They destroy to construct. They bring a better life to the people by struggling for all people’s rights of freedom, equality, independence and autonomy. The revolution that we are now staging is one that destroys to construct.</p></div></div><div class="page" id="dbq_p141"><div class="pagenum">Page 141</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) According to Kang Youwei, what made the Western countries strong? Support your answer with one relevant clue from Source A.                    (2 marks) (b) With reference to Sources A and B, compare the views of Kang Youwei and Zou Rong regarding the prospect of revolution in China.                    (4 marks) (c) ‘Revolutions are violent, but they can be an effective means of strengthening China.’ Do you agree? Explain your answer with reference to Sources A and B and using your own knowledge. Limit your discussion up to the 1910s.        (8 marks)</p></div></div><div class="page" id="dbq_p142"><div class="pagenum">Page 142</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Answer</th>
+    <th>Constitutions and the system to define clearly the power of government and people made Western countries strong.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>According to Kang Youwei, he suggested that “to adopt constitutions and define the power of the rulers and the people”. It reflects that constitution made western countries to become strong.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) With reference to Sources A and B, compare the views of Kang Youwei and Zou Rong regarding the prospect of revolution in China. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Similar view + clue + explain</strong></td>
+    <td>For similarity, both of them think that revolution was violent. Kang Youwei said that ‘blood will be shed and flow like rivers and many people will tie like flies’ and cause death to half of our four hundred million compatriots.’ Oppositely, Zou Rong said that revolution would ‘bring destroy’ to China. It shows that both think revolution would cause serious causalities and destruction to China. Therefore, they think that revolution was violent.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Different view + clue + explain</strong></td>
+    <td>For difference, they had different views on the effectiveness of the revolution. Kang Youwei said that ‘before revolution achieves its aims, different provinces and countries will definitely become independent, compete with and attack one another.’ It shows that revolution would cause the disintegration of China and fail to strengthen China. However, Zou Rong said that ‘for our China to gain equal status with powers in the world, we cannot do without revolution.’ It shows that he thinks that revolution could strengthen China to keep pace with other powers.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p143"><div class="pagenum">Page 143</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>the 1910s. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree that revolutions are violent. However, I don’t agree that it could strengthen China. Subject A: Revolutions are violent I would discuss why revolution was violent. According to Source A, Kang Youwei thinks that ‘blood will be shed and flow like rivers and many people will tie like flies’ and ‘cause death to half of our four hundred million compatriots’ after outbreak of revolution It reflects that revolution would cause serious causalities and was violent. According to Source B, Zou Rong said that no matter ‘barbarous’ or ‘civilized’ revolutions, both of them would ‘destroy’. It reflects that revolutions would cause serious destruction to China. Therefore, it was violent. From my own knowledge, the 1911 Revolution was an armed uprising. Many revolutionaries were dead in the uprisings such as the 72 martyrs of Huanghuagang. Therefore, it shows that the revolution was violent. Subject B: Revolutions can strengthen China However, I don’t agree that revolution could strengthen China. From Source B, Zou Rong said that revolution was the only way to ‘eliminate absolutism and slavery’, ‘become independent’ and ‘gained equal status with powers.’ It shows that he thought that revolution could abolish the Chinese undesirable traditions and strengthen China. However, revolution could not strengthen China in the following aspects. From Source A, Kang Youwei said that ‘before revolution achieves its aims, different provinces and countries will definitely become independent, compete with and attack one another.’ It shows that revolution would cause the disintegration of China and fail to strengthen China. From my own knowledge, China signed the 21 demands with Japan in 1915 to transfer the right of Shandong to Japan. The powers also agreed the transfer in the Paris Peace Conference in 1919. It shows that China still faced the foreign threat after the 1911 Revolution. Therefore, revolutions could not strengthen China.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p144"><div class="pagenum">Page 144</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) From my own knowledge, revolution caused the Warlordism after Yuan was dead in 1916. It caused long-lasting political chaos in China. Moreover, the warlords fought against each other and imposed heavy taxation on the people to afford the military expenses. Therefore, the people’s livelihood was very poor. Revolutions could not strengthen China. Marking:</p></div><div class="figure"><img src="../images/dbq_p144_1332.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_145"><h3>DSE 2016 Q.3</h3></div><div class="page" id="dbq_p145"><div class="pagenum">Page 145</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2016</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE E The following is adapted from the memoir of a senior Chinese staff member of a large foreign firm in Shanghai, which tells the story about her and a Red Guard in the early phase of the Cultural Revolution.</p>
+<h4 class="sec-header">I sat down by the kitchen table, and the book placed coffee, toast, butter and a jar of</h4>
+<p class="prose">jam in front of me.</p>
+<h4 class="sec-header">A girl Red Guard came into the kitchen and sat down on the other side of the table.</h4>
+<p class="prose">After I had drunk the coffee and put the cup down, she picked it up. There was still some coffee in it. She put the cup to her nose and sniffed. Making a face of distaste, she asked me, ‘What is this?’ ‘It’s coffee,’ I said. ‘What is coffee? Is it foreign food?’ She put the cup down loudly. ‘I suppose you could call it foreign food.’ I picked up a slice of toast and started to butter it. She looked at the butter and picked up the jar of jam with its label in English. Then she leaned forward in her seat and stared at me angrily. ‘Why do you have to drink a foreign beverage? Why do you have so many foreign books? Why are you so foreign altogether? In every room in this house there are imported things, but there is not a single portrait of our beloved Great Leader. We have been to many homes of the capitalist class. Your house is the worst of all, the most reactionary of all. Are you a Chinese or are you a foreigner?’ DSE 2016 Q.3</p></div></div><div class="page" id="dbq_p146"><div class="pagenum">Page 146</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1990</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE F The following are two newspaper reports in 1990 about the opening of China’s first McDonald’s restaurant in Shenzhen. Shenzhen Special Zone Daily is an official newspaper run by the Shenzhen Party Committee of the Communist Party of China. ‘McDonald’s Opens in Shenzhen’ The first McDonald’s in China officially opened yesterday morning in Xihuagong, Guanghualou, Jiefang Road, Shenzhen. The 500-seat McDonald’s, an investment of 40 million Hong Kong dollars, is a wholly-owned subsidiary of McDonald’s Restaurants (Hong Kong) Limited. Its food and quality are the same as McDonald’s in other parts of the world, including various kinds of hamburgers that fill nostrils with meat aroma, hot and crispy French fries, icy and smooth milk shakes and sundaes, etc. Li Guangzhen, Shenzhen’s Deputy Mayor, attended McDonald’s opening ceremony and congratulated McDonald’s on behalf of the city government. Other attendants of the ceremony included Wu Xiaolan, Deputy Team Leader of the Preparatory Team of the Municipal People’s Congress, representatives of the US McDonald’s and the McDonald’s Restaurants (Hong Kong) Limited, heads of relevant divisions of the city government, as well as various Chinese and foreign guests. (Shenzhen Special Zone Daily, 9 October 1990) Shenzhen residents already knew about McDonald’s. Its opening yesterday attracted many of them to visit and try out new things, resulting in congestions in nearby roads. Within the first three hours of its opening, the eager Shenzhen customers had already eaten up foods that McDonald’s had prepared for a week’s consumption, and so its staff had to urgently transport supplies form Hong Kong. (Wen Wei Po, Hong Kong, 9 October 1990) (a) Infer one characteristic of the Red Guard in the Cultural Revolution. Support your answer with one clue from Source E.                               (2 marks) (b) What can you conclude from Source F about the Shenzhen government’s attitude towards the entry of McDonald’s into China? Explain your answer with reference to Source F.                                                     (3 marks) (c) Do you agree that the Reform and Opening-up policy of China after 1978 transformed China? Explain your answer with reference to Sources E and F and using your knowledge of China’s development up to 2000.                   (8 marks)</p></div></div><div class="page" id="dbq_p147"><div class="pagenum">Page 147</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Support your answer with one clue from Source E. (2 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Cha</strong></td>
+    <td></td>
+    <td>The characteristic is that the Red Guard was anti-West.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>In Source E, the senior staff said the Red Guard was so angry when he saw that he was drinking a coffee. She also asked ‘Why do you have to drink a foreign beverage? Why do you have so many foreign books? Why are you so foreign altogether?’ It shows that the Red Guard was angry with the Chinese who bought the foreign goods. Therefore, they were anti-West.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>OR</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Cha</strong></td>
+    <td>The characteristic was personality cult of Mao.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td>The Red Guard in Source E said ‘there is not a single portrait of our beloved Great Leader’. It shows that she thought that every Chinese family should have a single portrait of Mao. Therefore, the characteristic is personality cult of Mao</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What can you conclude from Source F about the Shenzhen government’s attitude towards the entry of McDonald’s into China? Explain your answer with reference to Source F. (3 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Attitude</strong></td>
+    <td>Shenzhen government was supportive, welcoming and positive towards the entry of McDonald’s into China.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td>In Source F, it stated that ‘the Shenzhen Deputy Mayor attended the opening ceremony congratulated McDonald’s in the ceremony on behalf of the government.’ It reflects that the Shenzhen government supported and welcomed the entry of McDonald’s so much and was looking forward to further cooperating with McDonalds’s later. Therefore, Shenzhen government was supportive and welcoming towards the entry of McDonald’s into China.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p148"><div class="pagenum">Page 148</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>using your knowledge of China’s development up to 2000. (8 marks)</th>
+  </tr>
+</table>
+<p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (c) Do you agree that the Reform and Opening-up policy of China after 1978 transformed China? Explain your answer with reference to Sources E and F and I agree. Culturally, China transformed from anti-foreign culture to pro-foreign culture. Before 1978 From Source E, before 1978, the senior staff said the Red Guard was so angry when he saw that he was drinking a coffee. She also asked ‘Why do you have to drink a foreign beverage? Why do you have so many foreign books? Why are you so foreign altogether?’ It shows that the Red Guard was angry with the Chinese who bought the foreign goods. Therefore, they were anti-foreign culture before 1978.    //   After 1978 From Source F, after 1978, it stated that ‘the Shenzhen Deputy Mayor attended the opening ceremony congratulated McDonald’s in the ceremony on behalf of the government.’ It reflects that the government welcomed the entry of McDonalds in 1990. Moreover, ‘Shenzhen customers had already eaten up foods that McDonald’s had prepared for a week’s consumption’ within the first three hours. It reflected that the Chinese turned to support the foreign food after 1978. It marked the change from anti-foreign culture to pro-foreign culture. Economically, China changed from backward economy to prosperous economy. Before 1978 From my own knowledge, before 1978, China experienced the failure of the Second Five Year Plan and destruction of the Cultural Revolution, the economic development was still very backward before 1978 compared to the developed countries. //    After 1978 However, after 1978, Deng implemented Reform and Opening-up policy. For example, the household responsibility system was implemented to enhance the productivity of the peasants. Moreover, China established special economic zones in the coastal cities to attract foreign investment. It therefore caused rapid economic growth after 1978 and changed to a prosperous economy. Educationally, China changed from low education level to high education level. Before 1978 From my own knowledge, before 1978, many students lost the study opportunity since they dropped study and were mobilized to be Red Guard during the Cultural Revolution. Moreover, many intellectuals and teachers were struggled. It caused the loss of talents and lowered the education level.   //    After 1978 However, after 1978, to cultivate more talents to facilitate the Reform and Opening-up. Deng emphasized educational reforms after 1978. For example, he built many schools and universities and implemented compulsory education in 1986 to enhance the educational level and cultivate future talents. Therefore, Chinese education changed to high education level after 1978.</p></div></div><div class="page" id="dbq_p149"><div class="pagenum">Page 149</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p149_1374.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p150"><div class="pagenum">Page 150</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample: 12/13</p></div><div class="figure"><img src="../images/dbq_p150_1384.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p150_1385.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p151"><div class="pagenum">Page 151</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p151_1395.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p152"><div class="pagenum">Page 152</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p152_1405.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_153"><h3>DSE 2017 Q.2</h3></div><div class="page" id="dbq_p153"><div class="pagenum">Page 153</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2017</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) = SOURCE C The following is adapted from an article in a party newspaper of the Chinese Communist Party (CCP), which was published on the Independence Day of the USA in 1943. The United States has been a pioneer model of democratic politics for backward China, enabling us to understand that boldness, fairness, and honesty are necessary for establishing a democratic and free China. In despair and hardship, we yearn for the West. Let democracy and science be the tie that bonds together the two great nations of China and America. Glory will forever belong to the fair and honest nations and people. SOURCE D The following is adapted from the political report delivered by Mao Zedong at the Seventh National Congress of the CCP in 1945, on the eve of the victory against Japan. In order to completely eliminate the Japanese aggressors, we must carry out democratic reforms across the whole country. To do so, it is impossible not to abolish the one-party dictatorship of the Kuomintang (Guomindang) and establish a democratic coalition government. One-party dictatorship has lost its appeal to the people, and all its prestige has been swept away. In China, nobody has the courage to say any good thing about one-party dictatorship. Let’s immediately porcelain the abolition of the Kuomintang’s one-party dictatorship, establish a central government formed together by representatives from the Kuomintang, the CCP, the Democratic League, and non-party elements, and promulgate a democratic policy agenda, so as to restore national unity and defeat the Japanese aggressors. Freedom is not something bestowed by anyone, but won through struggles by the people. The more freedom that the Chinese people win through struggles and the stronger are the organised democratic forces, the more likely will it be for a united provisional coalition government to be established. Without people’s freedom, there will be no national assembly that is truly elected by the people, nor will there be a government truly elected by the people. DSE 2017 Q.2</p></div></div><div class="page" id="dbq_p154"><div class="pagenum">Page 154</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) What was the attitude of the author of Source C towards the USA? Support your answer with one clue from Source C.                               (2 marks) (b) If you were a Chinese intellectual in 1945, would you support the CCP? Explain your answer with reference to Source D.                             (4 marks) (c) ‘After it came to power in 1949, the guiding principles of the CCP demonstrated drastic changes when compared to those it held before coming to power.’ Do you agree? Explain your answer with reference to Sources C and D, and using your own knowledge of the development of China up to 1978.                   (7 marks)</p></div></div><div class="page" id="dbq_p155"><div class="pagenum">Page 155</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Support your answer with one clue from Source C. (2 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Attitude</strong></td>
+    <td></td>
+    <td>He was admirable, enthusiastic and positive towards the USA.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th></th>
+    <th>From source C, it indicates that ‘the United States has been a pioneer model of democratic politics for backward China.’ It reflects that he supported U.S. democratic system and thought that it was a perfect model for China to follow. Therefore, he was admirable, enthusiastic and positive.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Q.2 (b) If you were a Chinese intellectual in 1945, would you support the CCP? Explain your answer with reference to Source D. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Explain your answer with reference to Source D. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>I would support the CCP.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 1st Clue + explain</strong></td>
+    <td></td>
+    <td>Firstly, the CCP promised to ‘restore national unity and defeat the Japanese aggressors.’ It reflects that the CCP promised to lead and unite the whole country to fight against Japanese aggression and protect the sovereignty of China. As a Chinese intellectual, I would support defeating Japanese. Therefore, I would support the CCP.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. 2ndClue + explain</strong></td>
+    <td></td>
+    <td>Secondly, CCP promised the ‘abolition of the Kuomintang’s one-party dictatorship’ and ‘establish a central government formed together by representatives from the Kuomintang, CCP, Democratic League and non-party elements.’ It reflects that CCP promised to implement democratic reform, adopt multi-parties rule to promote the political liberalization. As an intellectual, I support democracy. Therefore, I would support CCP.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p156"><div class="pagenum">Page 156</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To large extent I agree with the statement. The guiding principle has drastic changes in political and diplomatic but not in economic aspect. Politically, the guiding principle changed from supporting democracy before 1949 to adopting autocratic rule after 1949. Before 1949 By Source D, the CCP promised the ‘abolition of the Kuomintang’s one-party dictatorship’ and ‘establish a central government formed together by representatives from the Kuomintang, the CCP, Democratic League and non-party elements.’ It reflects that the CCP promised to implement democratic reform and adopt multi-parties rule as the guiding principle before 1949. After 1949 However, from my own knowledge, the CCP adopted autocratic rule after 1949. For example, China indicated in the Common Program that it would implement ‘people’s democratic dictatorship’ and the CCP was the only ruling party. Moreover, Mao suppressed the opponent voice in 1950s such as launching the anti-rightist movement in 1957 to suppress the voice of the ‘rightists’. Therefore, the political guiding principle changed. Diplomatically, the guiding principle changed from being close and friendly with the West before 1949 to being hostile with the West after 1949. Before 1949 By Source C, the CCP newspaper stated that ‘the United States has been a pioneer model of democratic politics for backward China’ and ‘we yearn for the West.’ It reflects that the CCP aimed to develop close relationship with the US to achieve ‘bonds together the two great nations of China and America.’ It shows that the diplomatic guiding principle of the CCP was to establish close and friendly relations with the West. After 1949 However, from my own knowledge, the CCP turned to be adopt one-sided diplomacy with the USSR and communist countries. For example, China signed the Treaty of Friendship, Alliance and Mutual Assistance’ with the USSR in 1950. Moreover, China supported North Korea to fight against the US in the Korean War. Therefore, the diplomatic guiding principle changed. Economically, the guiding principle before 1949 was to implement socialist and planned economy. It did not change after 1949. Before 1949 From my own knowledge, the CCP advocated the socialism and planning economic policies before 1949. For example, the CCP implemented land reform and share the land ownership to the peasants in their occupied zones in 1937 – 1945 and the Chinese Civil War.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p157"><div class="pagenum">Page 157</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) After 1949 The CCP realized the socialist transformation after 1949. For example, In 1956, almost 96% of the peasants participated in the agricultural cooperatives in the First Five Year Plan. All land of peasants was handed over to the cooperatives and they collectively owned the land. Moreover, the Public-private cooperation policy (公私合營政策) was implemented to transform the private corporations into business of public-private cooperation. It reflects that the CCP continued the guiding principle of socialist and planned economy after 1949.</p></div></div><div class="page" id="dbq_p158"><div class="pagenum">Page 158</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p158_1455.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p158_1456.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p158_1457.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p159"><div class="pagenum">Page 159</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample: 12/13</p></div><div class="figure"><img src="../images/dbq_p159_1467.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p159_1468.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p160"><div class="pagenum">Page 160</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p160_1478.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p161"><div class="pagenum">Page 161</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p161_1488.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p162"><div class="pagenum">Page 162</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p162_1498.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p163"><div class="pagenum">Page 163</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p163_1508.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p164"><div class="pagenum">Page 164</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p164_1518.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p164_1519.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_165"><h3>DSE 2018 Q.2</h3></div><div class="page" id="dbq_p165"><div class="pagenum">Page 165</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE C The following is adapted from a missionary’s work on China’s reform, published in 1910. China’s weakness is not due wholly to backwardness in the arts and sciences. It is to be equally attributed to defective connection of parts and to a lack of communication between places. Hence a sense of solidarity is wanting, and instead there is a predominance of local over national interests. For this disease, the remedy is forthcoming – railway and telegraph are rapidly welding the disjointed members of the Empire into a solid unity. The post office contributes to the same result. China is the theatre of the greatest movement now taking place on the face of the globe. Its object is not a changed dynasty, nor a revolution in the form of government; but, with higher aim and deeper motive, it promises nothing short of the complete renovation of the oldest, most populous, and most conservative of empires. Can anyone in the world afford to look on with indifference? SOURCE D The following is adapted from a missionary’s work on China’s revolution, published in 1912, shortly after the founding of the Republic of China. We cannot doubt the extreme sincerity of the main revolutionary leaders. They are men who, with no other motive than that of benefiting their fellow-nationals, are prepared to work for the permanent good of their country. Many of them for years have been China’s real reformers, but led very low-profile lives. About them little has been known, and as often as not they have been despised as a dangerous faction in the country. The Qing Government has been hunting them to do them to death. There have been thousands of smaller men, however, sent abroad to light the fuse; but all of them live low-profile lives. Today, looking back over the years, it is a wonderful thing to be able to have in this book the fruit of the toiling efforts of years of China’s enlightened educated sons. DSE 2018 Q.2</p></div></div><div class="page" id="dbq_p166"><div class="pagenum">Page 166</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) According to Source C, what impact would reform bring to the Qing Dynasty? Explain your answer with reference to Source C.                      (3 marks) (b) Why did the author of Source D think that revolutionaries were admirable? Cite two clues from Source D to explain your answer.                      (4 marks) (c) Suppose you were a Chinese scholar in 1911. Would you prefer to be a reformer or a revolutionary? Explain why your prefer one but do not prefer the other, with reference to Sources C and D and using your own knowledge.           (8 marks)</p></div></div><div class="page" id="dbq_p167"><div class="pagenum">Page 167</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source C. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td></td>
+    <td>According to Source C, the Late Qing reform could unite China to strengthen the power and consolidate the rule of Qing.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>From source C, it indicates that ‘the remedy is forthcoming – railway and telegraph are rapidly welding the disjointed members of the Empire into a solid unity.’ It reflects that it could strengthen the interaction and transportation of central and local areas. It made China become more united and strengthened the power of the Qing government to control the local area.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Why did the author of Source D think that revolutionaries were admirable? Cite two clues from Source D to explain your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td>According to Source D, the revolutionaries were admirable because they were selfless to contribute themselves to China.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue 1 + explain</strong></td>
+    <td>From source D, the source indicates that ‘with no other motive than that of benefiting their fellow-nationals, are prepared to work for the permanent good of their country.’ It reflects that the revolutionaries sacrificed themselves for the country selflessly to make China better.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Clue 2 + explain</strong></td>
+    <td>Moreover, the source also indicates that they ‘led very low-profile lives” and ‘About them little has been known’. It reflects that the revolutionists did not take advantage of their role. They organized revolution in order to strengthen China rather than being well-known. Therefore, they were selfless to contribute to the country.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p168"><div class="pagenum">Page 168</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>If I were a Chinese scholar in 1911, I would prefer to be a revolutionary instead of a reformer. Subject A: Support the revolution I will explain why I supported the revolution. From Source D, it mentions that revolutionaries ‘with no other motive than that of benefiting their fellow-nationals, are prepared to work for the permanent good of their country’. It reflects that they had very good integrity and selflessly contributed to China. It made me admire their spirit and agree that revolution could strengthen China. Therefore, I prefer to be a revolutionary. Moreover, from my own knowledge, I agree that the Three people’s principles could save China and solve the Chinese problems. For example, the principle of democracy advocated establishing a constitutional republic. It could promote democratic development. Moreover, the principle of people’s livelihood advocated to equalize the land ownership to improve the people’s livelihood. Therefore, I would support the revolution because I support the idea of the Three people’s principles. Subject B: Do NOT support reform After that, I will explain why I did not support reform. According to Source B, the purpose of the Late Qing reform was insincere to promote the political progress. Source B indicates that the reform ‘is not a changed dynasty, nor a revolution in the form of government’. It reflects that the purpose of reform was to strengthen the rule of the Qing government rather than fundamentally changing the political system and promoting democratization. Therefore, the reform was insincere, and I would prefer not to be a reformer. From my own knowledge, the Qing Late Reform was insincere to promote democratization. For example, although a 13-members cabinet was established, only 4 members were Han Chinese (漢 人) and there were 7 royal families. It shows that the purpose of political reform was to strengthen the power of the royal family and Manchus rather than promoting democratization. Therefore, I would not support the reform. Moreover, from my own knowledge, the Late Qing Reform was not able to solve the Chinese problems until 1911. For example, China was still threatened by foreign powers diplomatically. 80% of Chinese still focused on agriculture. Industrial development was backward. The people’s livelihood was still very poor. It shows that the Late Qing Reform was not successful. Therefore, I would not support.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p169"><div class="pagenum">Page 169</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p169_1561.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p170"><div class="pagenum">Page 170</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample: 13/15</p></div><div class="figure"><img src="../images/dbq_p170_1571.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_1572.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_1573.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_1574.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p171"><div class="pagenum">Page 171</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p171_1584.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p171_1585.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p172"><div class="pagenum">Page 172</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p172_1595.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p172_1596.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_173"><h3>DSE 2020 Q.2</h3></div><div class="page" id="dbq_p173"><div class="pagenum">Page 173</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2020</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) China and Japan in the first half of the 20th century Study Sources C and D. SOURCE C The following is adapted from an article by Ume Kenjiro, head of Japan’s Hosei University (University of Law and Politics), published in 1905. Last year, Fan Yuanlian from Qing China requested to see me and said, ‘China will carry out reforms. So far, students sent to Japan mostly study military science and education, but rarely study law and politics, which, however, are the essential subjects to study if China is to reform itself. In view of China’s current needs, it is almost impossible for students to spend more than six or seven years on such subjects. I now feel that we must set up an accelerated school for law and politics, preferably offering a one-year course, with summer holiday to be cancelled.’ Regardless of how urgent it is, an accelerated course usually takes three to four years to complete. But considering Fan’s enthusiasm, our university provisionally decided to try out a one-year course. Foreign Minister Komura has agreed to this. Ambassador Yang of Qing China has earnestly expressed his consent, and planned to appeal to provincial Governors-General and submit memorials to the Qing Emperor for sending students over to study. DSE 2020 Q.2</p></div></div><div class="page" id="dbq_p174"><div class="pagenum">Page 174</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE D Extract A is adapted from a letter from Huang Xing to Inoue Kaoru, a Japanese politician, in January 1912. Extract B is adapted from a contract signed in February 1912 between the Provisional Government of the Republic of China and zaibatsu Mitsui, which was closely linked to Inoue Kaoru. Extract A Now, China’s southeastern part has largely settled down, with cities of fourteen provinces flying the revolutionary army’s new flag, and people are happy. The Qing government is heartless, burning and killing everywhere, so that people earnestly wish to see the arrival of our army. In their petitions, people in provinces such as Zhili and Shandong all consider it regrettable that our army has so far failed to launch a northern expedition. Yet, considering the fact that Yuan Shikai of the Qing government may be remorseful about his wrongdoings, we have agreed, for the time being, to have a truce of up to one month to see how peace negotiations may go. We have recently formed a new government of the Republic of China, and plan to notify various nations. If eventually a peace agreement cannot be reached, we have no choice but to settle matters by resorting to war. At this time when the new government has been set up , I earnestly request that you offer us financial help. In addition, I also hope that you can voice your support with regard to our government’s effort to raise funds through the Mitsui Company of your country. Extract B Mitsui Company will act for the Hanyeping Company to raise 2.5 million yen as a loan to the Republican Government. …… 2. The Daye Iron Mine will act as a collateral for the loan. All fees involved in foreign currency remittance* are to be determined by the Mitsui Company. 3. The above loan is good for one year; annual interest rate is 7%, payable every half year. …… *remittance: money that is sent or transferred to another party at a distance</p></div></div><div class="page" id="dbq_p175"><div class="pagenum">Page 175</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) Conclude from Source C one problem that might have hindered modernization efforts in China. Explain your answer with reference to Source C.        (3 marks) (b) How successful were the revolutionaries in overthrowing the Qing government by January 1912? Explain your answer with reference to Source D.          (4 marks) (c) ‘Japan did more good than harm to China in the period 1900-45.’ Do you agree? Explain your answer with reference to Sources C and D and using your own knowledge.                                                    (8 marks)</p></div></div><div class="page" id="dbq_p176"><div class="pagenum">Page 176</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(3 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The reform was short-sighted that would lack enough talents of laws and politics to promote modernization.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>source C mentions ‘students sent to Japan mostly study military science and education, but rarely study law and politics’ and ‘essential subjects to study if China is to reform itself’. It reflects that most of the students sent to Japan only studied military or educational course rather than law and politics. However, law and politics was necessary for China to realize modernization. Therefore, China did not have sufficient talents of laws and politics to promote the modernization.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) How successful were the revolutionaries in overthrowing the Qing government by January 1912? Explain your answer with reference to Source D. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>To large extent it was successful.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain (Achievement)</strong></td>
+    <td></td>
+    <td>For achievement, the source mentions ‘China's Southeastern part has largely settled down. with cities of fourteen provinces flying the revolutionary army's new flag, and people are happy’ and ‘people earnestly wish to see the arrival of our army’. It reflects that the revolutionary army occupied Southeastern China and they earned the support of Chinese.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain (Limitation & Compare)</strong></td>
+    <td>For limitation, the source mentions the revolutionary ‘have a truce of up to one month to see how peace negotiations may go’ and ‘if eventually a peace agreement cannot be reached, we have no choice but to settle matters by resorting to war’. It reflects that the Qing government was supported by Yuan’s army at that time. // In comparison, revolutionaries controlled the southeastern cities and gained the support of many Chinese. Although revolutionaries might have war with Yuan, the peaceful negotiation might be successful. Therefore, I think to large extent revolutionaries were successful.</td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p177"><div class="pagenum">Page 177</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I don’t agree with this statement. Subject A I would discuss the benefits of Japan. Firstly, according to Source C, Japan cultivated many talents for China to promote modernization. Source mentions ‘students sent to Japan mostly study military science and education, but rarely study law and politics’ and the head of Japan's Hosei University ‘decided to try out a one-year course’. It reflects that China sent many students to study in Japan. Japan also shortened the studying period of laws and politics to facilitate the requirement of China. Therefore, it was beneficial for China to promote modernization. According to Source D, the Japanese zaibatsu assisted the revolutionaries. The source mentions ‘Mitsui Company will act for the Hanyeping Company to raise 2.5 million yen as a loan to the Republican Government’. It reflects that Japanese zaibatsu provided loan and financial assistance to revolutionary to combat against the Qing government. Therefore, Japan supported the revolutionaries which paved the way to the success of the 1911 Revolution. From my own knowledge, Japan also built many railways, schools and churches in China. Although most of them were based on unequal treaty such as the 21 demands, it did accelerate the construction and economic development of China, which brought benefits to China. Subject B However, Japan also brought harms to China. According to Source D, Japanese zaibatsu harmed the economic sovereignty of China. The source mentions that ‘the Daye Iron Mine will act as a collateral for the loan’ and ‘annual interest rate is 7%’. It reflects that the Japanese zaibatsu required the Republic of China to use Daye Iron Mine as mortgage and bear high interest for the loan. It greatly harmed the economic sovereignty and intensified the economic burden of China, which hindered the development of modernization. From my own knowledge, Japanese government forced China to sign unequal treaties. For example, she forced the Chinese government to sign the 21 demands in 1915. The interest of Shandong was also transferred to Japan in the Paris Peace Conference. Therefore, Japan's economic invasion was harmful to China. From my own knowledge, Japan launched the 918 Incident (九一八事變) to invade Northeast China in 1931 and established the Manchukuo (滿洲國) in 1932. Moreover, Japanese's full-scale invasion of China in 1937 caused serious destruction to China such as the Nanjing Massacre (南京大屠殺) and the Unit 731 experiment. Therefore, Japanese invasion was harmful to China.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p178"><div class="pagenum">Page 178</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Comparison In comparison, Japan brought more harms than benefits to China. Although Japan cultivated many talents for China in 1900s to promote the modernization and provided assistance to success of the 1911 Revolution. However, Japan launched economic invasion to China since 1910s and invaded China since 1930s. It caused serious destruction to China. Impact of harm was more far-reaching and large-scale. Therefore, I do not agree with this statement. Marking:</p></div><div class="figure"><img src="../images/dbq_p178_1646.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p179"><div class="pagenum">Page 179</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #1: 7/7</p></div><div class="figure"><img src="../images/dbq_p179_1656.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p179_1657.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p179_1658.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p179_1659.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p180"><div class="pagenum">Page 180</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #2: 7/7</p></div><div class="figure"><img src="../images/dbq_p180_1669.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p180_1670.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_181"><h3>HKDSE 2021 Q.2</h3></div><div class="page" id="dbq_p181"><div class="pagenum">Page 181</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1991</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) China in the second half of the 20th century Study Source C and D Source C Photo 1 shows a signboard hanging ceremony held by enterprise in Tianjin in the mid-1950s. Photo 2 shows an opening ceremony held in Shenzhen in 1991. HKDSE 2021 Q.2</p></div><div class="figure"><img src="../images/dbq_p181_1680.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p181_1681.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p182"><div class="pagenum">Page 182</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE D The following is adapted from a report on an interview conducted with Li Chuan-fang, a former Vice-Mayor of Shenzhen. In the interview, Li Chuan-fang traced the origin of the ‘Shenzhen Speed’ in the 1908s. The ‘Shenzhen Speed’ was a great achievement for Shenzhen in the early Reform and Opening-up period and was closely linked with the construction of the Guomao Buildings (also known as Shenzhen International Trade Centre Building). In the early 1980s, the Shenzhen Municipal Government made the decision to construct the Guomao Building with 50 storeys above-ground, 3 storeys below-ground and the top floor for the landing of helicopters. This 53-storey building was the tallest one in the mainland at that time. It shows the Shenzhen people’s spirit of being daring to think, act and lead. Like all other construction works, the Shenzhen Municipal Government requested tenders to confirm the contractors. China Construction Third Engineering Bureau won the bid for two reasons. Firstly, it had built up its reputation after taking part in the construction of the Shenzhen People’s Hospital. Secondly, it put forth the adoption of the most advanced technique of slip forming in the world, thus reducing greatly the time for construction. Through repeated trials since the commencement of the construction in May 1982, the success in the trial of the technique of slip forming was achieved. This doubled our efficiency immediately: from the speed of building a storey every 15 days to a storey every 7 days. When the construction reached the 30th storey, we finally achieved the speed of the building of a storey every 3 days - It was the birth of the ‘Shenzhen Speed’. In September 1984, the construction of the Guomao Building was basically completed. Besides the entrepreneurial passion, innovation is our magic key to enhancing our efficiency. The implemented works in Shenzhen introduced a new wage system for the workers. The system practiced piece-rate wage payment. Workers could work harder to earn more. The most productive workers could earn over 600 yuan a month. This was an astronomical figure in the early 1908s!</p></div></div><div class="page" id="dbq_p183"><div class="pagenum">Page 183</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) Identify and explain one difference in the main features of China’s socialist modernization in the mid-1950s and early 1990s, as reflected respectively in the two photos of Source C.                                             (3 marks) (b) Infer from Source D two characteristics of the economic development in Shenzhen in the 1980s. Support your answer with clues in Source D.              (4 marks) (c) What were the factors driving the economic modernization in China after 1978? Explain your answer with reference to Sources C and D and using your own knowledge of the development of China in the period 1978 – 2000.       (8 marks)</p></div></div><div class="page" id="dbq_p184"><div class="pagenum">Page 184</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Answer</th>
+    <th>The difference of feature is that China changed from the socialist economy in mid-1950s to the socialist market economy in the early 1990s.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>From Source C, the Tianjin City Sheng Xi Fu Hat Factory was ‘State-Private’ model. It shows that the nationalization of corporations was adopted. The government controlled the enterprise. It reflects a socialist economy in the mid-1950s. // However, source C also shows the opening ceremony of Shenzhen Stock Exchange. It shows that stock market was introduced to China. It reflects that capitalist element was allowed in. Socialist market economy was adopted.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Infer from Source D two characteristics of the economic development in Shenzhen in the 1980s. Support your answer with clues in Source D. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st cha + clue + explain</strong></td>
+    <td>The first characteristic is adopting advanced technology to promote economic development. Source D mentions that China Construction Third Engineering Bureau adopted the ‘most advanced technique of slip forming in the world’, which ‘doubled efficiency’. // It shows that Chinese companies introduced and developed advanced technology to speed up economic growth. Therefore, the first characteristic is adopting advanced technology to promote economic development.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd cha + clue + explain</strong></td>
+    <td>The second characteristic is efficient and rapid economic development. Source D mentions that construction of China Construction Third Engineering Bureau started in 1982 and finished in 1984. // Moreover, it also mentions that ‘piece-rate wage payment’ enhanced the worker’s efficiency because ‘workers could work harder to earn more’. Therefore, the corporations and workers worked very hard and were very efficient. It made economic development grow rapidly.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p185"><div class="pagenum">Page 185</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>own knowledge of the development of China in the period 1978 – 2000. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>It was driven by the factors below. The first one is introducing the capitalist system. Source C shows the opening ceremony of Shenzhen Stock Exchange. It shows that stock market which is a capitalist element was introduced to China. It reflects capitalist element was allowed and socialist market economy was adopted. The Chinese corporations could raise fund by listing in stock exchange to expand their business. Therefore, it could promote economic development. The second one is hard-working characteristic of Chinese. Source D mentions that China Construction Third Engineering Bureau achieved the ‘technique of ship forming’ which ‘doubled efficiency’ and ‘achieved the speed of the building of a storey every 3 days’. // Moreover, it mentions that Shenzhen corporations introduced ‘piece-rate wage payment’. It enhanced the worker’s efficiency because ‘workers could work harder to earn more’. It shows that the Chinese corporations and workers also worked very hard and efficiently, which promoted the rapid economic development. From my own knowledge, the third one is absorbing foreign investment and technology. China improved relations with the West and established coastal special economic zones to attract foreign investment such as opening Shenzhen (1980), Shanghai and Tianjin (1984). Moreover, the government introduced favorable measures to the foreign corporations such as tax reduction. It absorbed large amount of foreign investment and caused rapid economic development. From my own knowledge, the fourth one is industrial reform. China introduced the industrial responsibility system after 1978. The corporations could retain the profit and decide the usage of it after contributing to the government. It enhanced the production incentives of the industry and corporations. Moreover, more autonomy was granted to the corporations. They could set up the development plan and enhance the competitiveness, which promoted the economic development. From my own knowledge, the fifth factor is educational reform. China emphasized education after 1978. For example, the 9-year compulsory education was implemented in 1986 to cultivate more talents. Moreover, China encouraged more Chinese students to study overseas to learn the Western knowledge and skills. Therefore, it greatly enhanced the Chinese education level and cultivated more talents to develop economy. From my own knowledge, the sixth factor is change of diplomatic policy. China established more close and friendly relations with other countries to attract the foreign investment to facilitate the economic development. For example, China established official diplomacy with the US in 1979.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p186"><div class="pagenum">Page 186</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p186_1723.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p187"><div class="pagenum">Page 187</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #1: 11/15</p></div><div class="figure"><img src="../images/dbq_p187_1733.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p187_1734.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p187_1735.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p188"><div class="pagenum">Page 188</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p188_1745.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p189"><div class="pagenum">Page 189</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (One own knowledge only → 6 marks)</p></div><div class="figure"><img src="../images/dbq_p189_1755.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p190"><div class="pagenum">Page 190</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #2: 11/15</p></div><div class="figure"><img src="../images/dbq_p190_1765.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p190_1766.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p191"><div class="pagenum">Page 191</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p191_1776.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p192"><div class="pagenum">Page 192</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p192_1786.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_193"><h3>HKDSE 2023 Q.1</h3></div><div class="page" id="dbq_p193"><div class="pagenum">Page 193</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2023</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) China in the early 20th century Study Sources A and B SOURCE A The following is adapted from a history book which describes the situation in China in the early 20th century. The last years of the Qing dynasty were dominated by fear of foreign invasion, and by reactive efforts to strengthen the country. The nationalist movement that helped bring down the dynasty had grown from the sense of national humiliation at China’s weakness. … In 1914, Western countries participated in the war in Europe. Western armed forces in Asia were withdrawn to strengthen the home forces. Young Western men living in China returned to Europe in droves, to fight in the war. China supported the Allies in the war, but did not send soldiers; its contribution was to send labourers to the battlegrounds in France, to die trenches and move supplies and ammunition. SOURCE B The following two extracts are adapted from Chinese publication in the early 20th century. Extract 1 is adapted and translated from a Chinese newspaper Jinghuabao (《京話報》) published in 1903. Jinghuabao is written entirely in Beijing Mandarin. The comments in it are all beneficial to people and must be read. It complies the news from places outside Beijing, current affairs overseas, and the customs of various countries in plain language, which is easily understandable and extremely interesting. … You should know that China cannot strengthen itself and is bullied by others merely for two reasons. One is that the people remain unenlightened, and the other is that the people are not united. It is hard to explain in a few words the downsides of people remaining unenlightened. … The disunity of people is mostly caused by the language barrier. … We people in southern China do not understand the dialects in northern China. People in one province do not understand the dialects in the other province and language barriers even exist in the same province and same prefecture. … Therefore, if we hope for China to strengthen itself, we must first unite the people by unifying the language. HKDSE 2023 Q.1</p></div></div><div class="page" id="dbq_p194"><div class="pagenum">Page 194</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Extract 2 is adapted and translated from a Chinese magazine New Youth (《新青年》) published in 1919. As the dialects are different across places, the structure of the plain language is also different. Using one dialect for the whole country is as difficult as using Classical Chinese; one must find a way to unify the language, and the reform in literature will then be effective. … As China is such a big country, I do not know when it will be able to achieve this goal if it is only advocated by New Youth. … Once a classmate wrote two novels and submitted and submitted them to a newspaper agency: one in plain language and the other in Classical Chinese. I read them and said to him, ‘The plain language one is better than the classical one, but it will not be published.’ … Later, what I said was right. … Literature in countries in the East and the West is written according to particular grammar. The writing is coherent; the sentences are easily comprehensible. It will be easy for us to write if there is grammar to follow. I think there should also be such grammar in Chinese literature, and then the new literature can be built. (a) According to the author’s view in Source A, there were some changes in China’s relations with Western countries in the early 20th century. Identify one change from Source A and cite the relevant clues to explain your answer.             (3 marks) (b) According to Source B, what was the difference between the views of Extracts 1 and 2 on the promotion of plain language in China in the early 20th century? Identify one difference between the views from Source B and cite one relevant clues to explain your answer.                                                   (4 marks) (c) ‘The first two decades of the 20th century witnessed a new look of China.’ Do you agree with this statement? Explain your answer with reference to Sources A and B, and using your own knowledge.                                   (8 marks)</p></div></div><div class="page" id="dbq_p195"><div class="pagenum">Page 195</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Change</th>
+    <th>China’s relations with Western countries changed from hostile to friendly relations</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Source A mentions ‘the last years of the Qing dynasty were dominated by fear of foreign invasion’. It shows that China had hostile relations with the West due to the foreign threat and invasion. However, the source also mentions ‘China supported the Allies in the war’. It shows that China formed alliance with the West in WWI. Therefore, their relations changed from hostile to friendly relations.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source B, what was the difference between the views of Extracts 1 and 2 on the promotion of plain language in China in the early 20th century? Identify one difference between the views from Source B and cite one relevant clues to explain your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer + clue of extract 1 + explain</strong></td>
+    <td>Extract 1 thinks that unifying the language is important to promote plain language but extract 2 thinks that unifying grammar in Chinese literature is more important. Extract 1 mentions the key problem of China was ‘language barrier’. For example, ‘we people in southern China do not understand the dialects in northern China.’ Therefore, he mentions ‘we must first unite the people by unifying the language.’ It shows that he thinks that unifying the language is very important to promote plain language.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue of extract 2 + explain</strong></td>
+    <td>However, extract 2 mentions ‘using one dialect for the whole country is as difficult as using Classical Chinese’. It shows that he thinks that it was difficult to use one dialect to promote plain language. Oppositely, he mentions ‘it will be easy for us to write if there is grammar to follow. I think there should also be such grammar in Chinese literature’. It shows that he thinks it is more important to unify the grammar than language to promote plain language.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p196"><div class="pagenum">Page 196</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>and B, and using your own knowledge. (8 marks)</th>
+  </tr>
+</table>
+<p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (c) ‘The first two decades of the 20th century witnessed a new look of China.’ Do you agree with this statement? Explain your answer with reference to Sources A and B, and using your own knowledge.                           (8 marks) I agree. Diplomatically, Chinese relations with the West changed from hostile to friendly relations. Early period Source A mentions ‘the last years of the Qing dynasty were dominated by fear of foreign invasion’. It shows that China had hostile relations with the West due to the foreign threat and invasion.   //   Late period However, source A also mentions ‘China supported the Allies in the war’. It shows that China formed alliance with the West in the WWI. Therefore, their relations changed from hostile to friendly relations. Culturally, China changed from domination of Classical Chinese to promotion of plain language. Early period From my own knowledge, Classical Chinese was dominated in 1900. For example, many articles were published by Classical Chinese. Examination such as eight-legged essay also used Classical Chinese.    //   Late period However, extract 1 of source B mentions that Jinghuabao complies the news from places outside Beijing ‘in plain language’. Moreover, extract 2 of source B mentions New Youth promoted the usage of plain language. Therefore, China promoted plain language to replace Classical Chinese in the first two decades of the 20th century. Politically, China changed from monarchy to republic. Early period From my own knowledge, the Qing government adopted monarchy. The power was controlled by the Emperor. For example, legislative and judicial power were controlled by emperor according to the Outline of the Imperial Constitution (欽定憲法大綱).    //   Late period However, the Republic of China was established in 1912. It became the first Chinese republic government. Moreover, provisional constitution was promulgated to protect the people’s right. Socially, China increased the women status. Early period From my own knowledge, women status was very low in 1900. For example, foot-binding was adopted before 1902. Only very few women had opportunity to study.    //   Late period However, women status enhanced in the first two decades of the 20th century. For example, foot-binding was banned in 1902. Moreover, Peking University (北京大學) and Lingnan University (嶺南大學) recruited female students in 1919.</p></div></div><div class="page" id="dbq_p197"><div class="pagenum">Page 197</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Socially, China abolished social bad customs and established more civilized society. Early period From my own knowledge, China had many social bad customs in 1900. For example, Manchu-Han Chinese Intermarriage was disallowed (滿漢不可通婚) before 1902. Moreover, many Chinese were obsessed with Opium-smoking.     // Late period However, China abandoned these social bad customs in the first two decades of the 20th century. For example, Manchu-Han Chinese Intermarriage was allowed in 1902. Opium-smoking was banned in 1906. Slavery trading was banned in 1910. The Republic of China continued these reforms. It shows that China changed to a more civilized society.</p></div></div><div class="page" id="dbq_p198"><div class="pagenum">Page 198</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #1: M1: 15/15 / C: 14/15</p></div><div class="figure"><img src="../images/dbq_p198_1836.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p198_1837.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p199"><div class="pagenum">Page 199</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p199_1847.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p200"><div class="pagenum">Page 200</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p200_1857.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p201"><div class="pagenum">Page 201</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p201_1867.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p202"><div class="pagenum">Page 202</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p202_1867.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p202_1877.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p203"><div class="pagenum">Page 203</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: M1: 14/15 / C: 12/15</p></div><div class="figure"><img src="../images/dbq_p203_1887.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p203_1888.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p204"><div class="pagenum">Page 204</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p204_1898.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p205"><div class="pagenum">Page 205</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p205_1908.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p206"><div class="pagenum">Page 206</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p206_1918.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p206_1919.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_207"><h3>HKDSE 2024 Q.1</h3></div><div class="page" id="dbq_p207"><div class="pagenum">Page 207</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2024</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>Event</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1927</strong></td>
+    <td>- Britain agreed to abandon the concession at Hankou and Jiujiang.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1928</strong></td>
+    <td>- Concerning tariff autonomy, China announced two guiding principles in which treaties and agreements that had expired would be replaced by new ones, while those not yet expired would be abolished and renegotiated according to legal procedures. - The United States was the first to enter into an equal tariff agreement with China, followed by Germany, Belgium, Italy, Britain and so on.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1930</strong></td>
+    <td>- Britain agreed to abandon the concession at Weihaiwei.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1931</strong></td>
+    <td>- China appealed to the League of Nations to stop Japan’s invasion of Northeast China.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1932</strong></td>
+    <td>- The League of Nations appointed the Lytton Commission to China to investigate Japan’s invasion.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>SOURCE B The following is adapted from a history book about China’s development in the period 1927-37.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The government looked as though it were forging a new order out of chaos – having pacified or reached arrangements with the new warlords and dissident politicians, isolated the Communists in Northwest China, trained a German-style Central Army, carried out modernization programmes in several fields, and formed a United Front with the various parties and groups against Japanese aggression. A superficial observer might readily say that a new China was emerging on the horizon. Yet beneath the veneer of progress lay the serious fundamental problems of social and economic injustices and the chronic ill of deficit spending. … Moreover, the extension of the Political Tutelage Period by the government beyond the original six years from 1929, under the pretext of foreign invasion and domestic unrest, disappointed the liberals. They regarded the delay as an artful device of the Nationalists to prolong their monopoly of power at the expense of constitutionalism.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p208"><div class="pagenum">Page 208</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) According to Source A, identify and explain one diplomatic effort made by China in the period 1927-32.                                           (3 marks) (b) Was the author of Source B satisfied with China’s development in the period 1927-37? Cite two relevant clues from Source B to explain your answer.   (4 marks) (c) Could China be considered ‘strong on the outside but weak inside’ in the period 1927-37? Explain your answer with reference to Sources A and B, and using your own knowledge.                                                (8 marks)</p></div></div><div class="page" id="dbq_p209"><div class="pagenum">Page 209</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>China in the period 1927-32. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>Fighting for abolishing the unequal treaties and regaining sovereignty from Western countries.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>Source A mentions Britain abandoned ‘concession at Hankou and Jiujiang’ and ‘concession at Weihaiwei’ in 1927 and 1930. Moreover, China signed ‘equal tariff agreement’ with Western countries in 1928. It shows that China negotiated with Western countries to abolish the unequal treaties and fight for regaining sovereignty.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Was the author of Source B satisfied with China’s development in the period 1927-37? Cite two relevant clues from Source B to explain your answer. (4 marks</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>(4 marks</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>Not satisfied.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue 1 + explain</strong></td>
+    <td>Firstly, source B mentions China had ‘serious fundamental problems of social and economic injustices and the chronic ill of deficit spending’. It shows that Chinese income was not sufficient to cover its spending. It made China lack funding to implement economic reform which hindered Chinese economic development. Therefore, he was not satisfied.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Clue 2 + explain</strong></td>
+    <td>Secondly, source B mentions ‘extension of the Political Tutelage Period by the government beyond the original six years from 1929’. It shows that the nationalist government extended her autocratic rule. It hindered Chinese democratic development and modernized progress. Therefore, he was not satisfied.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p210"><div class="pagenum">Page 210</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>agree. Aspect 1 Diplomatically, although China abolished unequal treaties superficially, China was not able to combat against Japanese invasion to protect Chinese sovereignty. Source A mentions China signed ‘equal tariff agreement’ with Western countries in 1928. Britain also gave up some concessions in China. It shows that China regained sovereignty and abolished unequal reaties superficially. // However, Source A mentions ‘China appealed to the League of Nations to stop Japan’s invasion of Northeast China’. It shows that China was not able to stop apanese invasion and protect Chinese sovereignty. Therefore, China was ‘strong on the outside but weak inside’. Aspect 2 Economically, although China promoted economic development superficially, erious deficit hindered economic reform and progress. From my own knowledge, China mplemented economic reform after 1927. For example, China nationalized silver in 1935 to ntegrate currency. Moreover, China built more railways and promoted economic development, which made China realize a ‘golden decade’. // However, Source B mentions China had serious fundamental problems of social and economic injustices and the chronic ill of deficit pending’. It shows that China did not have sufficient funding to implement economic reform due o deficit, which hindered economic progress. Therefore, China was ‘strong on the outside but weak inside’. Aspect 3 Militarily, although China strengthened military power superficially, her military power was far weaker than Japan and the West. Source B mentions China ‘trained a German-style Central Army’. It shows that China followed Germany to build a strong army to trengthen military power. // However, from my own knowledge, Chinese military reform mainly focused on army. Level of air and naval power was much weaker than Japan and the West. For example, China failed to combat against Japanese invasion in 1931 and 1937. Therefore, China was ‘strong on the outside but weak inside’. Aspect 4 Politically, although China implemented political reform, it was insincere. China till maintained autocratic rule. From my own knowledge, China implemented political reform o promote democratic development. For example, 5 Yuans were established to promote division of power. Moreover, the Provisional Constitution of Tutelage period (訓政時期約法) was passed nd National Assembly was established in 1931. Election was implemented in some provinces. / However, Source B mentions ‘extension of the Political Tutelage Period by the government beyond the original six years from 1929’. It shows that the political reform was insincere.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p211"><div class="pagenum">Page 211</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Democracy was not realized. Nationalist government remained autocratic rule. Therefore, China was ‘strong on the outside but weak inside’. 5** Sample #1: M: 13/15 / R: 14/15 (Appeal 後分數)</p></div><div class="figure"><img src="../images/dbq_p211_1961.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p211_1962.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p212"><div class="pagenum">Page 212</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p212_1972.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p213"><div class="pagenum">Page 213</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p213_1982.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p214"><div class="pagenum">Page 214</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: M: 14/15, R: 15/15 (Appeal 後成績)</p></div><div class="figure"><img src="../images/dbq_p214_1992.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p214_1993.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p214_1994.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p215"><div class="pagenum">Page 215</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p215_2004.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p215_2005.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p216"><div class="pagenum">Page 216</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #3: M: 13/15 (只參考b 及c 題)</p></div><div class="figure"><img src="../images/dbq_p216_2015.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p216_2016.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p216_2017.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p216_2018.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p217"><div class="pagenum">Page 217</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p217_2028.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p217_2029.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p217_2030.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p218"><div class="pagenum">Page 218</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p218_2040.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p218_2041.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 6 China · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

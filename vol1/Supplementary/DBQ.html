@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 1 · First World War — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 1 · First World War — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_20">DBQ Bank — First World War</a><ul><li><a href="#sub_dbq_21">2016 DBQ — Factors of WWI</a></li><li><a href="#sub_dbq_34">2017 DBQ — Impacts of WWI</a></li><li><a href="#sub_dbq_52">2018 DBQ — Factors of WWI</a></li><li><a href="#sub_dbq_69">2020 DBQ — Conflicts and Peace-keeping</a></li><li><a href="#sub_dbq_88">2022 DBQ — Conflicts and Peace-keeping (1900-1913)</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_20"><h2 class="bigtopic">DBQ Bank — First World War</h2><div class="subtopic" id="sub_dbq_21"><h3>2016 DBQ — Factors of WWI</h3></div><div class="page" id="dbq_p21"><div class="pagenum">Page 21</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1914</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE G The following is a cartoon published in a British newspaper in October 1914. HKDSE 2016 Q.4</p></div><div class="figure"><img src="../images/dbq_p21_187.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p22"><div class="pagenum">Page 22</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE H The following is adapted from the memoir of a German politician about the atmosphere in Germany on the eve of Germany’s entry into the First World War. At express speed I had returned to Berlin. Everywhere people’s conversations were of war and rumors of war. There was only one topic of conversation – war. The supporters of war seemed to be in a great majority. Why were these warlike fellows, young and old, out of their mind? Why were they so ignorant of the horrors of war? Vast crowds of demonstrators paraded. Schoolboys and students were there in their thousands; veterans of the German-French War (1870-71) were there too in huge numbers. Patriotic demonstrators excited the war-mongers to excess. ‘A call like the voice of thunder.’ ‘In triumph we will hit France to the ground.’ ‘Hurrah! Hurrah!’ ‘It is the hour we yearned for – our friends know that,’ ‘another forty years of peace would be a national misfortune for Germany,’ shouted by the Pan-German papers that had for years been shouting for war. (a) Suggest a caption for the cartoon in Source G. Justify your choice with reference to Source G.                                                   (3 marks) (b) Do you think that the author of Source H would support Germany’s participation in the war in 1914? Explain your answer with reference to the language used in Source H.                                                     (3 marks) (c) ‘The First World War was caused primarily by the miscalculations of the European powers.’ Do you agree? Explain your answer with reference to Sources G and H and using your own knowledge.                                       (7 marks)</p></div></div><div class="page" id="dbq_p23"><div class="pagenum">Page 23</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Source G. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Caption</strong></td>
+    <td></td>
+    <td>I would suggest a caption ‘underestimation of Germany on British power’.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>By Source G, the Hohenzollern family thought that the lion which represents Britain was very small and the German Emperor told his son to step on it and kill it. It reflects that they think they could easily beat Britain. However, the cartoon suggested that for the prospective of naked eyes, the British lion was far bigger than what Hohenzollern family saw. Moreover, the Hohenzollern family members said, ‘there must be something wrong’ and they looked very scary after seeing the big British lion. // It shows that Germany underestimated the British power. The caption is ‘underestimation of Germany on British power’.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Do you think that the author of Source H would support Germany’s participation in the war in 1914? Explain your answer with reference to the language used in Source H. (3 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The author would not support Germany’s participation in the war.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Language + explain</strong></td>
+    <td>By Source H, he used ‘out of mind’ and ‘ignorant’ to describe those Germans who supported war. // It shows that he thinks that the people supporting war were irrational. Therefore, he did not support war. Moreover, he used ‘horror’ to describe war. // It shows that he thinks war was very horrible and would bring destruction to Germany. Therefore, he did not support war.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(c) ‘The First World War was caused primarily by the miscalculations of the European powers.’ Do you agree? Explain your answer with reference to Sources</strong></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>G and H and using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with this statement.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Importance of Factor A (Miscalculations of the European powers) I would explain how miscalculations of the European powers led to WWI first. By Source G, Germany thought she could easily beat Britain because British lion was much smaller than Germany from her perspective. However, British power was actually stronger than Germany because the British lion was larger than Germany. // It shows that German</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p24"><div class="pagenum">Page 24</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Comparison</th>
+    <th>In comparison, miscalculation of the European powers is more important. Although</th>
+  </tr>
+</table>
+<p class="prose">miscalculation on British power emboldened her aggression and made Germany trigger war and led to WWI. By Source H, it mentions that ‘In triumph we will hit France to the ground’ and ‘the supporters of war seemed to be in a great majority’   //   It shows that the Germans supporting war were irrational because they think they could easily beat France. This internal atmosphere made more Germans underestimate power of France and support war, which caused the outbreak of WWI. Moreover, from my own knowledge, Germany miscalculated that its military strategy would succeed and fully supported Austria-Hungary. Before the war, Germany believed that the Schlieffen Plan would allow it to wage war against both France and Russia simultaneously and achieve victory, which led it to provide Austria-Hungary with a &quot;blank check&quot; for support, ultimately contributing to the outbreak of World War I. At the same time, Germany declared war on both France and Russia, expanding the scale of the conflict. Importance of other factors + comparison Importance of Factor B From my own knowledge, extreme nationalism also contributed to WWI. Under the influence of Pan-Germanism, Austria-Hungary sought to expand its sphere of influence into the Balkans to strengthen its power. Meanwhile, Serbia promoted the “Greater Serbia Movement”, aiming to expand its influence into other Balkans to establish a stronger Serbia, which escalated conflicts between the two countries and ultimately led to the Sarajevo assassination and the war. Finally, nationalism of both countries drew Germany and Russia into the conflict, which enlarged the scale of war. extreme nationalism caused the Balkans conflict between Austria-Hungary and Serbia, their miscalculation caused the outbreak of WWI directly. For example, Germany was confident on her military power so she provided the Blank cheque to Austria-Hungary. Moreover, Austria-Hungary proposed harsh terms to Serbia because she miscalculated that Serbia would accept. Therefore, it caused the outbreak of WWI directly. Importance of Factor C From my own knowledge, alliance system also led to the outbreak of WWI. The Triple Alliance (1882) and the Triple Entente (1907) resulted in the deterioration of relations between the two opposing camps and enlarged the war scale. For example, Germany declared war on both France and Russia in support of Austria-Hungary. system only worsened the relations between two opposing camps, it would not cause the outbreak of war. Oppositely, miscalculation of the European powers directly caused the outbreak of WWI. For example, Germany was over-confident on the success of the Schlieffen Plan, which made her</p></div></div><div class="page" id="dbq_p25"><div class="pagenum">Page 25</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">declare war on France and Russia. Finally, it turned to be a large-scale war. Marking:</p></div><div class="figure"><img src="../images/dbq_p25_204.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p26"><div class="pagenum">Page 26</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2016</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2016 Q.4 5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p26_209.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p26_210.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p27"><div class="pagenum">Page 27</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p27_215.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p28"><div class="pagenum">Page 28</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p28_220.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p29"><div class="pagenum">Page 29</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2016</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2016 Q.4 5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p29_225.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p29_226.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p30"><div class="pagenum">Page 30</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p30_231.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p31"><div class="pagenum">Page 31</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p31_236.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p32"><div class="pagenum">Page 32</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p32_241.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p33"><div class="pagenum">Page 33</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p33_246.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_34"><h3>2017 DBQ — Impacts of WWI</h3></div><div class="page" id="dbq_p34"><div class="pagenum">Page 34</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2017</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE E The following is adapted from a cartoon published in Britain in July 1923. Its caption is ‘Then and Now’. HKDSE 2017 Q.3</p></div><div class="figure"><img src="../images/dbq_p34_251.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p35"><div class="pagenum">Page 35</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a book on modern history. We should not exaggerate the extent of social change in Europe during the first half of the twentieth century. The position of women in society underlines the point. Before the First World War, feminist movements had been relatively strong, especially in pressing for the vote for women, in Northern Europe and Britain. But movements for women’s rights had been far weaker in Catholic parts of Europe, notably in the east and south of the continent. The First World War had brought about the breakthrough in many countries. The recognition of the vital contribution by women in war effort had led to a change in the attitude towards women’s suffrage, and after the war women had been given the vote in most of Europe. But France extended the franchise to women only in 1944, Italy in 1946, Romania and Yugoslavia the same year, Belgium in 1948. Beyond voting rights, women’s status at home and in the workplace was little changed. Society was still completely male-dominated. In Britain, the wife was dependent on her husband’s social insurance contributions and benefits, while the French Constitution of 1946 still emphasized a woman’s fulfilment of her role as mother. Women remained largely discriminated against in the labor market. (a) What, in your opinion, was the main message of the cartoon in Source F? Explain your answer with reference to Source E.                             (3 marks) (b) Identify one general misunderstanding of the impact of the First World War on women’s status, according to the author of Source F. Explain your answer with reference to Source F.                                           (3 marks) (c) Did the First World War bring about a better Europe? Explain your answer with reference to Sources E and F, and using your own knowledge of the development of Europe up to 1929.                                              (7 marks)</p></div></div><div class="page" id="dbq_p36"><div class="pagenum">Page 36</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source E. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The main message of the cartoon in Source E is to criticize the selfishness of France that she was not willing to maintain peace.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>In the cartoon above (Then), the caption is ‘Our affair’, which shows that France requested Britain, Italy and the US to help France to fight against Germany and maintain the peace. However, in the cartoon below (now), Britain, Italy and the US brought ‘suggestions’ and ‘ideas’, which represent ‘peaceful means’ to discuss with France to maintain peace but France said it is ‘MY affair’ and rejected their suggestion. // It shows that France thinks that she was not responsible to maintain world peace. Therefore, the cartoon criticized France of not sharing the responsibility to maintain world peace.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Q.3 (b) Identify one general misunderstanding of the impact of the First World War on women’s status, according to the author of Source F. Explain your answer with reference to Source F. (3 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>answer with reference to Source F. (3 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The general misunderstanding is that WWI significantly enhanced the women’s status. However, it only slightly enhanced.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td></td>
+    <td>From Source F, the source mentions ‘before the First World War, feminist movements had been relatively strong, especially in pressing for the vote for women’. It shows that although some European countries granted women voting right after WWI, we should not exaggerate the impact of WWI because main cause is strong feminist movements before WWI. Moreover, it mentions ‘France extended the franchise to women only in 1944, Italy in 1946, Romania and Yugoslavia the same year, Belgium in 1948’. It shows that some European countries did not grant voting right to women after WWI. Therefore, WWI only had very slight impact on enhancing the women’s status rather than significant increase.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p37"><div class="pagenum">Page 37</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>development of Europe up to 1929. (7 marks)</th>
+  </tr>
+</table>
+<p class="prose">Q.3 (c) Did the First World War bring about a better Europe? Explain your answer with reference to Sources E and F, and using your own knowledge of the development of Europe up to 1929.                              (7 marks)</p>
+<h4 class="sec-header">I partly agree think that WWI brought about a better Europe up to 1929.</h4>
+<p class="prose">Did not bring about a better Europe</p>
+<h4 class="sec-header">I would explain why WWI did not bring about a better Europe first. Politically,</h4>
+<p class="prose">WWI did not bring a better Europe up to 1929 because Europe was not peaceful after WWI. Source E shows that France rejected the peaceful suggestions proposed by other powers. France was not willing to share the responsibility to maintain world peace in 1923. Therefore, WWI did not bring a more peaceful Europe in the 1920s. From my own knowledge, the First World War caused severe economic destruction for European countries. Many European nations&#x27; infrastructure and transportation facilities were devastated, and most countries in Europe suffered significant losses due to the war, with their economies and infrastructure severely damaged. For example, Britain&#x27;s exports fell from 13% of global exports in 1913 to about 10% by 1929. Due to the severe economic destruction caused by the war, the situation did not improve. from my own knowledge, the PPC caused the rise of Fascism in 1922, which threatened European peace. Italy was dissatisfied with not obtaining Dalmatia and the port of Fiume, and many Italians supported the commitment to seek national glory and reclaim the land they believed was rightfully theirs. Thus, World War I contributed to the rise of fascism, jeopardizing peace in Europe, exemplified by Italy&#x27;s bombing of the Greek island of Corfu in 1923. Brought about a better Europe However, WWI also brought about a better Europe. WWI enhanced the women’s social status. Source F mentions that ‘the recognition of the vital contribution by women in war effort had led to a change in the attitude towards women’s suffrage, and after the war women had been given the vote in most of Europe’. It reflects that WWI made more people realize contribution of the women and enhanced women status. It paved the way for gender equality. Therefore, it brought about a better Europe. From my own knowledge, the establishment of the League of Nations after World War I helped resolve European conflicts in the 1920s, making Europe more peaceful. For example, the conflict between Sweden and Finland over the Å ran Islands (雅蘭群島) was resolved in 1920. It shows that the League was successful in maintaining peace and improving the situation in Europe. Therefore, I partly agree that WWI brought about a better Europe up to 1929.</p></div></div><div class="page" id="dbq_p38"><div class="pagenum">Page 38</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p38_268.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p38_269.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p39"><div class="pagenum">Page 39</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2017</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2017 Q.3 5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p39_274.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p39_275.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p40"><div class="pagenum">Page 40</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p40_280.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p41"><div class="pagenum">Page 41</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p41_285.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p42"><div class="pagenum">Page 42</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p42_290.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p43"><div class="pagenum">Page 43</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p43_295.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p44"><div class="pagenum">Page 44</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p44_300.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p45"><div class="pagenum">Page 45</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2017</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2017 Q.3 5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p45_309.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p45_310.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p46"><div class="pagenum">Page 46</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p46_315.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p47"><div class="pagenum">Page 47</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p47_320.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p48"><div class="pagenum">Page 48</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p48_325.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p49"><div class="pagenum">Page 49</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p49_330.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p50"><div class="pagenum">Page 50</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p50_335.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p51"><div class="pagenum">Page 51</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p51_340.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_52"><h3>2018 DBQ — Factors of WWI</h3></div><div class="page" id="dbq_p52"><div class="pagenum">Page 52</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE C The following is adapted from a scout handbook written by British Lieutenant-General Robert Baden Powell, father of modern scouting. The handbook, published in 1908, depicts his early ideas of scouting. People say that we have no patriotism nowadays, and that therefore our British Empire will fall to pieces like the great Roman Empire did, because its citizens became selfish and lazy, and only cared for amusements. I am not so sure about that. I am sure that if you boys will keep the well-being of your country in your eyes above everything else, our Empire will go on all right. But if you don’t do this, there is very great danger, because we have many enemies abroad, and they are growing daily stronger and stronger. ‘Country first, self second’ should be your motto. Remember it is going to be the business of everyone of you to keep our national flag flying, even if you have to bleed for it – just as your forefathers did before you. HKDSE 2018 Q.3</p></div></div><div class="page" id="dbq_p53"><div class="pagenum">Page 53</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Motion: ‘The Triple Entente was an unnecessary policy of Britain’</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>For</strong></td>
+    <td>Against<br><span class="table-sub">The Triple Entente could not balance the Triple Alliance – its supposed object. We must be careful, for ententes, like marriages, were easier to enter into than to get out of. Our present misguided policy was making a reconciliation with Germany impossible. - The secrecy of the Entente was problematic. No one knew exactly what it was, but if it was an alliance, it fulfilled no useful function; and if it was, it was a challenge well calculated to provoke Germany, and so produce a nightmare in Europe.</span></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Voting by the audience after the debate – for the motion, 96; against it, 60.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) What can you conclude from Source C about the nature of scouting at the time? Explain your answer with reference to Source C. (4 marks) (b) Identify the Source D the common concern of both sides when debating about the necessity of the Triple Entente. Explain your answer with reference</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p54"><div class="pagenum">Page 54</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>the time? Explain your answer with reference to Source C. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Nature</strong></td>
+    <td></td>
+    <td>According to Source C, the nature of scouting was patriotic.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. First clue + explain</th>
+    <th>Firstly, source C indicates that ‘if you boys will keep the well-being of your country in your eyes above everything else, our Empire will go on all right.’ and ‘Country first, self second’. // It shows that he hopes the scouts could put the national interest and security as priority over personal interest. Therefore, they are patriotic.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Second clue + explain</strong></td>
+    <td>Secondly, source C indicates that the scouts should ‘keep our national flag flying, even if you have to bleed for it.’ // It reflects that the scouts should sacrifice themselves to protect the country when national security was threatened. Therefore, they were patriotic.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Identify the Source D the common concern of both sides when debating about the necessity of the Triple Entente. Explain your answer with reference to Source D. (3 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The common concern is whether the Triple Entente could maintain world peace / counter Germany.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. For Side</strong></td>
+    <td>Firstly, the “For” Side indicates that ‘Our present misguided policy was making a reconciliation with Germany impossible’ and ‘if it was, it was a challenge well calculated to provoke Germany’. It reflects that ‘For’ side concerns that the alliance would worsen the Anglo-German relations and threatened world peace and finally produced ‘a nightmare in Europe.’</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>3. Against Side</th>
+    <th>Secondly, the ‘Against’ side indicates that ‘if it contributed to European peace, that was ample justification’ and ‘without it war would be inevitable’. It reflects that it supported the Triple Entente because they think it could preserve peace and avoid war. Therefore, both side concerns that whether the Triple Entente could maintain peace.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p55"><div class="pagenum">Page 55</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>the historical development of Europe up to 1914. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I don’t agree with the statement. According to Source C, the British nationalism made war inevitable. Source C indicates that the scouts should believe ‘country first, self second’ and ‘keep our national flag flying, even if you have to bleed for it’. // It shows that the British was driven by nationalism to protect British national interest and security. When the enemies threatened Britain, the British were encouraged to protect security of the country in bloodshed rather than peaceful ways. It made war inevitable. According to Source D, it indicates that ‘for Germany the one necessary policy was expansion.’ // It shows that Germany was affected by nationalism to adopt foreign expansion. It threatened security of other European countries and paved the way to the formation of the Triple Entente. The formation of two opposing camps worsened their relations and made war inevitable. From my own knowledge, Austria-Hungary, supported by Pan-Germanism, sought to expand into the Balkans. Besides, Serbia promoted the Greater Serbia Movement to expand its influence in the Balkans and establish a stronger Serbia. This led to conflicts between the two sides and caused the Sarajevo assassination and the outbreak of WWI in 1914. Additionally, both Germany and Russia supported Austria-Hungary and Serbia due to nationalism, which further escalated the scale of the war inevitably. From my own knowledge, France determined to take revenge on Germany after 1871. Influenced by French revanchism, France formed the Triple Entente with Britain and Russia in 1907 to counter Germany, which deteriorated relations between the two camps and ultimately led to the outbreak of war. Moreover, French revanchism motivated France to restore its power and prestige through territorial expansion. It caused the outbreak of two Moroccan Crises in 1905 and 1911, which paved the way to the outbreak of WWI. From my own knowledge, Germany was driven by Pan-Germanism to expand colonies and naval power to challenge British Hegemonism. For example, Germany passed 5 Fleet Acts in 1898 to 1912 to strengthen the naval power. After facing German challenge, Britain abandoned the Splendid isolationist policy and formed the Triple Entente with France and Russia in 1907 to counter Germany. It caused the formation of two opposing camps and paved the way for WWI. Therefore, it made war inevitable.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p56"><div class="pagenum">Page 56</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p56_361.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p57"><div class="pagenum">Page 57</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2018 Q.3 5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p57_366.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p57_367.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p58"><div class="pagenum">Page 58</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p58_372.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p59"><div class="pagenum">Page 59</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p59_377.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p60"><div class="pagenum">Page 60</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p60_382.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p61"><div class="pagenum">Page 61</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2018 Q.3 5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p61_387.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p61_388.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p62"><div class="pagenum">Page 62</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p62_393.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p63"><div class="pagenum">Page 63</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p63_398.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p64"><div class="pagenum">Page 64</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2018 Q.3 5** Sample #3</p></div><div class="figure"><img src="../images/dbq_p64_403.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p64_404.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p65"><div class="pagenum">Page 65</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p65_409.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p66"><div class="pagenum">Page 66</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p66_414.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p67"><div class="pagenum">Page 67</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p67_419.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p68"><div class="pagenum">Page 68</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p68_424.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_69"><h3>2020 DBQ — Conflicts and Peace-keeping</h3></div><div class="page" id="dbq_p69"><div class="pagenum">Page 69</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1901</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">War and peace before the First World War SOURCE G The following table shows all the Nobel Peace Prize winners before the outbreak of the First World War. The Nobel Peace Prize is conferred on those who work for fraternity between nations, the abolition of reduction of standing armies and for the holding and promotion of peace congresses. The Nobel Peace (in physics, chemistry, physiology or medicine, literature and peace) were first presented in 1901. HKDSE 2020 Q.4</p></div><div class="figure"><img src="../images/dbq_p69_429.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p70"><div class="pagenum">Page 70</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE H The following is adapted from a cartoon published in a British magazine in 1912, when the Balkan Crisis was still ongoing. Edward Grey was then Secretary for Foreign Affairs of Britain. Sleeping Beauty is a Western fairy tale in which the princess falls into a deep sleep due to a curse cast upon her. Prince Charming then comes to her rescue to liberate her from the evil spell by kissing her.</p></div><div class="figure"><img src="../images/dbq_p70_434.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p71"><div class="pagenum">Page 71</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) Conclude from Source G two types of peacekeeping efforts which were carried out in the period. Explain your answer with reference to Source G.           (4 marks) (b) What do you think was the cartoonist’s view towards the prospect of peace? Explain your answer with reference to Source H.                      (3 marks) (c) ‘Peacekeeping was a stronger trend than military rivalry in the period 1900-14.’ Do you agree? Explain your answer with reference to Sources G and H and using your own knowledge on Europe’s historical development in the above period. (8 marks)</p></div></div><div class="page" id="dbq_p72"><div class="pagenum">Page 72</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(4 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st Effort</strong></td>
+    <td>The first method is forming transnational organizations to promote cooperation and maintain world peace. Source mentions that Frederic Passy (winner in 1901) and William Cremer (winner in 1903) are ‘Founder of Inter-Parliamentary Union’. It reflects that different countries cooperated to set up transnational organizations to improve communication and maintain world peace.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd Effort</strong></td>
+    <td>The second method is using international law to solve conflicts. Institute of International Law won the prize in 1904 because it ‘promoted international arbitration as adopted in two Hauge Conference.’ It reflects that the international community promoted to solve the international conflicts by international law and arbitration.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. 3rd Effort</strong></td>
+    <td>The third method is organizing post-war peace-keeping conferences to solve the conflicts. Source G mentions that USA president Roosevelt (winner in 1906) ‘negotiating peace in the Russo-Japanese War in 1904-05’. It reflects that the powers would intervene in the war and organize post-war conference to solve the conflicts and settle the post-war arrangement to maintain world peace.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(Two answers are sufficient) (b) What do you think was the cartoonist’s view towards the prospect of peace? Explain your answer with reference to Source H. (3 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. View</strong></td>
+    <td>The cartoonist thinks that British intervention could solve the Balkan crisis and maintain world peace successfully.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td>Prince Charming (Edward Grey, Secretary for Foreign Affairs of Britain) was approaching Sleeping Beauty (Peace) and attempted to kiss her. // According to the story, Sleeping Beauty would wake up after Prince Charming kisses her. Therefore, the cartoonist thinks that British intervention could solve Balkan crisis and bring peace to Europe.</td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p73"><div class="pagenum">Page 73</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>period. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I don’t agree with this statement. Subject A I would discuss the peace-keeping trend in 1900-14 first. According to Source G, the international community initiated transnational cooperation to maintain world peace. Source mentions that Frederic Passy (winner in 1901) and William Cremer (winner in 1903) are ‘Founder of Inter-Parliamentary Union’. It shows that European countries cooperated together to set up transnational organizations to solve crisis and maintain world peace. According to Source G, the powers organized post-war conference to solve the conflicts of war. Source G mentions that USA president Roosevelt (winner in 1906) ‘negotiating peace in the Russo-Japanese War in 1904-05.’ It reflects that the powers mediated conflict to realx tension of war and maintain world peace. (Only need to write one point of Source G) According to Source H, British intervention in Balkan Crisis could solve the crisis. The prince charming (Edward Grey, Secretary for Foreign Affairs of Britain) was approaching Sleeping Beauty (Peace) and attempted to make her wake up by kissing her. According to the story, angel of peace would wake up. It reflects that British intervention could solve Balkan Crisis and bring peace to Europe. From my own knowledge, the powers organized disarmament conferences to relieve the tension of arms race and improve relation to maintain world peace. For example, the European powers organized two Hague conferences in 1899 and 1907 to discuss disarmament and promote to solve conflicts by peaceful ways. From my own knowledge, the powers organized conference to solve the conflicts after the outbreak of pre-war crisis. For example, the powers organized the Algeciras Conference in 1906 to solve the First Moroccan Crisis. Moreover, the Balkans League and Ottoman Empire signed the Treaty of London to settle the First Balkan War in 1913. (Only need to write one point for own knowledge) Subject B I would discuss the trend of military rivalry now. According to Source H, ‘the Balkan crisis was still going on’ in 1912 and the Sleeping Beauty (Peace) was sleeping. It reflects that the First Balkan War broke out between Balkans League and Ottoman Empire, which threatened the world peace in 1912.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p74"><div class="pagenum">Page 74</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">From my own knowledge, the powers had colonial competition and pre-war crisis, which created military rivalry. For example, Germany and France determined to expand influence to Morocco which caused the Two Moroccan Crises in 1905 and 1911. Moreover, Austria-Hungary annexed Bosnia and Hercegovina in 1908 to expand the sphere of influence which caused the Bosnian Crisis. Comparison In comparison, military rivalry was stronger than peacekeeping. Although conflicts between the great powers were resolved peacefully, this did not effectively maintain peace. For example, while the Algeciras Conference resolved the First Moroccan Crisis, the Second Moroccan Crisis still occured in 1911. It shows that the great powers’ colonial aggression had not been addressed. Additionally, both Hague Conferences failed. It shows that European arms race was not yet resolved. Finally, the First World War broke out due to Austria-Hungary and Serbia&#x27;s unwillingness to make concessions after the assassination. Therefore, I do not agree. If Agree In comparison, peacekeeping was stronger than military rivalry. While conflicts broke out between the great powers, they were often resolved peacefully. For instance, the Algeciras Conference resolved the First Moroccan Crisis. France agreed to cede part of the Congo colony to Germany after the outbreak of the Second Moroccan Crisis to resolve the crisis. Besides, the Treaty of Bucharest was signed in 1913 to settle the Second Balkan War. Moreover, the alliance system was primarily defensive in nature and helped maintain the balance of power to prevent war. Therefore, I agree.</p></div></div><div class="page" id="dbq_p75"><div class="pagenum">Page 75</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p75_455.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p76"><div class="pagenum">Page 76</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2020</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2020 Q.4 5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p76_460.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p76_461.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p77"><div class="pagenum">Page 77</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p77_466.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p78"><div class="pagenum">Page 78</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p78_471.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p78_472.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p79"><div class="pagenum">Page 79</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p79_477.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p79_478.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p79_479.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p80"><div class="pagenum">Page 80</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2020</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2020 Q.4 5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p80_484.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p80_485.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p81"><div class="pagenum">Page 81</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p81_490.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p82"><div class="pagenum">Page 82</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p82_495.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p82_496.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p83"><div class="pagenum">Page 83</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2020</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DBQ 2020 Q.4 5** Sample #3</p></div><div class="figure"><img src="../images/dbq_p83_501.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p83_502.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p84"><div class="pagenum">Page 84</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p84_507.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p85"><div class="pagenum">Page 85</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p85_512.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p86"><div class="pagenum">Page 86</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p86_517.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p87"><div class="pagenum">Page 87</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p87_522.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_88"><h3>2022 DBQ — Conflicts and Peace-keeping (1900-1913)</h3></div><div class="page" id="dbq_p88"><div class="pagenum">Page 88</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2022</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>Event</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1900</strong></td>
+    <td>- The Second German Naval Law was passed in Germany. - A secret agreement was signed between Italy and France.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1904</strong></td>
+    <td>- The Anglo-French Entente was formed. - The Russo-German Commerical Agreement was signed.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1905</strong></td>
+    <td>- The French mission arrived at Fez, Morocco. - Kaiser William II landed at Tangier, Morocco.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1906</strong></td>
+    <td>- The Algeciras Conference began. The Algeciras Act was signed. - The first dreadnought was launched in Britain.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1907</strong></td>
+    <td>- The Anglo-Russian Entente was formed. - The Hague conference was called to propose the limitation of aramments. - The Triple Entente was formed.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1911</strong></td>
+    <td>- The Franco-German agreement on Morocco was signed.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1913</strong></td>
+    <td>- The Treaty of London ended the First Balkan War. - The Treaty of Bucharest ended the Second Balkan War.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p89"><div class="pagenum">Page 89</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a history book. It shows the Anglo-German relations after the Agadir crisis. After the 1911 Agadir crisis, both Britain and Germany showed signs of wanting to improve their tense relations … A British mission was sent to Berlin in February 1912. It was the most ambitious attempt to resolve the Anglo-German antagonism after the Agadir crisis. In the negotiations, Britain attempted to limit naval armaments and preserve its supremacy on the high seas, while Germany sought a political understanding that would guarantee British neutrality in the event of a continental war… Although the mission indicated that Britain and Germany hoped that at least a détente would be possible, the mission failed to achieve any of its objectives and temporarily deteriorated Anglo-German relations… Britain was unwilling to offer any pledge that might oblige it to remain neutral if Germany attacked France. Germany would not accept negotiated limits on its navy in return for anything less than a guarantee of British neutrality. (a) Conclude from Source E one form of peace-keeping effort adopted by European countries in the period 1900 - 13. Cite two clues from Source E to support your answer.                                                       (3 marks) (b) What obstacle hindered an improvement in Anglo-German relations after the Agadir crisis? Cite two clues from Source F to explain your answer.       (4 marks) (c) ‘The situation in Europe remained stable in the period 1900 - 13.’ Do you agree? Explain your answer with reference to Sources E and F and using your own knowledge.                                                    (8 marks)</p></div></div><div class="page" id="dbq_p90"><div class="pagenum">Page 90</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>support your answer. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The Europe countries organized conferences and signed peaceful treaties to solve the conflicts or war.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Firstly, the source mentions that ‘the Algeciras Conference began. The Algeciras Act was signed’ in 1906. It shows that the European countries organized conference to negotiate and signed the act to solve the First Moroccan Crisis. Secondly, the source mentions that ‘the Treaty of London ended the First Balkan War’ and ‘the Treaty of Bucharest ended the Second Balkan War’ in 1913. It shows that the belligerents negotiated the peaceful terms to solve the war. (Since the question is only 3 marks, one clue is enough.)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What obstacle hindered an improvement in Anglo-German relations after the Agadir crisis? Cite two clues from Source F to explain your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Agadir crisis? Cite two clues from Source F to explain your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>Reluctance of making concession hindered an improvement in Anglo-German relations.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td>Firstly, the source mentions ‘Britain was unwilling to offer any pledge that might oblige it to remain neutral if Germany attacked France.’ It shows that Britain only wanted Germany to make concession while she was not willing to satisfy the neutral position, which made Germany not willing to negoatite with Britain. Secondly, the source mentions ‘Germany would not accept negotiated limits on its navy in return for anything less than a guarantee of British neutrality’. It shows that Germany was not willing to disarm because Britain was not willing to make concession. Therefore, rreluctance of making concession hindered an improvement in Anglo-German relations.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p91"><div class="pagenum">Page 91</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I partly agree with this statement. Firstly, European development was stable. Source E mentions that ‘the Treaty of London ended the First Balkan War’ and ‘the Treaty of Bucharest ended the Second Balkan War’ in 1913. It shows that the two Balkan Wars ended after the powers intervened. It did not turn to be a large-scale war. Europe remained stable. Source F mentions that ‘a British mission was sent to Berlin in February 1912. It was the most ambitious attempt to resolve the Anglo-German antagonism after the Agadir crisis’. It shows that Britain attempted to improve relations with Germany and relax the conflicts. Although the mission failed, Britain and Germany tried to negotiate and improve relations to make Europe stable. From my own knowledge, Britain, France, Russia formed the Triple Entente in 1907 to counter the Triple Alliance and split Europe into two opposing camps. Formation of two camps was able to maintaince balance of power and preserve peace. Therefore, Europe was stable. However, European development was also not stable. Source E mentions that ‘French mission arrived at Fez, Morocco’ and ‘Kaiser William II landed at Tangier, Morocco’. It shows that The First Moroccan Crisis broke out between France and Germany in 1905. Both were aggressive towards Morroco. Therefore, Europe was not stable. From my own knowledge, the Second Hague conference (1907) failed to realize disarmament due to mistrust and insincerity of members. Arms race was still serious such as Anglo-German naval race. Britian and Germany competed to build more dreadnoughts. It threatened European stability. From my own knowledge, Austria-Hungary annexed Bosnia and Herzegovina in 1908, which caused the Bosnian Crisis. Moreover, it made Serbia and Russia very discontented because it harmed the Greater Serbia movement and interest of Russia in Balkans. Therefore, it threatened European stability.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p92"><div class="pagenum">Page 92</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p92_543.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p92_544.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p93"><div class="pagenum">Page 93</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">2022 5** Sample #1: 12/15</p></div><div class="figure"><img src="../images/dbq_p93_549.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p93_550.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p94"><div class="pagenum">Page 94</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p94_555.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p95"><div class="pagenum">Page 95</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p95_560.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p96"><div class="pagenum">Page 96</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p96_565.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p96_566.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p97"><div class="pagenum">Page 97</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">2022 5** Sample #1: 11/15</p></div><div class="figure"><img src="../images/dbq_p97_571.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p97_572.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p98"><div class="pagenum">Page 98</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p98_577.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p99"><div class="pagenum">Page 99</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p99_582.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p100"><div class="pagenum">Page 100</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p100_587.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p101"><div class="pagenum">Page 101</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p101_592.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p102"><div class="pagenum">Page 102</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p102_597.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p103"><div class="pagenum">Page 103</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p103_602.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 1 First World War · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

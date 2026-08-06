@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 5 · Hong Kong — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 5 · Hong Kong — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_114">DBQ Bank — Hong Kong</a><ul><li><a href="#sub_dbq_114">DSE 2014 Q.1</a></li><li><a href="#sub_dbq_124">DSE 2016 Q.1</a></li><li><a href="#sub_dbq_130">DSE 2017 Q.1</a></li><li><a href="#sub_dbq_141">HKDSE 2018 Q.1</a></li><li><a href="#sub_dbq_152">DSE 2019 Q.1</a></li><li><a href="#sub_dbq_163">DSE 2020 Q.1</a></li><li><a href="#sub_dbq_177">DSE 2021 Q.1</a></li><li><a href="#sub_dbq_188">DSE 2022 Q.2</a></li><li><a href="#sub_dbq_204">DSE 2024 Q.2</a></li><li><a href="#sub_dbq_215">HKDSE 2025 Q.1</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_114"><h2 class="bigtopic">DBQ Bank — Hong Kong</h2><div class="subtopic" id="sub_dbq_114"><h3>DSE 2014 Q.1</h3></div><div class="page" id="dbq_p114"><div class="pagenum">Page 114</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2014</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>DSE Sample Paper Q.1 HK social development in the period 1960 to 1990s</th>
+    <th></th>
+    <th>P. 115</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE Sample Paper Q.1</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HK social development in the period 1960 to 1990s</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2014 Q.1</strong></td>
+    <td></td>
+    <td>P. 120</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HK contribution to Asia / Role in Asia in the first half of 20th century</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2016 Q.1</strong></td>
+    <td></td>
+    <td>P. 124</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HK Culture in the first half of 20th century</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2017 Q.1 HK political development in the period 1980s to 1990s</strong></td>
+    <td></td>
+    <td>P. 130</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2018 Q.1 HK social development in the period 1967 - 1997</strong></td>
+    <td></td>
+    <td>P. 141</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2019 Q.1 Relationship between HK and China in the period 1900 - 2000</strong></td>
+    <td></td>
+    <td>P. 152</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2020 Q.1 HK political development in the period 1951 - 1997</strong></td>
+    <td></td>
+    <td>P. 163</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2021 Q.1 HK economic development in the period 1900 - 41</strong></td>
+    <td></td>
+    <td>P. 177</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2022 Q.1 HK economic and social development in the second half of 20th century</strong></td>
+    <td></td>
+    <td>P. 188</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2024 Q.1 Role of Hong Kong in the Pacific Rim (1970 - 2000)</strong></td>
+    <td></td>
+    <td>P. 204</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DSE 2025 Q.1 China factor affecting Hong Kong social and economic development (1950 - 1965)</strong></td>
+    <td></td>
+    <td>P. 215</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p115"><div class="pagenum">Page 115</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE A The following is a poster issued by the Family Planning Association of Hong Kong in 1966. DSE Sample Paper Q.1</p></div><div class="figure"><img src="../images/dbq_p115_629.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p116"><div class="pagenum">Page 116</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) Identify one social problem that Hong Kong faced at the time, as reflected in Source A. Explain your answer with reference to Source A.          (1 + 3 marks) (b) Do you think that the poster was still appropriate for illustrating Hong Kong’s social conditions by the end of the 20th century? Explain your answer using your own knowledge.                                                    (4 marks)</p></div></div><div class="page" id="dbq_p117"><div class="pagenum">Page 117</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Problem</th>
+    <th>According to Source A, the problem is that economic burden was heavy and the living environment was poor due to overpopulation.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. First clue &amp; explain</th>
+    <th>Firstly, the poster indicates that ‘Don’t be overburdened. Plan your family.’ It reflects that the government encouraged the family to plan how many children they could afford to reduce the burden of the family. It shows that the family had heavy financial burden due to overpopulation.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second clue & explain</strong></td>
+    <td>Secondly, the poster shows that a man carried a house, and a woman carried many children. They looked very sad, and the living conditions was very crowded and poor. It reflects that it was difficult to afford many children for one house and the living environment was very crowded due to overpopulation.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p118"><div class="pagenum">Page 118</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>using your own knowledge. (4 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The poster was not appropritate for illustrating Hong Kong social conditions by end of the 20th century. Firstly, the birth rate was hugely reduced by the end of the 20th century. Higher educational level and change of traditional mind made the people establish a nuclear family (核心家庭). For example, the average size of a household decreased from 4.5 persons in 1971 to 3.4 in 1991. The economic burden has been reduced because of the decrease of family members and children. Secondly, Hong Kong government implemented housing policies to improve the housing condition of the people in 1970s. Apart from developing new towns to provide more housing for the people. The government also introduced the Ten-year Housing Program and the Home Ownership Scheme in 1973 and 1976 respectively to build more houses and reduce the housing affordability of the people to improve their housing conditions.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p119"><div class="pagenum">Page 119</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p119_646.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p120"><div class="pagenum">Page 120</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2014</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE A The following is adapted from an advertisement in a newspaper published in Hong Kong in the early 1930s. DSE 2014 Q.1</p></div><div class="figure"><img src="../images/dbq_p120_651.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p121"><div class="pagenum">Page 121</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following narrates the early development of Sincere Company Limited. There were four major department stores in China: Sincere, Wing On, The Sun and Sun Sun. The founders of these four large companies were all native sof Zhongshan, Guangdong, who at one time lived in Australia. The time from the early 20th century to the eve of the Sino-Japanese War was a period of vigorous growth of Chinese department stores. They were funded by capital from overseas Chinese, with their prototype set up in Hong Kong. As soon as business proved successful, branches would be set up in Guangzhou and eventually Shanghai, which marked the peak of their prosperity. Their business objective was: ‘To supply everything, with nothing unavailable’. Ma Yingbiao, founder of Sincere Company, became rich in his middle age. He assisted Dr. Sun Yat-sen’s revolutionary activities by generously donating money. After the success of the Revolution, he disregarded fame and wealth, resigned from high and lucrative posts, and put his best efforts in running Chinese-owned industrial and commercial businesses. Ma was a Christian. His companies closed on Sundays so that his employees could go to church, where he would preach in person, Ma also made use of such chances to advocate Dr. Sun’s revolution by propagating democratic ideas and promoting equality among people, including equality between men and women. Some old people recalled that Ma was the first person in Hong Kong to stage shows featuring female models for advertising his company. However, such actions were blamed as morally offensive. Ma was also the first person to invite female cosmeticians from Max Factor, an American cosmetic company, to come to Sincere to do make-up for its customers. (a) Identify two characteristics of modernisation in Hong Kong in the early 20th century. Support your answer with clues from Source A.                (4 marks) (b) What contributions did Hong Kong make to the development of Asia in the early 20th century? Explain your answer with reference to Sources A and B, and using your own knowledge.                                                (7 marks)</p></div></div><div class="page" id="dbq_p122"><div class="pagenum">Page 122</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>century. Support your answer with clues from Source A. (4 marks</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1st Cha + explain</strong></td>
+    <td></td>
+    <td>The first characteristic is internationalization. Source A indicates that Sincere had ‘total of 35 places of business. It reflected that apart from Hong Kong, Sincere Company opened stores in different countries or cities such as Shanghai, Guangzhou and Singapore. It shows that the Hong Kong economy was international.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2nd Cha + explain</th>
+    <th>The second characteristic is diversified economy. Source A indicates that apart from department stores business, Sincere company also runs other businesses such as ‘Fire and Life insurance’, ‘hotel’ and cosmetics production. It reflected that the businesses of Hong Kong corporations were diversified.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p123"><div class="pagenum">Page 123</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Secondly, Hong Kong provided assistance to China against Japanese invasion. Many Hong-Kong-Chinese-formed anti-Japanese salvation organizations (抗日救國組織) launched fund-raising events and transported materials to support China. Hong Kong Chinese businessmen also boycotted the Japanese goods. After Japan occupied Hong Kong in 1941, people in the New Territories formed the Hong Kong Independent Battalion (東江縱隊) to start guerrilla warfare (游擊戰) against Japan. Finally, Hong Kong maintained and promoted the Chinese culture. Many filmmakers escaped to Hong Kong and continued to create Chinese movies after the Japanese invasion of China. It created a very strong foundation for Hong Kong’s movie production. For example, a film company from Shanghai set up United Photoplay Service Limited (聯華影業製片) with a production studio in Hong Kong in 1930. Marking:</p></div><div class="figure"><img src="../images/dbq_p123_667.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_124"><h3>DSE 2016 Q.1</h3></div><div class="page" id="dbq_p124"><div class="pagenum">Page 124</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2016</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>In-patients* Out-patients^</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Chinese treatment</strong></td>
+    <td>Western treatment No. of operations Chinese treatment Western treatment</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1912</strong></td>
+    <td>63.20% 36.80% 86 91.27% 8.73%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1916</strong></td>
+    <td>49.31% 50.69% 244 86.47% 13.53%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1920</strong></td>
+    <td>45.49% 54.51% 311 84.76% 15.24%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1924</strong></td>
+    <td>45.75% 54.25% 366 75.65% 24.35%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1928</strong></td>
+    <td>41.68% 58.32% 171 89.02% 10.98%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1932</strong></td>
+    <td>46.22% 53.78% 701 84.46% 15.54%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1936</strong></td>
+    <td>38.22% 61.78% 1,586 83.08% 16.92%</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>In-patients: Patients who stay in a hospital to receive medical treatment. ^ Out-patients: Patients who receive treatment at a hospital but are not hospitalize.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p125"><div class="pagenum">Page 125</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following is a picture that shows the opening ceremony of the Kwong Wah Hospital (a member hospital of the Tung Wah Group of Hospitals) on 9 October, 1911. Standing in the middle with a high hat is Sir Frederick Lugard, Governor of Hong Kong at the time, and the Chinese around him include members of the Legislative Council, directors of the Tung Wah Hospital, and committee members of the Kwong Wah Hospital. (a) Describe one trend in medical development in Hong Kong as reflected in Source A. Support your answer with clues from Source A.                       (2 marks) (b) Cite one clue from Source B, and explain how the clue you cite reflects that the Kwong Wah Hospital enjoyed high social status at the time.             (2 marks) (c) ‘In the first half of the 20th century, Hong Kong was a city where tradition and modernity co-existed.’ Do you agree? Explain your answer with reference to Source A and B and using your own knowledge.                              (8 marks)</p></div><div class="figure"><img src="../images/dbq_p125_676.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p126"><div class="pagenum">Page 126</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Trend</th>
+    <th>The trend is that the Western treatment became more and more popular in Hong Kong.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th>Source A shows that the in-patients and out-patients for Western treatment increased from 36.8% and 8.73% in 1912 to 54.51% and 15.24% respectively. It even increased to 61.78% and 16.92% respectively in 1936. It shows that the ratio of choosing Western treatment was increasing. Therefore, the Western treatment became more and more popular.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Cite one clue from Source B, and explain how the clue you cite reflects that the Kwong Wah Hospital enjoyed high social status at the time. (2 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>Source B shows that some of the high social status people participated in the opening ceremony of Kwong Wah Hospital in 1911 such as Sir Frederick Lugard, Governor of Hong Kong and some members of Legislative Council. Since Kwong Wah Hospital successfully invited them to join the ceremony, it shows that Kwong Wah Hospital enjoyed high social status.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p127"><div class="pagenum">Page 127</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Source A and B and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. Source A shows that more people chose Western treatment for in-patients (61.78%) while more people chose Chinese treatment for out-patients (83.08%) in 1936. It shows that both of Western treatment and Chinese treatment were accepted by the people in 1936. Therefore, the medical development showed that the tradition and modernity co-existed in Hong Kong. Source B showed that some people participating in the opening ceremony wore Western clothes. For example, Sir Frederick Lugard, Governor of Hong Kong, wore high hat and Western suit. At the same time, most of Chinese wore traditional Chinese clothes. Therefore, the attire showed that the tradition and modernity co-existed in Hong Kong. From my own knowledge, there were many modern Western-style architectures in Hong Kong. For example, the Flagstaff House was built in 1846 and Murray House was built in 1844 in Stanley. At the same time, there were many traditional Chinese style buildings in Hong Kong such as Tin Hau Temple in Causeway Bay and Tai Fu Tai Mansion in San Tin. Therefore, the Hong Kong architectures showed that tradition and modernity co-existed. From my own knowledge, traditional ‘cooked food stalls’ were very popular in Hong Kong while there were some modern and high-class hotel restaurants such as The Peninsula Hong Kong. The cuisine shows tradition and modernity co-existed in Hong Kong. From my own knowledge, Hong Kong people celebrated traditional Chinese festivals such as Chinese New Year and Mid-Autumn Festival and Western festivals such as Halloween, Easter and Christmas at the same time. The festival shows tradition and modernity co-existed in Hong Kong.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p128"><div class="pagenum">Page 128</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample: 7/8</p></div><div class="figure"><img src="../images/dbq_p128_689.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p128_690.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p128_691.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p129"><div class="pagenum">Page 129</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p129_696.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_130"><h3>DSE 2017 Q.1</h3></div><div class="page" id="dbq_p130"><div class="pagenum">Page 130</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2017</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE A The following is extracted from a survey concerning the question of Hong Kong’s future, conducted by a pressure group of Hong Kong in 1982, when the talks between China and Britain about the future of Hong Kong were about to begin. Preferred Situation of Hong Kong after 1997 To maintain status quo as a British colony ………………………..……………. 70% To become a trust territory*………………………..………………………..….. 15% To be taken back by China and under Chinese administration ……………..…… 4% None of the above ……………..……………..……………..……………..…….. 2% Don’t know ……………..……………..……………..……………..……………. 9%</p>
+<ul class="content-list"><li>Trust territory: a non-self-governing territory placed under the United Nations</li></ul>
+<p class="prose">SOURCE B The following extract is the translated lyrics of a song from 1990 by Sam Hui, a Cantonese pop singer. While determined to stay on board this boat, Let’s together keep it undamaged. Difficulties and challenges we face bravely, To ensure the boat never overturns. Hong Kong is my heart, a determined heart.</p>
+<h4 class="sec-header">I am extremely reluctant to migrate overseas to became a second-class citizen.</h4>
+<h4 class="sec-header">I must stay confident, and build a solid foundation.</h4>
+<p class="prose">By doing my part with best efforts, I’ll surely break through and overcome darkness. DSE 2017 Q.1</p></div></div><div class="page" id="dbq_p131"><div class="pagenum">Page 131</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) (i) Infer from Source A one anxiety among the Hong Kong people about the future of Hong Kong. Explain your answer with reference to Source A.         (3 marks) (ii) Did the anxiety you identified in (a)(i) still exist in 1990? Explain your answer with reference to Source B.                                       (2 marks)\ (b) ‘The question of Hong Kong’s future enhanced Hong Kong people’s political awareness.’ Do you agree? Explain your answer with reference to Sources A and B, and using your own knowledge of the development of Hong Kong up to 1997. (7 marks)</p></div></div><div class="page" id="dbq_p132"><div class="pagenum">Page 132</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>5</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>future of Hong Kong. Explain your answer with reference to Source A. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Anxiety</strong></td>
+    <td></td>
+    <td>They worried that Hong Kong would be ruled by China after being returned to China in 1997.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th>From the table, only 4% Hong Kong people were willing to be ruled by China. Oppositely, 70% people wanted to remain the same status under British rule and 15% people wanted to become a trust territory.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Explain</strong></td>
+    <td>It proves that most of the Hong Kong people wanted to remain the current political situation and worried about the rule and administration under China after 1997.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a)(ii) Did the anxiety you inferred in (a)(i) still exist in 1990? Explain your answer with reference of the development of Hong Kong up to 1997. (2 marks) Answer1:</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.</strong></td>
+    <td>The anxiety in (a)(i) still existed in 1990.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>The lyrics ‘Difficulties and challenges we face bravely’ or ‘overcome darkness’ encouraged the HK people to face the ‘darkness’ bravely which proves that the HK people still worried about the dark political situation.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer2:</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.</strong></td>
+    <td>The anxiety in (a)(i) still existed in 1990.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>From the lyrics: ‘I am extremely reluctant to migrate overseas’, Sam Hui tried to encourage the HK people not to immigrant which proves that the trend of immigration overseas was very serious in 1990s</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p133"><div class="pagenum">Page 133</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. From Source A, the survey was conducted by a pressure group in Hong Kong in 1982 to know the Hong Kong people’s view on the question of Hong Kong’s future. It shows that the question of Hong Kong’s future triggered the concerns of pressure groups and people, which enhanced the political awareness. // Moreover, only 9% Hong Kong people answered ‘Don’t know’ in the survey. It reflects that most of Hong Kong people (91%) have considered and had their view on question of Hong Kong’s future. Therefore, it enhanced the political awareness. From Source B, The song mentions ‘difficulties and challenges we face bravely’ and ‘overcome darkness’. It showed that the question of Hong Kong’s future caused political instability and the song encouraged the people to overcome. Therefore, it enhanced the people’s political awareness. // Moreover, the song mentions ‘I am extremely reluctant to migrate overseas.’ It shows that many people immigrated because they are concerned about Hong Kong’s future. Therefore, it enhanced their political awareness. From my own knowledge, the Sino-British Joint Declaration set the outline of ‘Hong Kong people ruling Hong Kong’, ‘One country two systems’ and ‘High degree of autonomy’. In order to cultivate more Chinese political elites to rule Hong Kong after 1997, the government implemented representative governments. For example, the Legislative Council implemented the first direct election in 1991 and abolished all appointed seats in 1995. Since the Hong Kong people were granted more political power and voting right, it enhanced their political awareness. From my own knowledge, the Hong Kong people cared about more the political development of China and Hong Kong after signing of the Sino-British Joint Declaration. For example, around 1 million people organized demonstrations after the Tiananmen Square protests of 1989. It therefore enhanced the political awareness of Hong Kong people. They were active to participate in elections to vote for the parties which could represent their opinion. For example, 14 out of 18 direct elected seats in the Legislative Council were democrats (民主派人士) in 1991. From my own knowledge, since the Hong Kong people worried about the future of Hong Kong, they supported some Chinese political parties to fight for more freedom and democracy for them before 1997 to secure the future. Therefore, it caused the rise of political parties. For example, the DAB was established in 1992, the Liberal Party was set up in 1993 and the Democratic Party was set up in 1994. It shows that the question of Hong Kong’s future enhanced Hong Kong people’s political awareness.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p134"><div class="pagenum">Page 134</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p134_717.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p134_718.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p134_719.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p135"><div class="pagenum">Page 135</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p135_724.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p135_725.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p136"><div class="pagenum">Page 136</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p136_730.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p137"><div class="pagenum">Page 137</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p137_735.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p138"><div class="pagenum">Page 138</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p138_740.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p139"><div class="pagenum">Page 139</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p139_745.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p140"><div class="pagenum">Page 140</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p140_750.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_141"><h3>HKDSE 2018 Q.1</h3></div><div class="page" id="dbq_p141"><div class="pagenum">Page 141</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2018</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE A The following is adapted from the cover of a comic book published in Hong Kong in 1974. 臭香港漫畫 : Smelly Hong Kong Comics 隨地吐痰，罰款一仟 : Fine for spitting - $1000 月薪千元 : Monthly salary - $1000 Note:</p>
+<ul class="content-list"><li>Normally, the penalty for spitting at the time ranged from HK$15 to HK$ 100</li></ul>
+<p class="prose">- ‘369’ was the number assigned to the policeman. HKDSE 2018 Q.1</p></div><div class="figure"><img src="../images/dbq_p141_755.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p142"><div class="pagenum">Page 142</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following is adapted from a feature about Hong Kong written by a mainland Chinese reporter, published in 1997. Generally speaking, the people of Hong Kong do appreciate the work of its police force, which acts in a civilized and friendly manner. A lawyer who came from the mainland to work in Hong Kong told me that he once reported the loss of his identity card to a policeman nearby. Before he arrived at his office, he had already received a call from the same policeman, informing him that his card had been found. Upon picking up his card, the lawyer was so pleased that he offered the policeman 500 dollars as a sign of gratitude. His offer was gently declined. Under the rule of the British Hong Kong government, the ‘Royal Police Force’ had always upheld its stand of political neutrality. For this reason, many policemen appeared unusually calm with regard to the historic event of Hong Kong’s return to China. The majority of them kept silent on political issues. When I did reporting in the New Territories, it happened that the Colonial Police Long Service Medal was awarded for the last time by the Hong Kong Police Force under the British Hong Kong government. All the police awardees looked very pleased. When I asked a few of them what they thought of the term ‘colony’, they basically replied that the term did not bother them, as they had become used to it. I could not help but feel sad about that. (a) What, in your opinion, was the main message of the cartoon in Source A? Explain your answer with reference to Source A.                             (3 marks) (b) What was the attitude of the author of Source B towards the Royal Hong Kong Police? Explain your answer with reference to Source B.                (4 marks) (c) ‘The colonial government of Hong Kong demonstrated an ability to improve its governance in the period 1967-97.’ Do you agree? Explain your answer with reference to Source A and B and using your own knowledge.                    (8 marks)</p></div></div><div class="page" id="dbq_p143"><div class="pagenum">Page 143</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Explain your answer with reference to Source A. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Main message</strong></td>
+    <td>The police were corrupt and failed to maintain social order.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + In the background of the cartoon, there was no police enforcement Explain when the citizens were stolen and threatened. It reflects that the police failed to maintain social order. Moreover, the ‘369’ police arrested a citizen and said, ‘Fine for spitting – 1000’. However, the normal penalty for spitting at the time only ranged from HK$15 to HK$ 100. It reflects that the police wanted to take the extra fine as personal gain, which shows the corruption problem of the police. (b) What was the attitude of the author of Source B towards the Royal Hong Kong Police? Explain your answer with reference to Source B. (4 marks)</th>
+    <th>2. Clue + Explain</th>
+    <th></th>
+    <th>In the background of the cartoon, there was no police enforcement when the citizens were stolen and threatened. It reflects that the police failed to maintain social order. Moreover, the ‘369’ police arrested a citizen and said, ‘Fine for spitting – 1000’. However, the normal penalty for spitting at the time only ranged from HK$15 to HK$ 100. It reflects that the police wanted to take the extra fine as personal gain, which shows the corruption problem of the police.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Kong Police? Explain your answer with reference to Source B. (4 marks)</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Attitude 1 + clue + explain</strong></td>
+    <td></td>
+    <td>According to Source B, the author was admirable and positive towards the police. The author said, ‘the people of Hong Kong do appreciate the work of its police force, which acts in a civilized and friendly manner’. It reflects that he thinks that the work of policemen was very effective and was admired by the people. Therefore, he is admirable to Royal HK Police.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td></td>
+    <td>Oppositely, the author was also dissatisfied and negative towards the police. The author said when he ‘asked a few of them what they thought of the term ‘colony’, they basically replied that the term did not bother them, as they had become used to it. I could not help but feel sad about that.’ It reflects that he thinks the policemen do not feel shameful of the colonial governance, which make the author feel sad and ironic.</td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p144"><div class="pagenum">Page 144</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Source A and B and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. In terms of efficiency of police, according to Source A, the enforcement was not efficient. Some people were stolen and threatened in the background of the cartoon, but no police enforced it. It reflects that enforcement was not efficient to stop the crime. // However, according to Source B, the author’s friend lost the identify card but ‘before he arrived at his office, he had already received a call from the same policeman, informing him that his card had been found.’ It reflects that the policemen were very efficient to satisfy the request from the citizens. Efficiency improved a lot in 1997. It reflects that Hong Kong government improved the governance in 1997. In terms of solving corruption, according to Source A, the police arrested a citizen and said, ‘Fine for spitting – 1000’. However, the normal penalty for spitting at the time only ranged from HK$15 to HK$ 100. It reflects that there was a corruption problem in 1974. // However, according to Source B, the author’s friend ‘offered the policeman 500 dollars as a sign of gratitude’ but was rejected. It reflects that the policemen would not receive money from the citizens privately, problem of corruption was solved. Hong Kong government improved the governance in 1997. From my own knowledge, in terms of housing policies, the people’s living environment in the 1960s and early 1970s was very poor. Many people lived in the wooden house and low-cost house (廉租屋). However, the government implemented the Ten-year housing programe (十年建屋計劃) in 1973 and the Home Ownership Scheme (居者有其屋計劃) in 1976. High-quality houses were supplied to people with lower price. It significantly improved the people’s living conditions and standard. It shows that Hong Kong government improved the governance in 1967 – 97. From my own knowledge, in terms of education, Hong Kong only had 2 universities and did not implement compulsory education in the late 1960s and early 1970s. Therefore, the education level was low. However, the government implemented 9-years compulsory education in 1978. Moreover, many schools and tertiary institutions were built such as the Hong Kong University of Science and Technology (香港科技大學) in 1988. It shows that the government provided more high-quality education to the people and enhanced education level. Therefore, it improved the governance. From my own knowledge, in terms of infrastructure, there was lack of infrastructure in the late 1960s. However, the government invested resources to improve infrastructure and public transport system such as the Cross-Harbour Tunnel (紅隧) (1972), MTR (1979) and the Tsing Ma Bridge (青 馬大橋) (1997). It could improve the transport system and promote development of urbanization.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p145"><div class="pagenum">Page 145</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Therefore, it shows that the government improved governance. Marking:</p></div><div class="figure"><img src="../images/dbq_p145_772.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p146"><div class="pagenum">Page 146</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p146_777.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p146_778.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p147"><div class="pagenum">Page 147</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p147_783.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p148"><div class="pagenum">Page 148</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p148_788.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p149"><div class="pagenum">Page 149</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p149_793.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p149_794.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p150"><div class="pagenum">Page 150</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample (2) // C 題: 8/8</p></div><div class="figure"><img src="../images/dbq_p150_799.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p151"><div class="pagenum">Page 151</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p151_804.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p151_805.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_152"><h3>DSE 2019 Q.1</h3></div><div class="page" id="dbq_p152"><div class="pagenum">Page 152</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1919</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE A The following extracts are adapted from two announcements published in two Shanghai newspapers in May 1919. Extract 1: Announcement from the &#x27;Pleading to Use Chinese Products Society&#x27; of Shanghai Pudong Middle School Alas! For a long time our nation has been bullied by Japan, which has been getting more ambitious recently by intending to annex our Qingdao. Yet Qingdao is the gate to our Shandong. If Qingdao falls, Shandong will fall too. And if Shandong falls, China will subsequently fall as well. In that case, this ancient nation of ours with thousands of years of history will perish in the hands of the Japanese. It hurts! It hurts! We have been thinking: Japan is a nation of commerce, with most of its goods being sold to our country; if our people can work together with a unified heart to refuse to buy and use Japanese goods, then they will lose their markets, and the Japanese people will immediately fall into poverty, and the Japanese treasury will immediately be empty and void of money. Therefore, boycotting Japanese goods will be more than effective in putting Japan to death. Extract 2: The Sincere Company Will Not Sell Japanese Goods from 23 April Onwards &#x27;Every man is accountable to his nation&#x27;s rise of fall.&#x27; Our Company supports this saying. Therefore, in response to the current public resentment, our Company has already made its resolution. Furthermore, our country faces imminent difficulties and turmoil. Members of our Company are also our nation&#x27;s countrymen, and how could they dare not follow the public&#x27;s steps? In addition to telegraphing our Japanese business counterparts about stopping business with them, we have, today, decided that from Thursday (23 April) onwards, all Japanese goods will be taken off the shelf and not be sold any more, despite that huge loss incurred. This is meant to show our determination to abandon business with the Japanese. Nevertheless, we hope that our patriotic public could, if they have any far-sighted plans for benefiting business and promoting Chinese goods, offer us their advice anytime, so as to enable our Company to acquire help in making progress in our business. This is what we eagerly hope for through making this announcement. Your understanding is humbly requested. DSE 2019 Q.1</p></div></div><div class="page" id="dbq_p153"><div class="pagenum">Page 153</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following is adapted from a news article published in Hong Kong on 21 May 1919. The auction sale of the wreck of a Japanese steamship* had to be abandoned this morning, owing to there not being a single bidder present. In the ordinary way, at such sales there is a large attendance of Chinese and bidding is usually active, which shows that an anti-Japanese boycott is in full swing, though being quietly operated.</p>
+<h4 class="sec-header">A prominent Chinese businessman stated that although the Hongkong Chinese had</h4>
+<p class="prose">decided to exclude the sale or purchase of Japanese goods, there was nothing in the nature of an organized campaign. &#x27;We are living in a British Crown Colony&#x27;, the gentleman said, &#x27;and we realize that it would be unwise to take any action such as could be classed as an organized boycott, for it would put the British authorities in a rather awkward position.&#x27; The reporters were also told that the majority of recent contracts signed by Chinese contained a clause that no Japanese material of any description was to be used, and this appears to be typical of all the attitude of Chinese business houses. *Wrecks of ships that have been damaged due to typhoon or hitting a sunken rock may be auctioned. (a) Which extract in Source A was more anti-Japanese in tone? Explain your answer with reference to Source A.                                       (3 marks) (b) Infer from Source B two characteristics of the Hong Kong Chinese merchants regarding their reaction towards the May Forth Incident at the time. Support your answer with relevant clues from Source B.                           (4 marks) (c) ‘Chinese in mainland China and Hong Kong shared similar views on major events that happened in China in the 20th century.’ Do you agree? Explain your answer with reference to Sources A and B and using your own knowledge.            (8 marks)</p></div></div><div class="page" id="dbq_p154"><div class="pagenum">Page 154</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>answer with reference to Source A. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td></td>
+    <td>Extract 1 was more anti-Japanese.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue 1 + explain</th>
+    <th>Firstly, the tones of Extract 1 were stronger, which would like to put Japan to death. Extract 1 mentions ‘boycotting Japanese goods will be more than effective in putting Japan to death.’ It reflects that they wanted to destruct the Japanese economy and put Japan to death by boycotting. The tone is very strong against Japan. // However, extract 2 is milder. It mentions ‘all Japanese goods will be taken off the shelf and not be sold any more’. They only expressed their stance and the decision of not selling Japanese goods. They did not show a very strong tone against Japan.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Clue 2 + explain</strong></td>
+    <td>Moreover, extract 1 used exclamation mark to show their strong tone against Japanese invasion of Shandong. For example, it mentions ‘It hurts! It hurts!’ It reflects that they were very hostile towards Japan. // However, extract 2 only used ‘imminent difficulties and turmoil’ to describe his feeling towards the invasion of Japan. The tone is milder.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Infer from Source B two characteristics of the Hong Kong Chinese merchants regarding their reaction towards the May Forth Incident at the time. Support your answer with relevant clues from Source B. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Cha1 + explain</strong></td>
+    <td>The first characteristic was boycotting Japanese goods spontaneously. Source B mentions ‘anti-Japanese boycott is in full swing’ and ‘there was nothing in the nature of an organized campaign’. It shows that the Chinese started to boycott the Japanese goods to show their support to China. Therefore, they were spontaneous to boycott Japanese goods.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Cha 2 + explain</strong></td>
+    <td>The second characteristic was considering the political stance of British government. Source B mentions “it would be unwise to take any action such as could be classed as an organized boycott, for it would put the British authorities in a rather awkward position.” It reflects that although the HK Chinese merchants boycotted Japanese goods, they still considered the stance of British government and tried to avoid doing organized activities to hurt the interest of Britain. Therefore, they were rational and considered the stance of government.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p155"><div class="pagenum">Page 155</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with this statement. Firstly, Source A and B also reflects that Chinese in mainland China and Hong Kong were also patriotic in the May Fourth Movement (1919). Extract 1 in source A mentions that ‘boycotting Japanese goods will be more than effective in putting Japan to death’ and extract 2 mentions that ‘all Japanese goods will be taken off the shelf and not be sold any more.’ It reflects that Chinese in mainland China boycotted Japanese goods to fight against the Japanese invasion of Shandong. It shows that they were anti-Japanese and patriotic. Source B also mentions that ‘the auction sale of the wreck of a Japanese steamship had to be abandoned’ and ‘anti-Japanese boycott is in full swing’. It reflects that the Chinese businessmen in Hong Kong also boycotted Japanese goods to support China. It shows that they were anti-Japanese and patriotic. Therefore, they had similar views. From my own knowledge, Sun organized revolutions to overturn the rule of the Qing from 1895 – 1911. Many Chinese in Mainland China supported the revolutions because they were not satisfied with the rule of Qing. At the same time, Hong Kong acted as a revolutionary base. For example, 6 revolutions were organized in Hong Kong. Moreover, the Hong Kong Chinese donated a lot to support the revolutions. It reflects that the Chinese in mainland and Hong Kong also supported revolutions. From my own knowledge, the Chinese people launched a demonstration to protest against Japanese capitalists in 1925. However, they were slaughtered. It caused the May Thirtieth Movement (五卅運 動) in 1925. It also aroused the discontent of Chinese in Hong Kong. More than 140 associations in Hong Kong organized the strikes to support the Chinese people, which caused the outbreak of the Canton-Hong Kong strike (省港大罷工). It shows that they had similar views. From my own knowledge, Chinese people fought against Japan in Mainland after outbreak of the Second Sino-Japanese War in 1937 – 45. At the same time, many Hong Kong people organized anti-Japanese organizations and launched fund-raising events to support China. Moreover, after Japan occupied Hong Kong in 1941, the Hong Kong people formed the Hong Kong Independent Battalion (東江縱隊) to fight against Japan. It shows that they had similar views. From my own knowledge, the Chinese students organized protests to fight for democracy and freedom in 1989, which gained the support from many Chinese people. However, it was suppressed by the PRC. Approximate 1 million HK people organized protest in HK against the suppression of the PRC and showed their support to the Chinese. It shows that they had similar views.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p156"><div class="pagenum">Page 156</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p156_826.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p157"><div class="pagenum">Page 157</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p157_831.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p157_832.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p158"><div class="pagenum">Page 158</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p158_837.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p159"><div class="pagenum">Page 159</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p159_842.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p160"><div class="pagenum">Page 160</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 15/15</p></div><div class="figure"><img src="../images/dbq_p160_847.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p160_848.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p161"><div class="pagenum">Page 161</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p161_853.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p162"><div class="pagenum">Page 162</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p162_858.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_163"><h3>DSE 2020 Q.1</h3></div><div class="page" id="dbq_p163"><div class="pagenum">Page 163</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2020</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Official Title / Occupation</th>
+    <th>Name Ethnic Chinese Governor appointed</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Yes</strong></td>
+    <td>No Yes No</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>President</strong></td>
+    <td>Governor Alexander Grantham ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Official Members</strong></td>
+    <td>Commander British Forces Geoffrey Evans / Eric Mansergh ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Colonial Secretary</strong></td>
+    <td>John Nicoll ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Attorney General</strong></td>
+    <td>John Griffin / Maurice Heenan / George Strickland ✓ ✓ ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Secretary for Chinese Affairs</strong></td>
+    <td>Ronald Todd ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Financial Secretary</strong></td>
+    <td>Geoffrey Follows / Arthur Clarke ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Director of Medical and Health Services</strong></td>
+    <td>Issac Newton / Yeo Kok Cheang ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Chairman of Urban Council</strong></td>
+    <td>Joseph Fehily / Patrick Sedgwick / Kenneth Barnett ✓ ✓ ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Director of Public Works</strong></td>
+    <td>Alexander Weir / Theodore Bowring ✓ ✓ ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Director of Education</strong></td>
+    <td>Doulags Cozier ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Unofficial Members</strong></td>
+    <td>Merchant Chau Tsun-nin ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Merchant</strong></td>
+    <td>Chau Sik-nin ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Lawyer</strong></td>
+    <td>Leo D’ Almada e Castro ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Merchant</strong></td>
+    <td>Philip Cassidy ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Lawyer and Merchant</strong></td>
+    <td>Maurice Watson ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Merchant</strong></td>
+    <td>Lawrence Kadoorie ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Merchant</strong></td>
+    <td>Charles Terry ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Lawyer and Merchant</strong></td>
+    <td>Lo Man-wai ✓ ✓</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Merchant</strong></td>
+    <td>Ngan Shing-kwan ✓ ✓</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p164"><div class="pagenum">Page 164</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following is adapted from a memoir of Patrick Yu Shuk-siu, the first Chinese Crown Counsel in Hong Kong. In 1951, the Legal Department had been looking for a local barrister who could speak as well as read and write Chinese to be the first Chinese Crown Counsel*. The head of the department told me that the police had been pressuring government to appoint a bilingual Chinese Crown Counsel to facilitate a better understanding and working relationship with the Legal Department. In the past years, both the crime rate and the number of criminal trials had steadily and alarmingly risen, thereby considerably increasing the workload of police officers briefing non-Chinese speaking members of the Legal Department. I told him candidly that I was very interested. I was told that there should not be any problem to my being granted expatriate terms by government. It was difficult for me to insist on first receiving a written confirmation of my appointment on my terms before I commenced work. As a Class One officer I was led to assume that appropriate government living quarters would be provided with my job. Living quarters was one of the distinguishing features in the employment of all expatriates. However, in December that year, after working for almost a month as Crown Counsel, I was advised that expatriate terms were not to be granted to me. The primary reason given was that otherwise the floodgates would be open to similar representations from other local employees. I was thus to be paid no more than a minimum flat salary without any living quarters, housing allowance and long leave with pay. I instantly submitted my resignation. I was requested to hold up my resignation, was convinced that the governor would intervene and grant me expatriate terms. However it was all to no avail. In December 1952 I finally quit government service. *A Crown Counsel provides advice to the government concerning legal cases and acts as a prosecutor.</p></div></div><div class="page" id="dbq_p165"><div class="pagenum">Page 165</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) Infer from Source A two characteristics of Hong Kong’s political system in 1951. Explain your answer with reference to Source A.                      (4 marks) (b) With reference to the first paragraph of Source B, identify and explain one administrative problem that Hong Kong government faced in the early 1950s. (3 marks) (c) ‘From 1951 until the end of colonial rule in 1997, Hong Kong had become better with respect to democracy and racial equality.’ Do you agree? Explain your answer with reference to Sources A and B and using your own knowledge.        (8 marks)</p></div></div><div class="page" id="dbq_p166"><div class="pagenum">Page 166</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>1951. Explain your answer with reference to Source A. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st cha + Clue + Explain</strong></td>
+    <td></td>
+    <td>Firstly, the Governor had high political power. Source A mentions that the Governor Alexander Grantham was the Legislative Councils (Legco) president. Moreover, all of the Legco members were appointed by the Governor. It reflects that the Governor had the power to appoint all Legco members. Since they were appointed, most of them would not oppose the Governor. Therefore, Legco was not able to monitor the Governor. The political power was controlled on Governor.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd cha + Clue + Explain</strong></td>
+    <td></td>
+    <td>Secondly, the political status of Chinese was lower than foreigners. Source A mentions that there were only 5 Chinese Legco members. Other 21 members were Non-Chinese. It reflects that the Legco was dominated by non-Chinese. Moreover, there were 1 Chinese and 16 non-Chinese official members. It reflects that the government departments were also dominated by foreigners. Therefore, the political status of Chinese was lower than foreigners.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) With reference to the first paragraph of Source B, identify and explain one administrative problem that Hong Kong government faced in the early 1950s. (3 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td></td>
+    <td>Communication problem due to language barrier.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td></td>
+    <td>Source B mentions that ‘increasing the workload of police officers briefing non-Chinese speaking members of the Legal Department’ and the government were ‘looking for a local barrister who could speak as well as read and write Chinese to be the first Chinese Crown Counsel.’ It shows that only very few officials of Legal department could speak both of English and Chinese, which caused a communication problem due to language barrier between them and police. It increased the workload of police to translate the case to them and lowered the administrative efficiency.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p167"><div class="pagenum">Page 167</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree. Subject A I would discuss the improvement of democracy first. Early period According to Source A, all Legco members were appointed by the Governor. Legco president was also taken by the Governor. Therefore, the Legco members were not elected. The people did not have the voting right to elect the Legco members. It reflects that political power was centralized on the Governor and the political system was not democratic. Mid - Late period However, from my own knowledge, this situation improved. The political system became more democratic. For example, the elected members of the Urban Council increased from 2 in 1952 to 10 and 12 in 1965 and 1973 respectively. It reflects that the Urban Council became more democratic in 1960 to 1970s. Moreover, from my own knowledge, the Hong Kong government greatly promoted representative government, which made the system more democratic. For example, 30% of the District Board members were elected in 1982. the elected seats increased to 93% in 1994. Moreover, the Urban Council and the Regional Council's appointed members were all abolished in 1995. The Legislative Council also introduced indirect election in 1985, direct election in 1991 and abolished all appointed seats in 1995. Therefore, the system became more democratic. Subject B After that, I would discuss the racial equality. Early period According to Source A, there was only 5 Chinese members in legislative council. Other 21 members were also non-Chinese. Since the numbers of Chinese members were much lower than non-Chinese, the political status and participation of Chinese was much lower. Therefore, racial equality was not realized in 1951. Moreover, Source B mentions that if the government provided living quarters to Yu Shuk Siu, it would be ‘open to similar representations from other local employees.’ It reflects that the local officials did not enjoy living quarters. Only foreign expatriates could be granted living quarters. Therefore, racial equality was not realized in 1951. The welfare policies enjoyed by Chinese were less than foreigners. Mid - Late period However, from my own knowledge, this situation improved. Firstly, the welfare policies enjoyed by Chinese improved. For example, the government implemented the Public Assistance Scheme (公共援助計劃) in 1971 to provide financial assistance to people in need.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p168"><div class="pagenum">Page 168</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Moreover, The Ten-Year housing program was implemented in 1973 to build more housing to Chinese. It reflects that the Chinese enjoyed more welfares and therefore racial is more equal. Moreover, from my own knowledge, Hong Kong government has promoted localization of civil service since 1950s. The number of Chinese increased gradually. For example, only 2.3% officials were Chinese in 1950. It increased to 44.4% in 1978. Moreover, Anson Fang (陳方安生) was appointed to be the first Chinese Chief Secretary (華人布政司) in 1993. It reflects that the political status of Chinese enhanced gradually after 1950s. Therefore, racial is more equal.</p></div></div><div class="page" id="dbq_p169"><div class="pagenum">Page 169</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p169_887.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p170"><div class="pagenum">Page 170</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p170_892.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_893.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_894.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p171"><div class="pagenum">Page 171</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p171_899.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p171_900.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p172"><div class="pagenum">Page 172</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p172_905.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p172_906.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p173"><div class="pagenum">Page 173</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p173_911.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p173_912.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p174"><div class="pagenum">Page 174</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p174_917.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p175"><div class="pagenum">Page 175</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p175_922.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p175_923.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p176"><div class="pagenum">Page 176</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p176_928.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p176_929.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_177"><h3>DSE 2021 Q.1</h3></div><div class="page" id="dbq_p177"><div class="pagenum">Page 177</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2021</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Hong Kong in the first half of the 20th century Study Source A and B SOURCE A The following is adapted from a poster of Hong Kong department store in the 1910s. DSE 2021 Q.1</p></div><div class="figure"><img src="../images/dbq_p177_934.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p178"><div class="pagenum">Page 178</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE B The following two extracts are adapted from a history book. Extract 1 is about the development of the Hong Kong banking industry from the early 20th century to the 1930s. Banks have been established by the Chinese businessmen in Hong Kong since the early 20th century. The first one was the Bank of Canton, founded by overseas returning from the US, in 1912. Soon after, the Bank of East Asia was set up by Hong Kong businessmen in 1918. Banks registered by the Chinese businessmen in the mainland or Southeast Asia also came to Hong Kong one after the other to set up business. On the eve of the Second World War, the number of the Chinese and foreign banks established in Hong Kong reached 30. The initial purpose of the establishment of the foreign banks was to assist foreign merchants in opening up trade with China, whereas the banks established by Chinese businessmen focused more on local investment and the deposit and lending business. Extract 2 is about the development of the Hong Kong film industry from the late 1920s to 1941. Starting from the late 1920s, the file industry began to prosper in China. Chinese film companies successively established studios in Hong Kong for film production. For example, a film company from Shanghai set up the United Photoplay Service Limited with a production studio in Hong Kong in 1930. At that time, many Cantonese films produced in Hong Kong could thus be seen. Afterwards, in the face of the Japanese invasion of China, the Hong Kong film makers demonstrated their spirit of solidarity in confrontating the national crisis. For instance, Cai Chu-sheng produced the ‘Orphan Island Paradise’ in Hong Kong in 1939. This was a film describing the heroic story of the people’s heroes against the traitors in the orphaned land of Shanghai. With the fall of Hong Kong in December 1941, film production in Hong Kong was interrupted. (a) With reference to Source A, identify and explain one feature of the Hong Kong economy in the early 20th century.                                  (3 marks) (b) Infer from Source B the relations between Hong Kong and the mainland in the 1930s. Cite two clues, one from Extract 1 and one from Extract 2 of Source B to support your answer.                                            (4 marks) (c) How useful are Sources A and B in reflecting the economic development of Hong Kong in the period 1900 – 41? Explain your answer with reference to Sources A and</p>
+<h4 class="sec-header">B and using your own knowledge.                                  (8 marks)</h4></div></div><div class="page" id="dbq_p179"><div class="pagenum">Page 179</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Kong economy in the early 20th century. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The characteristic is internationalization (國際化)</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>Source A shows that the Wing On Company sold foreign products such as ‘Western goods, food and school supplies from all around the world’. Moreover, it sold Chinese products such as ‘Shanghai boots and shoes’. It also sold ‘Chinese and Western clothes’. // It shows that the products of Wing On Company were very international, with diversified Western and Chinese products. Therefore, Hong Kong economy was international.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Infer from Source B the relations between Hong Kong and the mainland in the 1930s. Cite two clues, one from Extract 1 and one from Extract 2 of Source B to support your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>to support your answer. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The relation between Hong Kong and mainland China is mutual support and influence.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue 1 + explain</strong></td>
+    <td>Extract 1 mentions that ‘The initial purpose of the establishment of the foreign banks was to assist foreign merchants in opening up trade with China’. // It shows that foreign investment established banks to trade and do business with China, which support Hong Kong economic development. Moreover, Hong Kong also facilitated these banks to do business with China. Therefore, the relationship is mutual support.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Clue 2 + explain</strong></td>
+    <td>Extract 2 mentions that ‘a film company from Shanghai set up the United Photoplay Service Limited with a production studio in Hong Kong in 1930’ and ‘many Cantonese films produced in Hong Kong could thus be seen’. // It shows that Chinese investment promoted the development of Hong Kong film industry. The topics of the films were also influenced by China. Therefore, the relation is mutual support and influence.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p180"><div class="pagenum">Page 180</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Sources A and B and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent Source A and B are useful to reflect. Subject A: Usefulness I would discuss the usefulness of the source first. Source A reflects that the economic development was very international. It shows that the Wing On Company sold foreign products such as ‘Western goods, food and school supplies from all around the world’. Moreover, it sold Chinese products such as ‘Shanghai boots and shoes’. It also sold ‘Chinese and Western clothes’. // It shows that the products of Wing On Co. were very international, with diversified Western and Chinese products. Therefore, Hong Kong economy was international. Source B also shows that the development of banking and film industry were very mature. It mentions that ‘On the eve of the Second World War, the number of the Chinese and foreign banks established in Hong Kong reached 30’. It shows that many banks were established in Hong Kong before 1940s. // Moreover, ‘Chinese film companies successively established studios in Hong Kong for film production’ since 1920s. It shows that the Chinese investment promoted development of film industry. Subject B: Limitation However, Source A and B did not reflect other economic developments of Hong Kong. Therefore, only to small extent it could reflect. Firstly, from own knowledge, entrepot-trade was the main driver of economic development due to colonial role, advantageous location and free port policy. For example, in 1924, the tons of vessels across Hong Kong doubled than 1901 (increased from 19,325,384 tons to 56,731,077 tons). Secondly, from my knowledge, Hong Kong ship building industry was very prosperous due to the mature development of entrepot-trade. For example, the Whampoa Dock (黃埔船塢) and the Taikoo Dockyard (太古船塢) were established in 1863 and 1883 to promote the ship building industry. Thirdly, from my knowledge, Hong Kong has developed light-industry since 1920-30s. Many Chinese companies established factories in Hong Kong Island and Kowloon to develop light-industry. For example, the China Paint Manufacturing Company Limited (中華製漆有限公司) was established in 1930 and Amoy Food (淘大食品) was established in 1930. In 1934, there were 419 factories in total. However, the source does not reflect. Lastly, from my knowledge, Hong Kong experienced short-term economic recession in this period, but the sources do not reflect. For example, Hong Kong experienced negative economic growth in the Canton Hong Kong strike (1925-26) and the Great Depression (1929).</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p181"><div class="pagenum">Page 181</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p181_951.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p181_952.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p182"><div class="pagenum">Page 182</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p182_957.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p182_958.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p183"><div class="pagenum">Page 183</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p183_963.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p184"><div class="pagenum">Page 184</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p184_968.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p185"><div class="pagenum">Page 185</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2</p></div><div class="figure"><img src="../images/dbq_p185_973.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p185_974.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p186"><div class="pagenum">Page 186</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p186_979.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p187"><div class="pagenum">Page 187</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Problems of Question (c)</p>
+<ol class="content-list"><li class="num-item">Source A is not accurate</li><li class="num-item">Not sufficient own knowledge</li></ol></div><div class="figure"><img src="../images/dbq_p187_984.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p187_985.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_188"><h3>DSE 2022 Q.2</h3></div><div class="page" id="dbq_p188"><div class="pagenum">Page 188</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2022</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Hong Kong in the second half of the 20th century Study Source C and D SOURCE C The following is adapted from a history book which shows the economic development of Hong Kong in the second half of the 20th century. Although industries continued to grow and upgrade themselves at a very fast rate in the 1970s, the question whether this could be sustained came to be taken seriously. For example, the lack of land and natural resources limited the kind of industries that could be developed. Hong Kong did not enjoy comparative advantages for developing capital-intensive or highly technology heavy industries. Thus, manufacturing growth was restricted largely to expanding and upgrading various light industries. Nevertheless, as the industrial sector matured, the local economy needed to diversify to sustain a high rate of growth. The main focus of Hong Kong’s efforts to diversify its economy in the 1970s was to upgrade and develop its already impressive network of banks, shipping and insurance agencies into a modern financial centre and regional hub for business services. A major development was the lifting of a moratorium on the issue of new banking services, which was imposed after a series of bank runs in 1965 to restrict new entry to the market. As a result, major foreign and international banks, including leading international merchant banks, were able to open offices. Their presence made Hong Kong more attractive to other major business servicing sectors, such as international law partnership, accountancies and firms of consultants. DSE 2022 Q.2</p></div></div><div class="page" id="dbq_p189"><div class="pagenum">Page 189</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Place of birth</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Duration of residence (Completed year)</strong></td>
+    <td>Hong Kong The Mainland Macau Other Asian and Oceanian countries European countries American countries Others</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Less than 1 year</strong></td>
+    <td>63,097 35,404 700 24,529 6,869 3,768 334</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1-3 years</strong></td>
+    <td>196,861 77,711 3,431 53,589 10,450 6,801 563</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4-6 years</strong></td>
+    <td>206,922 80,173 2,298 24,599 3,610 3,505 235</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>7-9 years</strong></td>
+    <td>231,600 89,872 1,922 14,471 2,468 1,575 150</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>10 years and over</strong></td>
+    <td>2,601,117 1,618,754 57,243 86,089 8,071 2,706 794</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Total</strong></td>
+    <td>3,299,597 1,901,914 65,594 203,277 31,468 18,355 2,076</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Total population</strong></td>
+    <td>5,522,281</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) According to the author’s view, what was the major change of the economic development of Hong Kong in the second half of the 20th century? Explain your answer with reference to Source C. (3 marks) (b) Identify two characteristics of population composition in Hong Kong in Source D. Explain your answer with relevant clues from Source D. (4 marks) (c) How useful are Sources C and D in reflecting Hong Kong as an international city in the second half of the 20th century. Explain your answer with reference to Sources C and D and using your own knowledge. (8 marks)</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p190"><div class="pagenum">Page 190</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>answer with reference to Source C. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>Hong Kong economic development changed from focusing on light-industry to economic diversity.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Cha + explain</th>
+    <th></th>
+    <th>Before Source C mentions that ‘as the industrial sector matured, the local economy needed to diversify to sustain a high rate of growth.’ It shows that Hong Kong started to transform the economy to economic diversify to maintain the economic momentum. // After However, source mentions that ‘the main focus of Hong Kong’s efforts to diversify its economy in the 1970s was to upgrade and develop its already impressive network of banks, shipping and insurance agencies’. It shows that Hong Kong developed financial and professional services to transform the economy to diversified development.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Identify two characteristics of population composition in Hong Kong in Source D. Explain your answer with relevant clues from Source D. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Source D. Explain your answer with relevant clues from Source D. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st cha + explain</strong></td>
+    <td></td>
+    <td>The first characteristic is Chinese-focused (以華人為主). Source D shows that the residence of Hong Kong whose place of birth is Hong Kong, Mainland and Macau accounted for 5,267,105, which is 95% of the total population. It shows that the characteristic is Chinese-focused and the rest (5%) were other nationals.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd Cha + explain</strong></td>
+    <td></td>
+    <td>The second characteristic is internationalization (國際化). Source D shows that the residence of Hong Kong whose place of birth is Hong Kong, Mainland and Macau accounted for 5,267,105. Apart from this, 203,277 people were born in other Asian and Oceanian countries and 49,823 Western people were born in European and American countries. It shows that different nationals were populated in Hong Kong. Therefore, it is internationalization.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p191"><div class="pagenum">Page 191</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Sources C and D and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent Source C and D could reflect. Subject A: Usefulness I would discuss the usefulness first. Source C mentions Hong Kong became a ‘modern financial centre and regional hub for business services’ and ‘Their presence made Hong Kong more attractive to other major business servicing sectors’. It shows that Hong Kong provided financial and professional services to the globe and became a financial hub. Therefore, Hong Kong is an international city. Source D shows that the Hong Kong population was internationalization. It shows that the residence of Hong Kong whose place of birth is Hong Kong, Mainland and Macau accounted for 5,267,105. Apart from this, 203,277 people were born in other Asian and Oceanian countries and 49,823 Western people were born in European and American countries. It shows that different nationals were populated in Hong Kong. Therefore, it is internationalization. Subject B: Limitation However, Sources C and D did not reflect other parts of internationalization of Hong Kong. Firstly, from own knowledge, Hong Kong’s culture was co-existed, which shows that Hong Kong was international. For example, Hong Kong would celebrate Chinese festivals such as Chinese New Year and Mid-Autumn Festival while also celebrated Western festivals such as Easter and Christmas. Moreover, Hong Kong had traditional architectures such as Kun Lung Gate Tower and Tai Fu Tai Mansion and had foreign architectures such as Museum of Tea Ware and Murray House. Secondly, from my knowledge, Hong Kong was an international center of entrepot trade and logistics. For example, the Kwai Tsing Container Terminals (香港葵青貨櫃碼頭) became one of the busiest terminals in the world. Many cargos were handled in this port. Kwai Tsing Container Terminals became one of the busiest ports in 1992. Moreover, the completion of the Hong Kong International Airport (香港國際機場) in 1998 further consolidated Hong Kong’s status as a logistics center. Thirdly, from my knowledge, Hong Kong was an international exhibition center. The Hong Kong Convention and Exhibition Centre (HKCEC, 香港會議展覽中心) became an important exhibition center after establishment in 1988. Many international companies organized exhibitions in Hong Kong to promote their products. Therefore, Hong Kong was international.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p192"><div class="pagenum">Page 192</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Lastly, from my knowledge, Hong Kong also participated in many international organizations to promote the free trade and economic cooperation in Asia-Pacific Rim. For example, the Pacific Basin Economic Council (太平洋盆地經濟理事會) was established in 1989. Besides, the Hong Kong Committee for Pacific Economic Cooperation (太平洋經濟合作香港委員會) was established in 1990 to promote the cooperation and in the region. 5** Sample #1: 12/15 (b 題第二個答案不夠準確)</p></div><div class="figure"><img src="../images/dbq_p192_1006.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p192_1007.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p193"><div class="pagenum">Page 193</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p193_1012.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p194"><div class="pagenum">Page 194</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p194_1017.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p195"><div class="pagenum">Page 195</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p195_1022.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p196"><div class="pagenum">Page 196</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p196_1027.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p197"><div class="pagenum">Page 197</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p197_1032.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p198"><div class="pagenum">Page 198</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p198_1037.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p199"><div class="pagenum">Page 199</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p199_1042.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p199_1043.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p200"><div class="pagenum">Page 200</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 12/15</p></div><div class="figure"><img src="../images/dbq_p200_1048.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p200_1049.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p201"><div class="pagenum">Page 201</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p201_1054.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p202"><div class="pagenum">Page 202</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p202_1059.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p203"><div class="pagenum">Page 203</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p203_1064.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p203_1065.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_204"><h3>DSE 2024 Q.2</h3></div><div class="page" id="dbq_p204"><div class="pagenum">Page 204</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2024</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Hong Kong in the second half of the 20th century Study Source C and D SOURCE C The following is about the development of Hong Kong films from the 1970s to the 1990s. In 1971, Golden Harvest (H.K.) Limited [Golden Harvest] had signed Bruce Lee to make The Big Boss, which made an immediate impact on the market. Its success led to flood of Kung Fu fad became world-wide and it brought Hong Kong films to the attention of the world. … After the death of Bruce Lee, Golden Harvest realized that it could not continue to be successful by only relying on the martial arts genre. It made attempts to explore other frontiers. On the one hand, it cultivated new talents such as Jackie Chan, Sammo Hung and John Woo, allowing them to develop new styles of movies. On the other hand, it brought in new blood, particularly the new generation of filmmakers who had departed the television industry in 1978. … Golden Harvest was well aware that Hong Kong films had to go forward or else they would decline. It could not rely on the local market or the traditional Southeast Asian and overseas Chinese markets. To survive, the film industry had to cross borders and implement exchanges with other territories. In the late 1970s and the early 1980s, it worked hard to develop the Japanese market and explore the market of Mainland China through collaboration while enhancing cross-strait communication. These efforts paid off in the 1990s. DSE 2024 Q.2</p></div></div><div class="page" id="dbq_p205"><div class="pagenum">Page 205</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>Programme / activity</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1977</strong></td>
+    <td>- The Hong Kong Arts Centre organized Art Show: Hong Kong Arts Centre Inaugural Exhibition 1977 at Pao Siu Loong Galleries. The exhibition displayed the works of overseas masters and Hong Kong artists, including Monet, Giacometti, Paul Klee, Chao Shaoan, Koo Mei, Gaylord Chan and others. - Sun Ma Sze Tsang performed Cantonese operas, such as The Playboy Emperor at the Hong Kong Arts Centre Shouson Theatre.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1979</strong></td>
+    <td>- The Hong Kong Arts Centre and the Consulate General of France jointly organized Six Looks – The National Art and Culture Centre Georges Pompidou Seen by Six French Contemporary Photographers.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1984</strong></td>
+    <td>- The Hong Kong Arts Centre organized Images of China by Hong Kong Photographers at Pao Siu Loong Galleries.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1989</strong></td>
+    <td>- The Royal Danish Ballet performed at the Hong Kong Cultural Centre Grand Theatre. - The National Theatre of Great Britain performed William Shakespeare’s well-known play, Hamlet, at the Hong Kong Cultural Centre Grand Theatre.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1993</strong></td>
+    <td>- The Hong Kong Arts Centre organized the film and exhibition programmes The Great Japanese Animator Osamu Tezuka.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1996</strong></td>
+    <td>- The House of Cantonese Opera performed Havoc at Bamboo Monastery at the Hong Kong City Hall Concert Hall.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) According to Source C, identify and explain one major change in the features of Hong Kong films from the 1970s to the 1990s. (3 marks) (b) According to Source D, identify two efforts of promoting art made by the art</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p206"><div class="pagenum">Page 206</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>of Hong Kong films from the 1970s to the 1990s. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>It changed from focusing on Kung Fu movies to diversified movies.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Cha + explain</th>
+    <th></th>
+    <th>Before Source C mentions ‘flood of Kung Fu fad became world-wide and it brought Hong Kong films to the attention of the world’. It shows that Hong Kong focused on producing Kung Fu movies to make Hong Kong movies become more popular in international market. // After However, it mentions Golden Harvest did noy only rely on ‘the martial arts genre’ and ‘made attempts to explore other frontiers’. It shows that Hong Kong created more diversified movie genres after the hot trend of Kung Fu.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source D, identify two efforts of promoting art made by the art organizations in Hong Kong in the period 1977-97. Cite relevant clues from Source D to explain your answer. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Source D to explain your answer. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st answer + explain</strong></td>
+    <td></td>
+    <td>First one is organizing exhibitions to promote art. // The source mentions the Hong Kong Arts Centre organized ‘Art Show: Hong Kong Arts Centre Inaugural Exhibition 1977’ in 1977. It ‘displayed the works of overseas masters and Hong Kong artists’. Moreover, ‘Images of China by Hong Kong Photographers’ was organized in 1984. // It shows that Hong Kong dedicated to organize exhibitions to display art with diversified culture to promote art to the people.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd answer + explain</strong></td>
+    <td></td>
+    <td>Second one is cooperating with overseas organizations to organize performance to promote art. // The source mentions Hong Kong invited ‘The Royal Danish Ballet’ to perform and ‘the National Theatre of Great Britain’ to perform ‘Hamlet’ in 1989. // It shows that Hong Kong collaborated with Western art organizations to perform in Hong Kong to promote art with diversified culture and countries.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p207"><div class="pagenum">Page 207</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree. Subject A: Cultural middleman I would discuss cultural middleman first. From Source C, Hong Kong performed a cultural middleman of movies. It mentions Hong Kong movies ‘fad became world-wide’ and it started to ‘develop the Japanese market and explore the market of Mainland China’. It shows that Hong Kong created local-style movies to expand overseas market to enhance cultural interaction between Asia and the West. From Source D, Hong Kong performed a cultural middleman of art. It mentions the Hong Kong Arts Centre would organize local and Asian art programmes such as Cantonese operas ‘The Playboy Emperor’ and ‘The Great Japanese Animator Osamu Tezuka’. Moreover, it invited Western art organizations to perform in Hong Kong such as ‘The Royal Danish Ballet’. It shows that art programmes with diversified culture were performed in Hong Kong to promote art culture. Therefore, it performed a cultural middleman of art. From own knowledge, Hong Kong remained traditional Chinese culture and respected foreign culture. Chinese-foreign culture was co-existed and integrated. For example, Hong Kong celebrated traditional Chinese festivals such as Chinese New Year and Mid-Autumn Festival and celebrated Western festivals such as Eastern and Christmas. It shows that Hong Kong strengthened cultural integration and performed as a cultural middleman. Subject B: Economic middleman I would discuss economic middleman first. From my knowledge, Hong Kong became one of the most important financial centers in the Asia-Pacific Rim. Hong Kong provided financial and other professional services to many corporations in the Asia Pacific region, which aimed to expand business in China and Hong Kong. According to total market value, Hong Kong Stock Exchange was ranked second in Asia, just after Japan. ‘Nylonkong’ (紐倫港) also reflects the status of Hong Kong as a financial center. From my knowledge, Hong Kong became an important logistic center in the Asia-Pacific Rim. Since Hong Kong had comprehensive infrastructure and was located in the center of the Asia-Pacific region and was close to China, Hong Kong successfully was developed into a logistics center of Asia-Pacific region. For example, the Kwai Tsing Container Terminals (香港葵青貨櫃碼頭) became one of the busiest terminals in the world. Moreover, the completion of Hong Kong International Airport (香港國際機場) in 1998 further consolidated Hong Kong’s status as a logistics center.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p208"><div class="pagenum">Page 208</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 13/15</p></div><div class="figure"><img src="../images/dbq_p208_1093.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p208_1094.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p209"><div class="pagenum">Page 209</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p209_1099.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p209_1100.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p210"><div class="pagenum">Page 210</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p210_1105.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p210_1106.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p211"><div class="pagenum">Page 211</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><h4 class="sec-header">C 題可能失分原因: 主項A (Cultural middleman) 欠缺個人所知</h4></div><div class="figure"><img src="../images/dbq_p211_1111.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p211_1112.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p212"><div class="pagenum">Page 212</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 12/15 // c 題 7/8</p></div><div class="figure"><img src="../images/dbq_p212_1117.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p212_1118.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p212_1119.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p213"><div class="pagenum">Page 213</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p213_1124.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p214"><div class="pagenum">Page 214</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p214_1129.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_215"><h3>HKDSE 2025 Q.1</h3></div><div class="page" id="dbq_p215"><div class="pagenum">Page 215</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1963</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>1951 1953 1955 1957 1959</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports from the Mainland to Hong Kong</strong></td>
+    <td>863.10 857.14 897.65 1,131.10 1,034.17</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Total exports* from Hong Kong to the Mainland</strong></td>
+    <td>1,603.79 540.35 181.56 123.35 114.34</td>
+  </tr>
+</table>
+<p class="prose">The economic and social developments of Hong Kong in the 1950s and the 1960s Study Sources A and B. SOURCE A The following shows the value ($ millions) of trade between Hong Kong and the Mainland in the 1950s. Hong Kong the Mainland *Includes the re-exports. SOURCE B The following is adapted from a Hong Kong government report about a severe drought in Hong Kong and the relevant actions taken by the government in 1963. Rainfall in 1963 was exceptionally low. … By the end of April, the government regarded the water supply position as being potentially serious, although at the time it was reasonable to expect that the coming rainy season would bring relief. However, no improvement had taken place by the middle of May, and the government accordingly took steps to meet the deteriorating situation. … The most obvious and immediate need was to reduce consumption. On 16 May therefore, a four-hour supply every other day was carried out. With the failure of the May rains, further restrictions were necessary. On 1 June the water supply was cut to a four-hour period every fourth day. … But the government was not concerned only with reducing water consumption. Before the end of May an expert committee was studying the most effective method of importing water by sea. In preliminary contacts, the Governor of Guangdong Province offered to provide water, on the understanding that the Hong Kong government would be responsible for its transport. … Hong Kong people queuing patiently for fresh water in 1963. HKDSE 2025 Q.1</p></div><div class="figure"><img src="../images/dbq_p215_1134.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p216"><div class="pagenum">Page 216</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) According to Source A, identify one trend of the trade between Hong Kong and the Mainland in the 1950s. Cite one clue from Source A to explain your answer. (3 marks) (b) How useful is Source B in understanding the actions taken by the Hong Kong government to deal with the severe drought in the 1960s? Explain your answer with reference to Source B and using your own knowledge.                  (4 marks) (c) To what extent were the social and economic developments of Hong Kong influenced by the Mainland in the period 1951-65? Explain your answer with reference to Sources A and B, and using your own knowledge.           (8 marks)</p></div></div><div class="page" id="dbq_p217"><div class="pagenum">Page 217</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>answer. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>It changed from trade surplus of Hong Kong in trading with the Mainland to increasing trade deficit.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Cha + explain</th>
+    <th>From Source A, 前 exports from Hong Kong to the Mainland was $1,603.79 millions while imports from the Mainland to Hong Kong was $863.1 millions in 1951, which means a $740.69 millions trade surplus. 中 However, exports from Hong Kong decreased to $181.56 millions while imports from the Mainland increased to $897.65 millions in 1955. It shows that Hong Kong recorded $716.09 millions trade deficit with the Mainland. 後 Moreover, the trade deficit further increased to $919.83 millions in 1959. Therefore, it changed from trade surplus of Hong Kong in trading with the Mainland to increasing trade deficit.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) How useful is Source B in understanding the actions taken by the Hong Kong government to deal with the severe drought in the 1960s? Explain your answer with reference to Source B and using your own knowledge. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>To large extent useful.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Usefulness</strong></td>
+    <td>Source B mentions ‘the water supply was cut to a four-hour period every fourth day’. It shows that the government restricted the water supply to save water to solve the severe drought. Moreover, Source B mentions that the government ‘was studying the most effective method of importing water by sea’. It shows that the government was planning to cooperate with the Mainland China to provide stable water supply to Hong Kong to solve the problem.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>3. Limitation</th>
+    <th>From my own knowledge, the source does not mention that the construction of the Dongjiang-Shenzhen-Hong Kong water supply system (東江－深圳－ 香港供水工程) was completed in 1965 to solve the severe drought. In comparison, the source mentions more measures adopted by the government. Therefore, it was large extent useful.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p218"><div class="pagenum">Page 218</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Sources A and B, and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Large extent. Factor A: Mainland factor I would explain impact of the Mainland first. Source A mentions the trade between Hong Kong and the Mainland was close. Hong Kong’s economy was deeply affected by China. Firstly, imports from the Mainland to Hong Kong was increasing from $863.1 millions in 1951 to $1,034.17 millions in 1959. It provided stable supply to Hong Kong. Moreover, exports from Hong Kong was continuous such as $114.34 millions in 1959. It shows that the Mainland is an important export market for Hong Kong to support its economy. Source B mentions that ‘the Governor of Guangdong Province offered to provide water’. It shows that the Chinese government was willing to cooperate with Hong Kong to provide stable water supply to solve the severe drought in the 1960s. From my own knowledge, after China participated in the Korean War in 1951, it was subject to an embargo, which caused a sharp decline in trade volume between China and Hong Kong and led to a decline in entrepot-trade. For example, in 1952, total exports decreased by approximately 28% compared to 1951. The decline in Hong Kong’s entrepot-trade made Hong Kong shift to develop light-industry. Other factors and comparison Other factors also affected Hong Kong social and economic development. From my own knowledge, Hong Kong government adopted the policy of ‘positive non-intervention’ (積極不 干預政策), which reduced intervention of economy and provided maximum support for the economic development to enhance economic energy and productivity. It created a favorable business environment to attract foreign investment. Moreover, it developed Kowloon to build more houses and factories to develop light-industry. In comparison, the Mainland is more important because it directly caused the economic transformation of Hong Kong. Embargo imposed on China caused the decline of Hong Kong’s entrepot-trade. Influx of Mainland people also promoted Hong Kong’s development of light-industry. Oppositely, Hong Kong government only supported Hong Kong economic development. The impact was more passive. From my own knowledge, international circumstances also affected Hong Kong social and economic development. After WWII, many Southeast Asian countries experienced political instability. With limited competition in Asia, Hong Kong was able to easily capture a significant market share in industrial exports, which helped promote the development of Hong Kong’s light-industry. In comparison, the Mainland is more important because it directly caused the economic transformation</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p219"><div class="pagenum">Page 219</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">of Hong Kong. Embargo imposed on China caused the decline of Hong Kong’s entrepot-trade. Influx of Mainland people also promoted Hong Kong’s development of light-industry. Oppositely, international circumstance was also favorable for Hong Kong’s economic development, it is not the direct cause for its transformation. The impact was more passive. 5** Sample #1: 13/15 (參考a,c 題及b 題失分原因)</p></div><div class="figure"><img src="../images/dbq_p219_1151.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p219_1152.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p219_1153.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p220"><div class="pagenum">Page 220</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p220_1158.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p220_1159.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p221"><div class="pagenum">Page 221</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">未有指出局限 (Limitation) 及比較 5** Sample #1 (b): 2/4</p></div><div class="figure"><img src="../images/dbq_p221_1164.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p221_1165.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p222"><div class="pagenum">Page 222</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 14/15</p></div><div class="figure"><img src="../images/dbq_p222_1170.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p222_1171.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p223"><div class="pagenum">Page 223</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p223_1176.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p223_1177.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p224"><div class="pagenum">Page 224</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Improvement:</p></div><div class="figure"><img src="../images/dbq_p224_1182.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p224_1183.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 5 Hong Kong · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

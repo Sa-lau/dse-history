@@ -1,0 +1,283 @@
+{
+ "vol": "vol7",
+ "vol_title": "Curriculum &amp; Study Plan",
+ "chapters": [
+  {
+   "anchor": "sec_main_4",
+   "title": "Curriculum &amp; Study Plan",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Modernisation",
+     "q": "How far was Japan's modernisation before 1930 a success?",
+     "parts": [],
+     "a": "Very: Meiji constitution, industrialisation, education, military, defeated Russia 1905. But incomplete democracy, oligarchy, social tensions, reliance on imports."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_10",
+   "title": "A. Development of Japan in the early 20th century",
+   "quiz": [
+    {
+     "type": "Paper 1 Source",
+     "topic": "Meiji",
+     "q": "Source A on Meiji reforms. What changed?",
+     "parts": [
+      "(a) Reform.",
+      "(b) Aim."
+     ],
+     "a": "(a) Abolition of feudalism, new army, education. (b) 'rich country, strong army' to resist the West."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "Manchuria",
+     "q": "Source B on the Manchurian Incident. Perspective?",
+     "parts": [
+      "(a) Whose?",
+      "(b) Bias."
+     ],
+     "a": "(a) Army justification (self-defence). (b) Actually fabricated pretext; shows military acting independently."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_43",
+   "title": "B. Rise of militarism in the 1930s",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Militarism",
+     "q": "Why did militarism rise in Japan in the 1930s?",
+     "parts": [],
+     "a": "Great Depression (1930s) discredited parties, army autonomy, ultranationalist assassinations, Manchuria (1931), weakness of civilian gov. Expansionism followed."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_64",
+   "title": "C. Post-war Japanese development",
+   "quiz": [
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Post-war",
+     "q": "How important was US occupation (1945-52) in Japan's recovery?",
+     "parts": [],
+     "a": "Crucial: demilitarisation, land/education reform, constitution, markets/security. Enabled the 'economic miracle'. But Japanese own efforts (MITI, workforce) also key."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "Econ miracle",
+     "q": "Source C on the 1960s growth. What factors?",
+     "parts": [
+      "(a) Factor.",
+      "(b) Role of state."
+     ],
+     "a": "(a) Export-led growth, tech adoption. (b) MITI guided industry — state-led capitalism."
+    },
+    {
+     "type": "Paper 2 Essay",
+     "topic": "US impact",
+     "q": "To what extent did the US shape post-war Japan?",
+     "parts": [],
+     "a": "Deeply: constitution, security umbrella, markets, democratisation. Yet Japan retained distinct culture and pursued independent trade policy. US set framework; Japan filled it."
+    },
+    {
+     "type": "Paper 2 Essay",
+     "topic": "Diplomacy",
+     "q": "How did Japan's diplomacy change from militarism to economic statecraft?",
+     "parts": [],
+     "a": "1930s: expansion by force; post-1945: 'Yoshida doctrine' (economy first, US alliance). Shift from coercion to soft-power trade."
+    },
+    {
+     "type": "Paper 1 Source",
+     "topic": "Society",
+     "q": "Source E on social change. Usefulness?",
+     "parts": [
+      "(a) Use.",
+      "(b) Limit."
+     ],
+     "a": "(a) Shows urbanisation/education gains. (b) May ignore inequality; single perspective."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  },
+  {
+   "anchor": "sec_main_114",
+   "title": "D. Questions Bank (DBQ Practice)",
+   "quiz": [
+    {
+     "type": "Paper 1 Source",
+     "topic": "Constitution",
+     "q": "Source D on Article 9. What does it say?",
+     "parts": [
+      "(a) Clause.",
+      "(b) Effect."
+     ],
+     "a": "(a) Renounce war. (b) Pacifist identity; later reinterpreted for self-defence forces."
+    }
+   ],
+   "dse": [
+    {
+     "year": null,
+     "paper": "Practice",
+     "label": "None DSE Paper 2",
+     "link": "../index.html?year=None&paper=P1"
+    }
+   ]
+  }
+ ],
+ "quiz_all": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Modernisation",
+   "q": "How far was Japan's modernisation before 1930 a success?",
+   "parts": [],
+   "a": "Very: Meiji constitution, industrialisation, education, military, defeated Russia 1905. But incomplete democracy, oligarchy, social tensions, reliance on imports."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Meiji",
+   "q": "Source A on Meiji reforms. What changed?",
+   "parts": [
+    "(a) Reform.",
+    "(b) Aim."
+   ],
+   "a": "(a) Abolition of feudalism, new army, education. (b) 'rich country, strong army' to resist the West."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Militarism",
+   "q": "Why did militarism rise in Japan in the 1930s?",
+   "parts": [],
+   "a": "Great Depression (1930s) discredited parties, army autonomy, ultranationalist assassinations, Manchuria (1931), weakness of civilian gov. Expansionism followed."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Manchuria",
+   "q": "Source B on the Manchurian Incident. Perspective?",
+   "parts": [
+    "(a) Whose?",
+    "(b) Bias."
+   ],
+   "a": "(a) Army justification (self-defence). (b) Actually fabricated pretext; shows military acting independently."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Post-war",
+   "q": "How important was US occupation (1945-52) in Japan's recovery?",
+   "parts": [],
+   "a": "Crucial: demilitarisation, land/education reform, constitution, markets/security. Enabled the 'economic miracle'. But Japanese own efforts (MITI, workforce) also key."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Econ miracle",
+   "q": "Source C on the 1960s growth. What factors?",
+   "parts": [
+    "(a) Factor.",
+    "(b) Role of state."
+   ],
+   "a": "(a) Export-led growth, tech adoption. (b) MITI guided industry — state-led capitalism."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "US impact",
+   "q": "To what extent did the US shape post-war Japan?",
+   "parts": [],
+   "a": "Deeply: constitution, security umbrella, markets, democratisation. Yet Japan retained distinct culture and pursued independent trade policy. US set framework; Japan filled it."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Constitution",
+   "q": "Source D on Article 9. What does it say?",
+   "parts": [
+    "(a) Clause.",
+    "(b) Effect."
+   ],
+   "a": "(a) Renounce war. (b) Pacifist identity; later reinterpreted for self-defence forces."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Diplomacy",
+   "q": "How did Japan's diplomacy change from militarism to economic statecraft?",
+   "parts": [],
+   "a": "1930s: expansion by force; post-1945: 'Yoshida doctrine' (economy first, US alliance). Shift from coercion to soft-power trade."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Society",
+   "q": "Source E on social change. Usefulness?",
+   "parts": [
+    "(a) Use.",
+    "(b) Limit."
+   ],
+   "a": "(a) Shows urbanisation/education gains. (b) May ignore inequality; single perspective."
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol7",
+   "q": "分析明治維新對日本近代化的影響。",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol7",
+   "q": "評估美國佔領對日本戰後發展的作用。",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol7",
+   "q": "日本軍國主義在二十世紀上半葉興起的原因為何？",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol7",
+   "q": "比較明治維新與戰後改革對日本現代化的不同貢獻。",
+   "parts": [],
+   "a": ""
+  },
+  {
+   "type": "2027 預測",
+   "topic": "vol7",
+   "q": "日本在二十世紀的經濟『奇跡』有哪些主要推動因素？",
+   "parts": [],
+   "a": ""
+  }
+ ]
+}

@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 3 · Cold War — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 3 · Cold War — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_114">DBQ Bank — Cold War</a><ul><li><a href="#sub_dbq_114">DSE Sample Paper Q.3 — Cold War development</a></li><li><a href="#sub_dbq_118">DSE Practice Paper Q.3 — Cold War origins</a></li><li><a href="#sub_dbq_122">DSE 2012 Q.3 — Cold War development</a></li><li><a href="#sub_dbq_128">DSE 2013 Q.2 — Cold War impact on Europe</a></li><li><a href="#sub_dbq_135">DSE 2014 Q.3 — Cold War development</a></li><li><a href="#sub_dbq_142">DSE 2015 Q.3 — End of Cold War</a></li><li><a href="#sub_dbq_155">DSE 2018 Q.2 — Cold War development</a></li><li><a href="#sub_dbq_168">DSE 2020 Q.2 — Cold War factors</a></li><li><a href="#sub_dbq_180">DSE 2021 Q.2 — Cold War development</a></li><li><a href="#sub_dbq_195">DSE 2023 Q.1 — Cold War origins</a></li><li><a href="#sub_dbq_210">DSE 2024 Q.1 — Cold War development</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_114"><h2 class="bigtopic">DBQ Bank — Cold War</h2><div class="subtopic" id="sub_dbq_114"><h3>DSE Sample Paper Q.3 — Cold War development</h3></div><div class="page" id="dbq_p114"><div class="pagenum">Page 114</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p114_627.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p115"><div class="pagenum">Page 115</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p115_632.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p116"><div class="pagenum">Page 116</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p116_637.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p117"><div class="pagenum">Page 117</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p117_642.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_118"><h3>DSE Practice Paper Q.3 — Cold War origins</h3></div><div class="page" id="dbq_p118"><div class="pagenum">Page 118</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p118_647.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p119"><div class="pagenum">Page 119</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p119_652.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p120"><div class="pagenum">Page 120</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p120_657.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p121"><div class="pagenum">Page 121</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2024</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: To what extent (在什麼程度上) ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: ‘Fear of nuclear war’ (核戰的威脅) ◼ Result: Development of the Cold War in the period 1962 - 85 (冷戰在 1962-85 年間的發展) Type of question: First Type Extent Question – Extent Question with cause-and-effect relationship (第一種程度問題 – 有因果關係的程度題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Explain how ‘fear of nuclear war’ (Factor A) affected the development of</li></ul>
+<p class="prose">the Cold War.</p>
+<ul class="content-list"><li>List out other factors of development of the Cold War (Factor B, C, D),</li></ul>
+<p class="prose">explain the importance of other factors and compare the relative importance with ‘fear of nuclear war’ (Factor A).</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of ‘fear of nuclear war’ (Factor A) and B)</li></ol>
+<p class="prose">Importance of other factors + comparison should be balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: To large / small extent</li><li>To large extent: ‘Fear of nuclear war’ is the most important factor: ‘Fear of</li></ul>
+<p class="prose">nuclear war’ &gt; Other factors</p>
+<ul class="content-list"><li>To small extent: ‘Fear of nuclear war’ is NOT the most important factor:</li></ul>
+<p class="prose">Other factors &gt; ‘Fear of nuclear war’</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of the development of the Cold War in the period 1962 –</li></ul>
+<p class="prose">[DSE 2024 Q.5] To what extent did the development of the Cold War affected by the ‘fear of nuclear war’ in the period 1962 – 85? Explain your view.</p></div></div><div class="subtopic" id="sub_dbq_122"><h3>DSE 2012 Q.3 — Cold War development</h3></div><div class="page" id="dbq_p122"><div class="pagenum">Page 122</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: To large extent ‘fear of nuclear war’ affected the development of the Cold War.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Importance of ‘fear of nuclear war’ (Factor A)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> ‘Fear of nuclear war’ made the US and the USSR make concession. It solved the Cuban Missile Crisis and paved the way for disarmament. It relaxed arms race and caused the relaxation of the Cold War in 1963 – 1979.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> ‘Fear of nuclear war’ made the US and the USSR worry of the outbreak of nuclear war. It improved their relations and paved the way for the relaxation of the Cold War in 1963 – 1979.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> ‘Fear of nuclear war’ caused the arms race of the US and the USSR in 1979 – 1985 and intensified their tension.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Other Factors & Comparison</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) Sino-Soviet split Explain the importance of Sino-Soviet split & Compare relative importance: ‘Fear of nuclear war’ > Sino-Soviet split</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor C) National interest Explain the importance of national interest & Compare relative importance: ‘Fear of nuclear war’ > National interest</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor D) Ideology Explain the importance of ideology & Compare relative importance: ‘Fear of nuclear war’ > Ideology</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p123"><div class="pagenum">Page 123</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2024</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Importance of fear of nuclear war</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) Fi C th T (M ag in M th B N A Li or ( of</strong></td>
+    <td>Impact of fear of nuclear war 1</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>e relaxation of the Cold War in 1963 – 1979. The Cuban Missile Crisis broke out in 1962. he US and the USSR concerned that nuclear war would cause mutual assured destruction AD, 保證共同毀滅) to the US and the USSR. Therefore, they made concession. The USSR reed to dismantle nuclear missile bases in Cuba. The US also promised to remove the missiles Turkey and Italy, and would not invade Cuba. It solved the Cuban Missile Crisis. // oreover, it made the US and USSR realize the danger of nuclear war, which paved the way for e disarmament after 1962. For example, the USSR, the US and Britain signed the Nuclear Test an Treaty (核子禁試條約) in 1963. The US and the USSR also signed the Nuclear on-Proliferation Treaty (不擴散核式武器條約) in 1968 to stop the spread of nuclear weapons. fter that, they discussed the expansion of disarmament since 1969 such as SALT: Strategic Arms mitation Talks (戰略武器限制談判). The US president Nixon visited USSR in 1972 and ganized SALT One (戰略武器限制談判第一期) and signed the Anti-Ballistic Missile Treaty 反彈道飛彈條約). Therefore, ‘fear of nuclear war’ relaxed arms race and caused the relaxation the Cold War in 1963 – 1979.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Impact of fear of nuclear war 2</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p124"><div class="pagenum">Page 124</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>B) Other Factors &amp; Comparison</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) Factor B: Sino-Soviet split</strong></td>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">‘fear of nuclear war’ improved their relations after the Cuban Missile Crisis and caused the relaxation of the Cold War in 1963 – 1979.</p>
+<ol class="content-list"><li class="num-item">Impact of fear of nuclear war 3</li></ol>
+<p class="prose">Thirdly, ‘fear of nuclear war’ prevented the Cold War conflicts in the period 1979 to 1985 from escalating to hot war between the US and the USSR. Firstly, the Cold War returned after the USSR invaded Afghanistan in 1979. The US only had proxy war with the USSR and did not directly send troops to intervene due to fear of nuclear war. The US also provided military and financial assistance to Mujahideen (聖戰者) to combat against the USSR.   //   Moreover, ‘fear of nuclear war’ caused the arms race of the US and the USSR in the period 1979 – 1985 because it made the US increase military spending to deter the USSR to avoid nuclear war with the USSR. It caused a new round of arms race. For example, the US abolished the abolished the SALT Two (戰略武器限制談判第二期) in 1980. Moreover, the US increased spending of national defense from $178 billion in 1981 to $367 billion in 1986. The US also implemented the Strategic Defense Initiative in 1983 to break the situation of MAD. It shows that the US increased military spending because of fear of nuclear threat and maintain U.S. military advantage. It caused arms race and return of the Cold War in 1979 – 1985. Factor B: Sino-Soviet split Apart from fear of nuclear war, Sino-Soviet split also affected the development of the Cold War. Khrushchev (赫魯曉夫) succeeded Stalin after he passed away in 1953. He was more friendly and open-minded than Stalin to the West. Internally, he criticized Stalin’s policies and adopted De-Stalinization policy (去史太林化政策). Externally, he proposed the idea of peaceful co-existence with capitalist states. However, Mao did not agree with his policies and accused Khrushchev as a revisionism (修正主義). The Sino-Soviet relations deteriorated significantly in the late 1950s. For example, the USSR withdrew all experts in China and cancelled all economic assistance agreements in 1960. Since both of them were worried of being isolated if another side improved relations with the US, they were more willing to improve and develop relations with the US and caused the relaxation of the Cold War.    // Moreover, the US took the chance of the Sino-Soviet Spilt to improve relations with China to counter the USSR (美國拉攏中國對抗蘇聯). Comparison In comparison, fear of nuclear war is more important. In terms of extent of impact, it is more direct. Disarmament and improvement of relations of the US and the USSR was mainly caused by the fear of nuclear war in the Cuban Missile Crisis. Oppositely, Sino-Soviet relations became bad in the late 1950s. It did not cause immediate impact to the development of the Cold War. Therefore, it is indirect.</p></div></div><div class="page" id="dbq_p125"><div class="pagenum">Page 125</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><ol class="content-list"><li class="num-item">Factor C: National interest</li></ol>
+<p class="prose">Factor C: National interest Moreover, national interest also affected the development of the Cold War. Long-lasting arms race was not beneficial to economic development of the US and the USSR. Both of them were willing to improve relations and discuss disarmament to reduce the military budget, which caused the relaxation of the Cold War.  //   Moreover, anti-war movements also made the US withdraw from the Vietnam War. It improved relations of the US and the USSR.   //   Besides, Soviet invasion of Afghanistan threatened interest of the US in Middle East. It made the US provide military and financial assistance to Mujahideen to combat against the USSR, which caused the return of the Cold War. Comparison In comparison, fear of nuclear war is more important. 比較點1 In terms of extent of impact, it is more direct. Disarmament and improvement of relations of the US and the USSR was mainly caused by the fear of nuclear war in the Cuban Missile Crisis. Oppositely, the US and the USSR also had conflict on national interest in the period of relaxation of the Cold War in the 1960s and 1970s such as competing for global influence. It shows that the influence of national interest is limited. The fundamental cause of the relaxation is fear of nuclear threat. 比較點2 Secondly, although tension of the US and the USSR became more intense in 1979 to 1985, it was only limited to Cold War because they concerned about outbreak of nuclear war. It shows that fear of nuclear war made their conflicts in 1979 to 1985 not turn to a hot war. Therefore, it is more important.</p>
+<ol class="content-list"><li class="num-item">Factor D: Ideology</li></ol>
+<p class="prose">Factor D: Ideology Finally, ideology also affected the development of the Cold War. Khrushchev was more friendly towards the West such as proposing peaceful coexistence. It relaxed ideological difference and paved the way for the relaxation of the Cold War after 1963. The US and the USSR were also willing to improve communication.   //   However, the Cold War did not end because ideological difference still existed. The Cold War even returned in 1979. The US and the USSR had a new round of arms race. Comparison In comparison, fear of nuclear threat is more important. In terms of extent of impact, it is more direct. Disarmament and improvement of relations of the US and the USSR was mainly caused by the fear of nuclear war in the Cuban Missile Crisis. Oppositely, the US and the USSR still had ideological conflict in the period of relaxation of the Cold War (1963 - 1979). It shows that the influence of ideological conflict is limited. The fundamental cause of the relaxation is fear of nuclear threat.</p></div></div><div class="page" id="dbq_p126"><div class="pagenum">Page 126</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample: 22/25 (M:22/25, C1:22/25, C2:22/25)</p></div><div class="figure"><img src="../images/dbq_p126_682.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p126_683.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p127"><div class="pagenum">Page 127</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p127_688.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p127_689.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_128"><h3>DSE 2013 Q.2 — Cold War impact on Europe</h3></div><div class="page" id="dbq_p128"><div class="pagenum">Page 128</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p128_694.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p128_695.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p129"><div class="pagenum">Page 129</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p129_700.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p129_701.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p130"><div class="pagenum">Page 130</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p130_706.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p130_707.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p131"><div class="pagenum">Page 131</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p131_712.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p131_713.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p132"><div class="pagenum">Page 132</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2025</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: To what extent (在什麼程度上) ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: Roles played by the USSR (蘇聯扮演的角色) ◼ Result: Development of the Cold War in the period 1979 - 90 (冷戰在 1979-90 年間的發展) Type of question: First Type Extent Question – Extent Question with cause-and-effect relationship (第一種程度問題 – 有因果關係的程度題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Explain how the roles played by the USSR affected the development of the</li></ul>
+<ul class="content-list"><li>List out other factors of development of the Cold War (Factor B, C, D),</li></ul>
+<p class="prose">explain the importance of other factors and compare the relative importance with the roles played by the USSR (Factor A).</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of roles played by the USSR (Factor A) and B)</li></ol>
+<p class="prose">Importance of other factors + comparison should be balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: To large / small extent</li><li>To large extent: Roles played by the USSR is the most important factor:</li></ul>
+<p class="prose">Roles played by the USSR &gt; Other factors</p>
+<ul class="content-list"><li>To small extent: Roles played by the USSR is NOT the most important</li></ul>
+<p class="prose">factor: Other factors &gt; Roles played by the USSR</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of the development of the Cold War in the period 1979 –</li></ul>
+<p class="prose">[DSE 2025 Q.5] ‘The development of the Cold War was dominated by the roles played by the USSR in the period 1979-90.’ To what extent do you agree with this statement?</p></div></div><div class="page" id="dbq_p133"><div class="pagenum">Page 133</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: To large extent</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Period 1: 1979 – 1985</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Roles played by the USSR (Factor A): Conflict’s initiator of the Cold War The USSR initiated conflict with the US in the period 1979 – 1985 that caused the return of the Cold War</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) US diplomacy Explain the importance of US diplomacy & Compare relative importance: Roles played by the USSR > US diplomacy</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Period 2: 1985 – 1990</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Roles played by the USSR (Factor A): Promotor of Cold War relaxation and disarmament: The USSR discussed disarmament with the US to improve relations and caused the relaxation of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Roles played by the USSR (Factor A): Promoter of the end of the Cold War Gorbachev adopted liberal political and economic reforms to alleviate the ideological conflicts with the West and caused the relaxation and end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) US diplomacy Explain the importance of US diplomacy & Compare relative importance: Roles played by the USSR > US diplomacy</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor C) Rapid change of Eastern Europe Explain the importance of rapid change of Eastern Europe & Compare relative importance: Roles played by the USSR > Rapid change of Eastern Europe</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor D) Soviet economic problem Explain the importance of Soviet economic problem & Compare relative importance: Roles played by the USSR > Soviet economic problem</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p134"><div class="pagenum">Page 134</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2025</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Period 1: 1979 - 1985</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) I in th w in in ev bo T</strong></td>
+    <td>Impact of the roles played by the USSR</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>itiator of the Cold War. The USSR initiated conflict with the US in the period 1979 – 1985</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>at caused the return of the Cold War. Militarily, the USSR invaded Afghanistan in 1979 hich caused the Soviet-Afghan War (阿富汗戰爭). Since Soviet-Afghan War threatened the oil terest of the US in Persian Gulf, the U.S. diplomacy changed to Carter Doctrine to protect the terest of US, which intensified the hostility and caused the return of the Cold War in 1979. USA en cancelled the nuclear arms agreement in SALT Two. // Diplomatically, the USSR ycotted the Los Angeles Olympics in 1984, which further worsened the relation of two camps. herefore, the USSR caused the return of the Cold War and worsened relations with the US.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Factor B: US diplomacy</td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_dbq_135"><h3>DSE 2014 Q.3 — Cold War development</h3></div><div class="page" id="dbq_p135"><div class="pagenum">Page 135</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><h4 class="sec-header">B) Period 2: 1985 – 1990</h4>
+<ol class="content-list"><li class="num-item">Impact of the roles played by the USSR</li></ol>
+<h4 class="sec-header">I would discuss the Cold War development in the period 1985 – 1990. Firstly, the USSR was</h4>
+<p class="prose">a promotor of Cold War relaxation and disarmament. Militarily, the USSR discussed disarmament with the US to improve relations and caused the relaxation of the Cold War. Apart from withdrawing from Afghanistan in 1989, USSR also signed the Intermediate-range Nuclear Forces with the US in 1988 to limit the nuclear weapons. It therefore ended the intense arms race and paved the way for end of the Cold War.   //   Diplomatically, Gorbachev improved relations with the West and caused the relaxation of the Cold War. For example, the U.S. president Reagan visited Moscow in 1988 and was invited to deliver a speech in the Moscow State University. Moreover, the US and USSR organized the Malta Summit (馬爾他首腦會議) in December 1989. Both of the US and the USSR declared the end of the Cold War in the Summit. It shows that the USSR caused the relaxation of the Cold War.</p>
+<ol class="content-list"><li class="num-item">Impact of the roles played by the USSR</li></ol>
+<p class="prose">Besides, The USSR was a promoter of end of the Cold War. Gorbachev adopted liberal political and economic reforms to alleviate the ideological conflicts with the West and caused the relaxation and end of the Cold War. Economically, Gorbachev implemented more liberal economic policies to rebuild the economy. However, the above economic reform led to serious economic problems. For example, GNP dropped by 17% in 1991 and inflation rate reached 145% in 1991. The economic hardships led to the collapse of the USSR and end of the Cold War. Politically, Gorbachev implemented liberal political reforms. For example, the USSR allowed the freedom of speech and passed a new constitution in 1988. However, it encouraged the republics of the USSR to fight for independence which paved the collapse of the USSR and end of the Cold War.</p>
+<ol class="content-list"><li class="num-item">Factor B: US diplomacy</li></ol>
+<p class="prose">Factor B: US diplomacy Apart from the USSR, US diplomacy also affected the Cold War development. Firstly, the US discussed disarmament with USSR to improve relations and caused the relaxation of the Cold War. For example, the US signed the Intermediate-range Nuclear Forces with the US in 1988 to limit the nuclear weapons. Besides, the NATO and the Warsaw Pact signed the Treaty on Conventional Armed Forces in Europe in 1990 to establish limits on key categories of military equipment in Europe. It ended the intense arms race and paved the way for end of the Cold War.   //   Moreover, the US improved relations with USSR and caused the relaxation of Cold War. For example, the US president Reagan visited Moscow in 1988 and was invited to deliver a speech in the Moscow State University. Moreover, the US and USSR organized the Malta Summit in December 1989. Both of the US and USSR declared the end of the Cold War in the Summit. It shows that the US relieved the arms race and improved relations with the USSR, which caused the relaxation of the Cold</p></div></div><div class="page" id="dbq_p136"><div class="pagenum">Page 136</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">War and promoted peace after 1985. Therefore, the US was a peace-keeper. Comparison In comparison, the USSR is more important. In terms of cause-and-effect relationship, the main reason the Cold War eased after 1985 was Gorbachev’s change in Soviet foreign policy. Prior to 1985, the USSR had been confrontation with the US, but Gorbachev shifted to improving relations with Western countries. Besides, the Soviet policies of glasnost and perestroika eased ideological conflicts with the West, further promoting the détente. Therefore, Soviet influence was more significant.</p>
+<ol class="content-list"><li class="num-item">Factor C: Rapid change of Eastern Europe</li></ol>
+<p class="prose">Factor C: Rapid change of Eastern Europe Moreover, the democratization movements in Eastern Europe spread to all of the Soviet satellite countries, leading to major upheavals in the region. Eventually, Eastern European countries overthrew communist regimes in 1989 and 1990, transitioning to democratic systems, which resulted in the collapse of the Warsaw Pact. For example, the Berlin Wall fell in 1989, and East and West Germany unified in 1990. At the same time, Poland held its first presidential election in 1990, with Solidarity leader Wałęsa becoming the first democratically elected president. Additionally, after the successful Velvet Revolution in Czechoslovakia, elections were held in 1989, and anti-communist parties, such as the Civic Forum, won the elections. These upheavals in Eastern Europe weakened the strength of the communist bloc and further encouraged the Soviet republics to seek independence from Soviet control, accelerating the disintegration of the Soviet Union and bringing an end to the Cold War. Comparison In comparison, the USSR is more important. Soviet liberal reform caused the collapse of Warsaw Pact. Gorbachev promoted the Sinatra Doctrine (法蘭克辛那主義) and caused the collapse of Warsaw Pact. He did not suppress the democratic movement in Eastern Europe and granted more political power and allowed them to choose their own form of government. Once the Eastern European people realized that the army would not be deployed to suppress the democratic movements, they organized protests in the late 1980s to overturn the communist rule and caused the rapid change of Eastern Europe.</p>
+<ol class="content-list"><li class="num-item">Factor D: Soviet economic problem</li></ol>
+<p class="prose">Factor D: Soviet economic problem Finally, Soviet economic problem caused the relaxation of the Cold War. Due to the sharp decline in oil prices, the USSR experienced a slowdown in economic growth during the 1980s. For example, the Soviet GDP growth rate dropped from 3.7% between 1981 and 1985 to 2.5% between 1986 and 1990. This economic pressure prompted Gorbachev, after 1985, to improve relations with Western countries and to pursue disarmament, easing the pressure of the arms race. At the same time, economic difficulties led the USSR to withdraw from Afghanistan in 1988-1989, ending the Afghan war and further contributing to the easing of the Cold War.</p></div></div><div class="page" id="dbq_p137"><div class="pagenum">Page 137</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Comparison In comparison, the USSR is more important. In terms of cause-and-effect relationship, the Soviet economic problems had already existed before 1985, but it was only after Gorbachev took office in 1985 that improving relations with Western countries became the primary reason for the Soviet Union’s policy shift. Therefore, the Soviet own policy and the role it played were more dominant.   //   Besides, although the Soviet economy’s growth slowed down in the 1980s, the economic crisis was not extremely severe. In contrast, it was the failure of Gorbachev’s economic reforms that primarily led to the Soviet Union’s economic collapse and resource shortages in the early 1990s, paving the way for the collapse of the USSR. Therefore, the USSR was more important.</p></div></div><div class="page" id="dbq_p138"><div class="pagenum">Page 138</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 19/25</p></div><div class="figure"><img src="../images/dbq_p138_742.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p138_743.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p139"><div class="pagenum">Page 139</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p139_748.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p139_749.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p140"><div class="pagenum">Page 140</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p140_754.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p140_755.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p141"><div class="pagenum">Page 141</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p141_760.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p141_761.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_142"><h3>DSE 2015 Q.3 — End of Cold War</h3></div><div class="page" id="dbq_p142"><div class="pagenum">Page 142</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p142_766.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p142_767.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p143"><div class="pagenum">Page 143</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 19/25</p></div><div class="figure"><img src="../images/dbq_p143_772.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p143_773.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p144"><div class="pagenum">Page 144</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p144_778.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p144_779.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p145"><div class="pagenum">Page 145</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p145_784.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p145_785.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p145_786.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p146"><div class="pagenum">Page 146</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p146_791.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p146_792.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p147"><div class="pagenum">Page 147</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2013</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>HKDSE Sample Paper Q.4 Development of the Cold War (1953 - 64)</th>
+    <th>P. 148</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE Practice Paper Q.4 Development of the Cold War (1950s)</strong></td>
+    <td>P. 153</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2013 Q.4 Development of the Cold War (1953 - 1991)</strong></td>
+    <td>P. 158</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2015 Q.4 Development of the Cold War</strong></td>
+    <td>P. 167</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2016 Q.2 End of the Cold War (After 1985)</strong></td>
+    <td>P. 174</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2019 Q.3 Development of the Cold War (Late 1960s to 1970s)</strong></td>
+    <td>P. 181</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2021 Q.4 Development of the Cold War (1953 - 64)</strong></td>
+    <td>P. 194</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2023 Q.4 Development of the Cold War (1970s – 1980s)</strong></td>
+    <td>P. 212</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2025 Q.4 Development of the Cold War (1946 - 1960)</strong></td>
+    <td>P. 225</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p148"><div class="pagenum">Page 148</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1962</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE G The following cartoon was published in 1962. DSE Sample Paper Q.4</p></div><div class="figure"><img src="../images/dbq_p148_805.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p149"><div class="pagenum">Page 149</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE H The following extract is adapted from a history book. Khrushchev hoped to improve relations with the West. The ending of the Korean War in 1953 helped ease tensions. In 1955 the USSR recalled its army of occupation from Austria, and there was a friendly submit meeting of the main powers at Geneva. Although the Hungarian rising and the Suez crisis damaged relations, Khrushchev continued his policy of co-existence with the West, embarking on a series of visits to countries outside the eastern bloc - including the USA. He was able to boast of Soviet achievements in space, especially the launching of the world’s first satellite, Sputnik, in 1957. However, co-existence proved hard to sustain the face of recurrent crises over such unresolved issues as Germany and the arms race. (a) What is the cartoonist’s view of the USSR’s policy towards the West in 1962? Explain your answer with reference to Source G.                      (4 marks) (b) Is the cartoonist’s view you identified in (a) applicable to the USSR’s policy towards the West in the period 1953-64? Explain your answer with reference to Source H, and using your own knowledge.                           (7 marks)</p></div></div><div class="page" id="dbq_p150"><div class="pagenum">Page 150</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source G. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. View</strong></td>
+    <td></td>
+    <td>The cartoonist’s view of the USSR’s policy towards the West in 1962 is that the USSR was insincere to improve relations with the West.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>The cartoon shows that Khrushchev opened the door with welcome and mentions ‘the door to negotiations remains open’ to the West. It reflects that he was interested to improve communication and relations with the West superficially. However, there was a wall behind the door which blocked the way to the room. It implies that he was actually insincere to negotiate and improve relations with the West.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p151"><div class="pagenum">Page 151</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Source H, and using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think it is applicable to the USSR’s policy towards the West in the period 1953-64. Although the USSR attempted to improve relations with the West, the conflicts were still serious in this period. It shows that the foreign policy of the USSR was inconsistent.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject A: USSR improved relations with the West I agree that the USSR looked like hoping to improve relations with the West. Firstly, Source H indicates that Khrushchev improved relations with the West. For example, the USSR ‘recalled the army of occipation from Austria in 1955’, participated in ‘the friendly summit in Geneva’ and ‘embarking on a series of visits to countries outside Eastern bloc’. It shows that Khrushchev was open to improve communication and negotiate with the West to improve relations. From my own knowledge, Khrushchev also attempted to improve relations with the West. For example, he visited the US in 1959 and discussed the issue in Germany with the US president Eisenhower in David Camp, which improved their relations. Moreover, From my own knowledge, although the Cuban Missile Crisis broke out in 1962, he made concession and promised to remove the Cuban missile bases. After that, they tried to improve their relations. For example, they signed the Nuclear Test Ban Treaty in 1963 to limit the test of nuclear weapons and established hot line to communicate directly between two leaders in 1963, which improved their relations.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Conflicts between USSR and the West were still intense However, the USSR also had conflict with the West in this period. It shows that the USSR was insincere to solve the deep-rooted conflicts with the West in this period. Firstly, Source H indicates that there is ‘unresolved issues such as Germany and the arms race’. The USSR also launched the Sputnik, the first artificial satellite in 1957. It reflects that the USSR also had conflicts and intense arms and space race with the West in this period. Therefore, the USSR was insincere to solve the conflicts. From my own knowledge, the USSR had military confrontation with the West. For example, the USSR established the Warsaw Pact in 1955 with Eastern Europe to combat against the NATO which was formed in 1949 by the Capitalist bloc. It shows that the USSR concerned about the military threat of the West. Therefore, it was difficult for them to improve relations. From my own knowledge, the USSR established missile bases in Cuba which threatened the national safety of the US and caused the Cuban Missile Crisis in 1962. Although the crisis was</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p152"><div class="pagenum">Page 152</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">solved peacefully, it shows that the USSR attempted to threaten the security of the US by establishing military bases in Cuba. Therefore, the USSR was insincere to improve relations with the West in this period. To conclude, although the USSR attempted to improve relations with the West, they still had conflicts in this period. Therefore, the foreign policy of the USSR was inconsistent. Marking:</p></div><div class="figure"><img src="../images/dbq_p152_822.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p153"><div class="pagenum">Page 153</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE E The following cartoon was published in 1950. DSE Practice Paper Q.4</p></div><div class="figure"><img src="../images/dbq_p153_827.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p154"><div class="pagenum">Page 154</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a speech delivered in 1959 by Khrushchev to Moscow residents after his first visit to the United States. In our age of great technical progress, in conditions when there are states with different social systems, international problems cannot be resolved successfully in any other way than on principles of peaceful coexistence. A great deal would perish in a nuclear war. It would be too late to discuss what peaceful coexistence means when such frightful means of destruction as atom and hydrogen bombs and ballistic rockets to go into action. To disregard this is to shut one’s eyes and ears and bury one’s head like the ostrich does when in danger. (a) Do you think that the cartoon was published in a capitalist or communist state? Explain your answer with reference to Source E.                      (3 marks) (b) What can you infer from Source F about Khrushchev purpose in delivering this speech? Explain your answer with reference to Source F.                (4 marks) (c) ‘In the 1950s, the relationship between the capitalist and communist blocs gradually became less hostile.’ Do you agree? Explain your answer with reference to Sources E and F, and using your own knowledge.                     (6 marks)</p></div></div><div class="subtopic" id="sub_dbq_155"><h3>DSE 2018 Q.2 — Cold War development</h3></div><div class="page" id="dbq_p155"><div class="pagenum">Page 155</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Answer</th>
+    <th>I think the cartoon was published in a capitalist.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Firstly, cartoon mentions ‘constant red war threat’. ‘Red’ represents the USSR or communism. // It shows that the cartoon criticized the USSR of posing threat to the world peace. Therefore, it was published by capitalist bloc.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td></td>
+    <td>Secondly, the ‘sickle’ shown in the cartoon represents USSR because this is the logo of the USSR. Moreover, North and South America was shown in the middle of sickle. // It shows that the cartoon criticized the USSR of posing threat to the US. Therefore, it was published by capitalist bloc.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What can you infer from Source F about Khrushchev purpose in delivering this speech? Explain your answer with reference to Source F. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>this speech? Explain your answer with reference to Source F. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Purpose</strong></td>
+    <td></td>
+    <td>The purpose is to explain the importance of the peaceful coexistence to Moscow residents.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td></td>
+    <td>Firstly, Khrushchev mentions that peaceful coexistence is ‘the only way to successfully resolve international problems.’ // It reflects that peaceful coexistence could solve the international crisis. Therefore, he wanted to highlight the importance of peaceful coexistence to the people and fight for their support.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td></td>
+    <td>Secondly, Khrushchev mentions that ‘It would be too late to discuss what peaceful coexistence means when such frightful means of destruction as atom and hydrogen bombs and ballistic rockets to go into action’. // It shows that he wants the Moscow residents to understand the urgency of peaceful coexistence to avoid the crisis and destruction.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p156"><div class="pagenum">Page 156</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Sources E and F, and using your own knowledge. (6 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. Firstly, the relations of two camps was hostile in early 1950s. From source E, the cartoon describes the threat of the USSR as ‘constant red war threat’. Moreover, the ‘sickle’ shown in the cartoon represents the USSR because this is the logo of the USSR. North and south America was shown in the middle of sickle. It shows that the US criticized the USSR of posing threat to the US and the world. Therefore, the relations between them was very hostile in 1950. From my own knowledge, the Korean War broke out in 1950 – 53. It shows that proxy wars broke out between both camps and worsened their relations. Moreover, the USSR established the Warsaw Pact in 1955 with Eastern Europe to counter the threat of the NATO. It shows that there were intense military confrontations. Therefore, the relations was hostile in the early to mid-1950s. However, the relations between two opposing blocs were improved in mid to late 1950s. From source F, Khrushchev mentions that the peaceful coexistence was ‘the only way to successfully resolve international problems.’ Moreover, Khrushchev mentions that it was ‘too late’ to discuss peaceful coexistence when destruction broke out. It shows that Khrushchev proposed peaceful coexistence and improved relations with the West in 1959. Therefore, their relations became less hostile in the late 1950s. From my own knowledge, the USSR participated in the Geneva conference in 1955 to discuss disarmament with the West. Moreover, the U.S. vice president Nixon (尼 克遜) visited the USSR in 1959 and Khrushchev visited the US in the same year. The mutual visit improved their communication and relations in late 1950s. Therefore, their relations became less hostile in late 1950s.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p157"><div class="pagenum">Page 157</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p157_844.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p157_845.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p157_846.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p158"><div class="pagenum">Page 158</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2013</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE G The following table shows the results of a public poll conducted in the USA in the period 1953 – 91 on the favorability rating of the USSR. HKDSE 2013 Q.4</p></div><div class="figure"><img src="../images/dbq_p158_851.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p159"><div class="pagenum">Page 159</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE H The following cartoon was presented as a gift by USSR President Mikhail Gorbacheve to US President George Bush at a summit meeting.</p></div><div class="figure"><img src="../images/dbq_p159_856.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p160"><div class="pagenum">Page 160</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) In what decade were the Americans most hostile towards the USSR? Explain your answer with reference to Source G.                                 (3 marks) (b) In which year do you think the cartoon in Source H could have been drawn? Explain your choice with reference to one clue from Source H.           (3 marks) (c) With reference to Sources G and H and using your own knowledge, describe the changing relations between the USA and the USSR in the period 1953-91.  (7 marks)</p></div></div><div class="page" id="dbq_p161"><div class="pagenum">Page 161</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your answer with reference to Source G. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td></td>
+    <td>According to Source G, the Americans were most hostile towards the USSR in 1950s.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Clue + Explain</th>
+    <th>The favorable response to the USSR in 1953 was only 1%, and 5% in 1954 and 1956 which was the lowest in all decades while the unfavorable response to the USSR in 1953 and 1954 were 72% which were the highest in the 1950-90s.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your choice with reference to one clue from Source H. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer one</strong></td>
+    <td></td>
+    <td>The cartoon could have been drawn in 1989 because the ‘Cold War’ monster was knocked out, which reflects that the Cold War ended. Since the Cold war ended in 1989, it has been drawn in 1989.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Answer two</th>
+    <th>The cartoon could have been drawn in 1990 because the master which represents the monster the ‘Cold War’ was knocked out which ended in 1989 and the man still wear the shirt printed the USSR logo which ceased in 1991.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Period 1 T</th>
+    <th>he first period is 1953 – 62. Their relationship was hostile.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p162"><div class="pagenum">Page 162</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Period 2 T</th>
+    <th>he second period is 1962 – 79. They improved relations.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Period 3 T</th>
+    <th>he third period is 1979 – 85. Their relations turned to hostile.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Period 4 T</th>
+    <th>he fourth period is 1985 – 91. Their relations improved.</th>
+  </tr>
+</table>
+<p class="prose">From Source G, favorable response to the USSR increased from 17% in in 1966 to 45% in 1975. The unfavorable response to the USSR also decreased from 39% in 1966 to 20% in 1975. It shows that the Americans became more and more favorable to the USSR. Therefore, the relations of the US and USSR improved. From my own knowledge, both improved their relations in this period. For example, they established a hotline in 1963 to improve relations and communication. Moreover, they signed disarmament treaties to relieve the arms race such as the Nuclear Non-Proliferation Treaty (1968) and SALT One (1972). It shows that their relations improved in this period. From Source G, favorable response to the USSR drastically dropped from 34% in 1979 to 13% in 1980. The unfavorable response to the USSR also increased from 32% in 1979 to 53% in 1980. It reflects that the relations of the US and the USSR turned to hostile after 1979. From my own knowledge, the USSR invaded Afghan and threatened the oil interest of US in middle East, which worsened their relations . As response, the US initiated arms race with USSR such as introducing the program of Star War in 1983. It escalated the arms race and intensified their hostility. From Source G, favorable response to the USSR in 1986 gradually increased to 32%, with 10% more than 1985. Unfavorable response also decreased to 26% in 1986, which proved that their relations were improved. From Source H, the ‘Cold War’ monster was knocked out, which marked the end of the Cold War in 1989. Moreover, the relations of the USSR President Mikhail Gorbachev and US President George Bush were very close in the cartoon. It shows that the relations between the US and USSR improved significantly in 1989. From my own knowledge, Gorbachev improved relations with the US after 1985. For example, they signed the Intermediate-range Nuclear Forces in 1989 to limit the development of nuclear weapons. Moreover, the US president Reagan visited the USSR, and the USSR withdrew the army from Afghan in 1989. It further improved the relations between the US and the USSR.</p></div></div><div class="page" id="dbq_p163"><div class="pagenum">Page 163</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p163_873.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p163_874.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p163_875.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p164"><div class="pagenum">Page 164</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p164_880.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p164_881.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p165"><div class="pagenum">Page 165</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p165_886.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p166"><div class="pagenum">Page 166</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p166_891.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p167"><div class="pagenum">Page 167</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2015</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following cartoon, entitled ‘Over the Garden Wall’, was published in a British magazine in 1962. HKDSE 2015 Q.4</p></div><div class="figure"><img src="../images/dbq_p167_896.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p167_897.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_168"><h3>DSE 2020 Q.2 — Cold War factors</h3></div><div class="page" id="dbq_p168"><div class="pagenum">Page 168</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE G The following is adapted from a speech by Khrushchev at the 22nd Congress of the Communist Party of the USSR in 1961. The irrational imperialists openly voice their desire to undertake a new war. The ideologists of imperialism, intimidating the people, try to instill a philosophy of hopelessness and desperation. They shout: ‘Better death under capitalism than life under communism.’ They do not like free people to flourish, you see. They fear that the people in their countries will also take the path of socialism. Blinded by class hatred, our enemies are ready to doom all mankind to the catastrophe of war. The imperialists’ opportunities to carry out their aggressive designs, however, are becoming smaller and smaller. They behave like a weak and greedy old man whose power has been exhausted, whose physical capacity has weakened, but whose strong desires remain (a) Identify two characteristics of the Cold War as reflected in Source F. Support your answer with relevant clues from Source F.                           (4 marks) (b) Which country – the USA or the USSR – do you think was more threatening to peace in the Cold War period? Explain your answer with reference to Sources F and G and using your own knowledge.                                   (7 marks)</p></div></div><div class="page" id="dbq_p169"><div class="pagenum">Page 169</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Support your answer with relevant clues from Source F. (4 marks) 1. Cha + The first characteristic is expanding military power to threaten the explain security of opposite camp. From the cartoon, the branches marked ‘Japan’, ‘West Germany’ and ‘Turkey’ extended from the ‘US bases’. It implies that the US established military bases in these countries to counter the USSR. // Moreover, the branch ‘Cuba’ also extended to the garden of the US. It shows that the USSR also established military bases in Cuba to threaten the security of the US. Therefore, both of them also expanded the military influence to other countries. 2. Cha The second characteristic is that the relations of two camps was + explain hostile but they did not have direct confrontation. Source F shows that the wall divided the two camps and they did not have communication. However, they were only reading the ‘hits of pruning’ to attack each other but they did not have direct confrontations. (b) Which country – the USA or the USSR – do you think was more threatening to peace in the Cold War period? Explain your answer with reference to Sources F and G and using your own knowledge. (7 marks)</th>
+    <th></th>
+    <th>Support your answer with relevant clues from Source F. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1. Cha + explain</td>
+    <td></td>
+    <td>The first characteristic is expanding military power to threaten the security of opposite camp. From the cartoon, the branches marked ‘Japan’, ‘West Germany’ and ‘Turkey’ extended from the ‘US bases’. It implies that the US established military bases in these countries to counter the USSR. // Moreover, the branch ‘Cuba’ also extended to the garden of the US. It shows that the USSR also established military bases in Cuba to threaten the security of the US. Therefore, both of them also expanded the military influence to other countries.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>think that the USSR was more threatening. The US (Subject A) (Given by question) Subject A: Threat of the US I would explain the threat of the US first. Source F shows hat the US established military bases in ‘Turkey’, ‘West Germany’ and ‘Japan’. It shows t he US expanded military influence and threatened the security of the USSR, which intensi heir hostility and threatened the peace. // Moreover, the US was reading a ‘hints of runing’ to formulate strategies to attack USSR. It also intensified the hostility with USSR hreatened world peace.</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Cha + explain</th>
+    <th>The second characteristic is that the relations of two camps was hostile but they did not have direct confrontation. Source F shows that the wall divided the two camps and they did not have communication. However, they were only reading the ‘hits of pruning’ to attack each other but they did not have direct confrontations.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p170"><div class="pagenum">Page 170</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Subject B: Threat of the USSR</th>
+    <th>After that, I would explain the threat of the USSR.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Comparison</th>
+    <th>In comparison, the USSR was more threatening. Firstly, the major factor of</th>
+  </tr>
+</table>
+<p class="prose">intervened in Korean War and Vietnam War, which escalated the regional wars. Moreover, the US also initiated arms race with the USSR such as introducing ‘Star War’ in 1983. It escalated the arms race with the USSR and threatened world peace.</p>
+<h4 class="sec-header">F shows that the USSR established military bases in ‘Cuba’ which threatened the security of</h4>
+<p class="prose">the US and caused the Cuban Missile Crisis in 1962. It significantly deteriorated the relations with the US and threatened peace.   //   Moreover, the USSR was reading the ‘hints of pruning’ to formulate strategies to attack the US. It also intensified the hostility with the US and threatened world peace. Source G mentions the US was ‘ready to doom all mankind to the catastrophe of war’. It shows that Khrushchev criticized the US of posing threat to the mankind and the world at the 22nd Congress of the Communist Party of the USSR in 1961. It greatly intensified the hostility with the US and made the conflicts more difficult to solve, which threatened peace. From my own knowledge, the USSR also threatened world peace and intensified the hostility with the US. For example, the USSR triggered the Berlin Blockade in 1948 and established Warsaw Pact in 1955 to combat against the NATO. Moreover, the USSR invaded Afghanistan in 1979. The above crises show that the USSR threatened world peace. outbreak of the Cold War is due to the expansion of the USSR after WWII. The expansion of the USSR in Eastern Europe threatened the security of Western Europe and caused the outbreak of Cold War. For example, Truman Doctrine aimed to counter the expansion of communism in Greece. Therefore, the USSR was more threatening.   // Moreover, most of the regional wars were triggered by the USSR. The US only responded to these challenges. For example, the Chinese Civil War and Korean War were triggered by USSR. Therefore, I think that the USSR was more threatening to peace in the Cold War period</p></div></div><div class="page" id="dbq_p171"><div class="pagenum">Page 171</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p171_914.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p171_915.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p172"><div class="pagenum">Page 172</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p172_920.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p172_921.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p173"><div class="pagenum">Page 173</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p173_926.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p173_927.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p174"><div class="pagenum">Page 174</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2016</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE C The following is adapted from a speech by Gidske Anderson, Chairperson of the Norwegian Nobel Committee, when presenting the Nobel Peace Prize 1990 in December 1990. The award this year of the Peace Prize to the President of the USSR, Mikhail Gorbachev, is very much in line with Alfred Nobel’s own wishes and desires. Nobel wanted the prize to be awarded to someone who had worked to promote ‘fraternity between nations’. That was the expression generally used in his day to refer to the replacement of conflict with international cooperation. Nobel also wished his prize to be given to someone who had actively promoted disarmament and negotiation. The entire world is today watching the USSR’s dramatic and heroic struggle to overcome the huge economic, social and political problems which shake the country. The Norwegian Nobel Committee is also watching. It is our wish that the award of the Peace Prize to its President will be recognized as a greeting to all the peoples of the USSR, and as a sign that the outside world is watching their struggle with a sense of brotherhood. It has been suggested that the award of this year’s prize to the President of the USSR by the Nobel Committee was somewhat bold. Our boldness is, however, nothing like the boldness shown by Mikhail Gorbachev’s reform initiatives, or the boldness shown by the many peoples of the USSR in rewriting history. HKDSE 2016 Q.2</p></div></div><div class="page" id="dbq_p175"><div class="pagenum">Page 175</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE D The following is adapted from a book on world history after the Second World War. Why, then , was it all so apparently painless? Why, after decades of internal violence and foreign aggression, did the world&#x27;s first socialist society disintegrate without even trying to defend itself? Part of the answer is Mikhail Gorbachev’s unintended success in removing the administrative and repressive machine on which the Soviet state depended. Once the Party lost its grip, once it was clear that the army or the KGB (the intelligent agency of the USSR) would not be deployed without mercy to punish the regime’s opposition, then the naturally decentralizing tendencies of a huge land empire came to the surface. Only then did it become evident that the so-called communist society was only a dying state with its anxious citizens. (a) What was the view of the Nobel Committee on the situation of the USSR at the time? Support your answer with one clue from Source C                (2 marks) (b) Infer from Source D the nature of Gorbachev’s governance. Explain your answer with reference to Source D.                                       (3 marks) (c) Do you agree that Gorbachev was an able leader of the USSR? Explain your answer with reference to Sources C, D and using your own knowledge.    (7 marks)</p></div></div><div class="page" id="dbq_p176"><div class="pagenum">Page 176</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>the time? Support your answer with one clue from Source C (2 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. View</strong></td>
+    <td></td>
+    <td>The Nobel Committee thinks that the USSR was facing serious internal problems and challenges.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th>By Source C, the Nobel Committee said that the people were watching the USSR to ‘struggle to overcome the huge economic, social and political problems.’ It reflects that the USSR was facing serious problems and challenges which were difficult to solve at that time.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>1. View</th>
+    <th>The nature of Gorbachev’s governance was liberal.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>By Source D, Gorbachev removed the ‘administrative and repressive machine’ and would not deploy ‘the army or the KGM to punish the regimes’ opposition’. // It shows that Gorbachev would not suppress the opposition and granted freedom of speech to the people. Therefore, the governance was liberal.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p177"><div class="pagenum">Page 177</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">could reduce the military expenditure and improve the relations with the US. Therefore, he was an able leader. Gorbachev was NOT an able leader However, Gorbachev was not an able leader as well. From Source D, it mentions that dissolution of the USSR was due to ‘Gorbachev’s unintended success in removing the administrative and repressive machine on which the Soviet state depended’. It shows that Gorbachev was not able to strengthen the power of the USSR, his liberal reforms even caused the dissolution of the USSR. Therefore, he was not an able leader. From my own knowledge, Gorbachev could not effectively solve the economic problems. The failure of economic reforms even caused more serious food shortage and economic problems in early 1990s. For example, GNP dropped by 17% in 1991 and inflation rate increased to 145% in 1991. The people of the Republics were unsatisfied with the rule of Gorbachev and paved the way to dissolution of the USSR. Therefore, he was not an able leader. From my own knowledge, Gorbachev implemented the Sinatra Doctrine which proposed not to suppress the Eastern Europe’s democratic movements in late 1980s. It caused the collapse of the Warsaw Pact. It weakened the power of communist bloc and sped up the dissolution of the USSR. Therefore, he was not an able leader. Although Gorbachev could solve the external international conflicts with the West, he could not resolve the internal problems. His liberal policies even caused collapse of the USSR. Therefore, I partly agree that Gorbachev was an ‘able leader’.</p></div></div><div class="page" id="dbq_p178"><div class="pagenum">Page 178</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p178_948.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p178_949.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p178_950.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p179"><div class="pagenum">Page 179</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample</p></div><div class="figure"><img src="../images/dbq_p179_955.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p179_956.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p179_957.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_180"><h3>DSE 2021 Q.2 — Cold War development</h3></div><div class="page" id="dbq_p180"><div class="pagenum">Page 180</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p180_962.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p180_963.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p181"><div class="pagenum">Page 181</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1962</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE E The following is adapted from a cartoon published in a British newspaper in 1962. The original caption of the cartoon is ‘Intolerable Having Your Rockets on My Doorstep’, yelled John F. Kennedy on the left. The figure on the right is Nikita Khrushchev. HKDSE 2019 Q.3</p></div><div class="figure"><img src="../images/dbq_p181_968.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p182"><div class="pagenum">Page 182</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Average national defense expenditure (In million US dollars)</th>
+    <th>Average national defense as percentage of expenditure* Average Surplus or deficit (-) (in millions US dollars) Average gross federal debt (in millions US dollars)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1947 - 1949</strong></td>
+    <td>11,687.7 33.9 4,241.7 253,930.0</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1950 – 1952</strong></td>
+    <td>27,793.0 50.7 -1,275.3 257,079.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1953 – 1955</strong></td>
+    <td>48,265.7 67.1 -5,060.3 267,380.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1956 – 1958</strong></td>
+    <td>44,922.7 58.8 606.0 274,870.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1959 – 1961</strong></td>
+    <td>48,915.3 52.1 -5,135.0 290,212.7</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1962 – 1964</strong></td>
+    <td>53,500.7 47.7 -5,464.3 309,770.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1965 – 1967</strong></td>
+    <td>60,049.3 43.8 -5,764.3 330,420.3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1968 – 1970</strong></td>
+    <td>82,038.3 44.2 -12,314.3 371,791.7</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>*National defense took up 17% of total expenditure in 1940, before the USA joined the Second World War. (a) What was the cartoonist’s view towards the USA? Explain your answer with reference to Source E. (3 marks) (b) How did the USA’s participation in foreign wars affect its budget? Explain your answer with reference to Source F. (4 marks) (c) Why did détente take place between the USA and the USSR in the late 1960s and 1970s? Explain your answer with reference to Sources E and F and using your own knowledge. (8 marks)</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p183"><div class="pagenum">Page 183</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. View</th>
+    <th>The cartoonist thinks that the action of the USA was hypocritical and a double-standard.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th></th>
+    <th>John F. Kennedy yelled to Khrushchev that ‘Intolerable Having Your Rockets on My Doorstep’. However, the cartoon shows that USA also established many rockets in front of USSR such as Turkey and Persia.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Explain</strong></td>
+    <td></td>
+    <td>Therefore, the cartoonist thinks that the USA also established missile bases near the USSR but Kennedy only required USSR to remove the missile bases near the USA. It reflects that the action of the USA was dictatorial. Moreover, both of them were very angry, which shows that it was difficult to solve their conflicts.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) How did the USA’s participation in foreign wars affect its budget? Explain your answer with reference to Source F. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>your answer with reference to Source F. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>From Source F, the USA’s participation in foreign wars increased military expenditure and financial deficit.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. First clue + explain</strong></td>
+    <td></td>
+    <td>Firstly, the USA sent troops to participate Korean War in 1950, which made the national defense in 1950 -52 enhanced double more than 1947 – 49. It also caused financial deficit (-1,275.3 millions) in 1950 – 52.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second clue + explain</strong></td>
+    <td></td>
+    <td>Secondly, the USA started to participate in Vietnam War in 1962, which enhanced the national defense expenditure and enlarged the financial deficit. For example, the national defense expenditure increased from 53,500.7 million in 1962 – 64 to 82,038.3 million in 1968 - 70. The financial budget also increased from -5,464.3 in 1962 – 64 million to -12,314.3 million in 1968 - 70.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p184"><div class="pagenum">Page 184</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Détente took place between the USA and the USSR in the late 1960s and 1970s because of following reasons. From Source E, the US and USSR established misses bases in the countries close to them. USSR even established missile bases in Cuba. Kennedy yelled to Khrushchev that ‘Intolerable Having Your Rockets on My Doorstep’. It therefore caused outbreak of Cuban Missile Crisis in 1962. Both of them worried that the intense arms race would cause an outbreak of nuclear war. Therefore, they alleviated the arms race and improved relations in 1960 and 70s. From Source F, the deficit of the USA kept increasing after participating in foreign war, which made the USA has willingness to reduce military expenditure. The national defense expenditure kept increasing after the USA participated in Vietnam War. It increased from 53,500.7 in 1962 – 64 to 82,038.3 in 1960 – 70 and average deficit increased from -5,464.3 in 1962 – 64 to -12,314.3 in 1960 – 70. The increasing deficit made the USA reduce military expenditure and alleviate the arms race with USSR in 1960 – 70s, which improved their relationship. From my own knowledge, the Sino-Soviet split also improved relationship of USA and USSR. Mao criticized the De-Stalinization policy (去史太林化政策) and the peaceful co-existence adopted by Khrushchev aa a revisionism. It worsened the Sino-Soviet relations. For example, Khrushchev withdraw all experts in China and cancelled all economic assistance agreement in 1960. Therefore, China and the USSR also wanted to improve relations with the US in the late 1960 and 70s because they concerned being isolated. From my own knowledge, the change of leaders’ attitudes also improved their relation. Nixon became the US president in 1969. Nixon Doctrine (尼克遜主義) proposed to improve relations with communist countries. For example, he visited the USSR in 1972. Moreover, he also implemented the Vietnamization policy to withdraw army from Vietnam and signed armistice with North Vietnam in 1973. Therefore, it improved their relations in the late 1960 and 1970s. From my own knowledge, the USA suffered from heavy causalities in Vietnam War. A total of 45,000 US soldiers were dead. To satisfy the anti-war sentiment, Nixon implemented the Vietnamization policy in late 1960s to withdraw army from Vietnam. It changed the U.S. diplomacy to no direct military intervention (不直接軍事干預政策). Therefore, it relaxed the military confrontation between the US and USSR in late 1960 and 70s.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p185"><div class="pagenum">Page 185</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p185_985.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p186"><div class="pagenum">Page 186</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 13/15</p></div><div class="figure"><img src="../images/dbq_p186_990.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p186_991.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p186_992.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p187"><div class="pagenum">Page 187</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p187_997.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p187_998.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p188"><div class="pagenum">Page 188</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p188_1003.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p189"><div class="pagenum">Page 189</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 13/15</p></div><div class="figure"><img src="../images/dbq_p189_1008.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p189_1009.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p190"><div class="pagenum">Page 190</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p190_1014.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p191"><div class="pagenum">Page 191</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p191_1019.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p192"><div class="pagenum">Page 192</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p192_1024.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p192_1025.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p193"><div class="pagenum">Page 193</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答案過於空泛，未有歸納對美國具體帶來的財政 (Budget) 影響 第二個引用的線索不夠準確 Common mistake: (b) 1/4</p></div><div class="figure"><img src="../images/dbq_p193_1030.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p193_1031.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p193_1032.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p194"><div class="pagenum">Page 194</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2021</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Cola Captivates* Soviet Leaders Praise of ‘Capitalist’ Refreshment Held to Be Significant</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Not only did this refreshing pause symbolize a reversal in Communist propaganda, it supported a conviction that many observers of the Soviet scene have long held. This conviction is that the way to do business with Mr. Khrushchev is to let him see things and taste things at first hand for himself. For years cola has been a dirty world in the USSR. Not because Russians dislike cola – few had a chance to drink it – but because it was a convenient symbol of post-war America, particularly in the days when the cola companies were pushing their product abroad. ‘Very refreshing!’ was Mr. Khrushchev’s comment after drinking several cups of cola. Now that Mr. Khrushchev has tasted cola and demonstrated to his satisfaction that what his subordinate told him was accurate, cola stands may sprout up all over the USSR.</strong></td>
+    <td>The US Vice President Nixon and the Soviet leader Mr. Khrushchev were tasting cold together at the American National Exhibition held in Moscow.</td>
+  </tr>
+</table></div><div class="figure"><img src="../images/dbq_p194_1037.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_195"><h3>DSE 2023 Q.1 — Cold War origins</h3></div><div class="page" id="dbq_p195"><div class="pagenum">Page 195</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE H The following is adapted from a cartoon published in West Germany in 1962. ‘What do you mean a threat? Surely, it’s all right to go fishing, isnt’t it?’</p></div><div class="figure"><img src="../images/dbq_p195_1042.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p196"><div class="pagenum">Page 196</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) According to the report of the US newspaper, what was the attitude of Khrushchev towards the US commercial product mentioned in Source G? Explain your answer with reference to Source G.                                       (3 marks) (b) Infer from Source H two characteristics of Khrushchev’s foreign policies. Support your answer with clues in Source H.                                (4 marks) (c) ‘The USSR dominated the development of the Cold War in the period 1953-64.’ Do you agree with this statement? Explain your answer with reference to Sources G and H and using your own knowledge.                              (8 marks)</p></div></div><div class="page" id="dbq_p197"><div class="pagenum">Page 197</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source G. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Attitude</strong></td>
+    <td></td>
+    <td>He was admirable, supportive and positive.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>The source mentions that Khrushchev said ‘Very refreshing!’ and ‘demonstrated to his satisfaction’. // It shows that Khrushchev agrees that cold tasted very good and he was very satisfied with the taste of Cola. It reflects that he is open-minded, admiring and positive towards cola.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Infer from Source H two characteristics of Khrushchev’s foreign policies. Support your answer with clues in Source H. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Support your answer with clues in Source H. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st cha + clue + explain</strong></td>
+    <td></td>
+    <td>The first characteristic was expanding military influence to other communist countries. The source shows that Khrushchev sat next to Fidel Castro (卡斯特羅) and built some military bases behind. Moreover, the cartoon was published in 1962. // It shows that the USSR established military and missile bases, and expanded the military influence to Cuba, which threatened the safety of the US.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd cha + clue + explain</strong></td>
+    <td></td>
+    <td>The second characteristic was posing military intimidation towards the US. The source shows the USSR established missile bases in Cuba and describes the fishing tool, which pointed to the US, as a nuclear weapon. // It shows that establishment of military bases in Cuba threatened the safety of the US.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p198"><div class="pagenum">Page 198</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>to Sources G and H and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. In terms of improving communication, from Source G, Khrushchev participated in American National Exhibition held in Moscow in 1959. He said ‘very refreshing!’ after tasting the cola. It shows that Khrushchev was open-minded to try American products and willing to improve communication and relationship with the US. The friendly reaction improved their relationship. Therefore, it shows the USSR dominated the development. // Oppositely, the US also affected the development of Cold War. From Source G, the US participated in the ‘American National Exhibition held in Moscow’. It shows that the US would like to share its products to the Soviet people to enhance the communication and understanding. It was helpful to improve relations. // In comparison, the USSR dominated because the American National Exhibition was organized in Moscow. It shows that the USSR was more active to improve relations with the US. In terms of conflicts, from Source H, Khrushchev established military and missile bases in Cuba in 1962, which threatened the safety of the US. It caused the Cuban Missile Crisis and nearly caused outbreak of war. The crisis worsened their relationship. It shows the USSR dominated the development. // However, the US was threatened by the USSR in the cartoon. // In comparison, the USSR dominated. The Cuban Missile Crisis broke out because the USSR established missile bases in Cuba. In terms of space race, from my own knowledge, the USSR launched the first Artificial satellite (人造衛 星), Sputnik 1 (史坦尼克一號) in 1957. It triggered space race with the US. After that, the US launched their first Artificial satellite (人造衛星), Explorer 1 (探險者一號) in 1958. // In comparison, the USSR dominated because she was the one that launched the first Artificial satellite. It made the US invest more to respond to her challenge such as establishing the NASA in 1958. In terms of improving relations in 1954 – 1959, from my own knowledge, Khrushchev proposed peaceful coexistence with the US and the West, which improved their relationship. For example, the US and USSR participated in the Berlin Conference in 1954 to discuss the issue of Germany, Korea and Austria. // The US also improved relations with the USSR. For example, the US vice president Nixon visited the USSR in 1959. // In comparison, the USSR dominated because the improvement of relations was primarily caused by change of attitude of Khrushchev towards the West which proposed peaceful coexistence with the US.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p199"><div class="pagenum">Page 199</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">In terms of improving relations in 1963, from my own knowledge, the USSR made concession after Cuban Missile Crisis and agreed to dismantle the missile bases. The US also promised not invading Cuba in future and removed the missiles in Turkey and Italy. The concession of the USSR improved their relationship. For example, the USSR signed the Nuclear Test Ban Treaty in 1963 with Britain and the US and established hotline with the US to improve communication in 1963.  //  In comparison, the USSR dominated because the improvement of relations was mainly caused the concession of the USSR to end the Cuban Missile Crisis. Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p199_1059.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p200"><div class="pagenum">Page 200</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1 (主要參考c 題)</p></div><div class="figure"><img src="../images/dbq_p200_1064.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p200_1065.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p201"><div class="pagenum">Page 201</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p201_1070.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p202"><div class="pagenum">Page 202</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p202_1075.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p203"><div class="pagenum">Page 203</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p203_1080.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p204"><div class="pagenum">Page 204</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p204_1085.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p205"><div class="pagenum">Page 205</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p205_1090.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p206"><div class="pagenum">Page 206</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>答案只描述漫畫線索，未有歸納答案。</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div><div class="figure"><img src="../images/dbq_p206_1095.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p206_1096.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p206_1097.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p207"><div class="pagenum">Page 207</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">1. 答案不夠準確 2. 兩個答案由同一線索歸納而成 (未有歸納在古巴興建導彈基地的線索) 常犯錯誤: (b) 0/4</p></div><div class="figure"><img src="../images/dbq_p207_1102.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p207_1103.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p207_1104.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p208"><div class="pagenum">Page 208</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">第一個答案正確 第二個答案過於空泛以及不夠準確 常犯錯誤: (b) 2/4 (第二個答案錯誤)</p></div><div class="figure"><img src="../images/dbq_p208_1109.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p208_1110.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p208_1111.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p209"><div class="pagenum">Page 209</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答案與本質 (Nature) 過於相似 答案過於空泛，未能歸納具體特徵 (Characteristic) 常犯錯誤: (b) 2/4</p></div><div class="figure"><img src="../images/dbq_p209_1116.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p209_1117.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p209_1118.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_210"><h3>DSE 2024 Q.1 — Cold War development</h3></div><div class="page" id="dbq_p210"><div class="pagenum">Page 210</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">只討論蘇聯 (USSR) 影響，未有討論美國影響及比較。 常犯錯誤: (c) 5/8</p></div><div class="figure"><img src="../images/dbq_p210_1123.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p210_1124.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p211"><div class="pagenum">Page 211</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p211_1129.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p211_1130.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p211_1131.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p212"><div class="pagenum">Page 212</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2023</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">US-Soviet relations in the late 20th century Study Sources G and H SOURCE G The following is adapted from a cartoon published in 1979. DBQ Practice #16: HKDSE 2023 Q.4</p></div><div class="figure"><img src="../images/dbq_p212_1136.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p213"><div class="pagenum">Page 213</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>Event</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1974</strong></td>
+    <td>In October, Moscow was awarded the rights to host the Olympic Games, scheduled for 1980.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1979</strong></td>
+    <td>In December, the USSR sent troops to Afghanistan.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1980</strong></td>
+    <td>In January, US president Carter initiated a boycott against the Moscow Olympic Games. The US House of Representatives and the Senate voted that no American athletes should participate in the Moscow Olympic Games unless Soviet troops were withdrawn from Afghanistan by the deadline set.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>From February to July, the USSR conducted diplomatic and propaganda work to counteract the Western boycott.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>In June and July, the Olympic Torch Relay took place through Greece, Bulgaria, Romania and the USSR.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>In July and August, the USSR held the Moscow Olympic Games. Some nations, like Britain and Austria, supported the boycott, but allowed athletes to decide for themselves whether to participate in the Moscow Olympic Games. In the end, more than 60 nations did not participate, with 45 to 50 of these nations likely being absent because of the US-led boycott. About eighty nations did participate, but it was the lowest number since 1956.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) Was the cartoonist optimistic towards an agreement being reached between the US and the USSR in 1979? Cite one clue from Source G to explain your view. (3 marks) (b) How effective was the US-led boycott to the Moscow Olympic Games in 1980? Cite relevant clues from Source H to explain your view. (4 marks) (c) ‘Confrontations outweighed cooperation in US-Soviet relations from the 1970s to</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p214"><div class="pagenum">Page 214</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(3 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The cartoonist was not optimistic.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Although the US and the USSR signed the SALT II in 1979, their smile was not sincere and there was a missile behind them. It shows that they were insincere to disarm. Therefore, the cartoonist was not optimistic.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>1. Answer</th>
+    <th>To large extent effective.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Achievement</th>
+    <th>For achievement, it mentions ‘more than 60 nations did not participate, with 45 to 50 of these nations likely being absent because of the US-led boycott.’ It shows that the action of the US made 60 countries participate in the boycott.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Limitation + comparison</strong></td>
+    <td>For limitation, however, the source mentions ‘about eighty nations did participate’. It shows that the participated countries were the majority. The boycott did not made most of the countries follow. // In comparison, it was to large extent successful. Although 80 countries participated, it was ‘the lowest number since 1956.’. It shows that the boycott broke the record.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p215"><div class="pagenum">Page 215</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reference to Sources G and H, and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I disagree with the statement. Subject A: Confrontation From Source G, although the US and the USSR signed the SALT II in 1979, their smile was not sincere and there was a missile behind them. It shows that they were insincere to disarm and had military confrontation. The arms race was intense. From Source H, it mentions the boycott of the US made ‘more than 60 nations did not participate’ in the Moscow Olympic Games. It shows that the US put pressure to the allies to boycott the Moscow Olympic Games to counter the Soviet invasion of Afghanistan. Therefore, their confrontation was serious. From my own knowledge, the US and the USSR had an intense arms race in the early 1980s. For example, the US abolished the SALT II in 1980 and introduced the Strategic Defense Initiative in 1983 to counter the missile attack of the USSR. As response, the USSR also increased the military expense. It shows that they had intense military confrontation. Subject B: Cooperation However, the US and the USSR also had cooperation. From Source G, the US and the USSR signed the SALT II in 1979 to limit the development of nuclear weapons. Although they were insincere, it shows their willingness to relax the military confrontation. From my own knowledge, diplomatically, the US and USSR strengthened communication and cooperation. For example, Nixon, the U.S. president visited Moscow in 1972. After that, the USSR visited the US in 1973. Moreover, they organized the Malta Summit in 1989 and declared the end of the Cold War. It shows that they cooperated to relieve the tension. From my own knowledge, militarily, they cooperated to relax the arms race. For example, they signed the SALT I in 1972 and the Intermediate-range Nuclear Forces in 1988 to limit the development of nuclear weapons. Moreover, the USSR withdrew army from Afghanistan in 1989. C. Comparison In comparison, cooperation was more than confrontations. Although the Cold War returned from 1979 to 1985, this period was only short-term in 1970s to 1980s. The US and the USSR were willing to cooperate and improve relations in the 1970s and after 1985. Moreover, the Cold War moved to an end in the late 1980s. It shows that the cooperation was more in this period.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p216"><div class="pagenum">Page 216</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">\ 5** Sample #1: 14/15</p></div><div class="figure"><img src="../images/dbq_p216_1153.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p216_1154.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p217"><div class="pagenum">Page 217</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p217_1159.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p218"><div class="pagenum">Page 218</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p218_1164.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p219"><div class="pagenum">Page 219</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p219_1169.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p219_1170.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p220"><div class="pagenum">Page 220</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">\ 5** Sample #2: 13/15</p></div><div class="figure"><img src="../images/dbq_p220_1175.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p220_1176.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p220_1177.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p221"><div class="pagenum">Page 221</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p221_1182.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p221_1183.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p222"><div class="pagenum">Page 222</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p222_1188.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p222_1189.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p223"><div class="pagenum">Page 223</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p223_1194.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p223_1195.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p223_1196.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p224"><div class="pagenum">Page 224</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">第一個線索 (成就 Achievement) 正確 第二個線索 (局限 Limitation) 不夠準確 未有比較成就 (Achievement) 與局限 (Limitation) 常犯錯誤: (b) 2/4</p></div><div class="figure"><img src="../images/dbq_p224_1201.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p224_1202.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p224_1203.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p225"><div class="pagenum">Page 225</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2025</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">The development of the Cold War in the period 1946 - 60 Study Sources G and H SOURCE G The following French poster regarding the call for a complete ban on nuclear weapons was published in 1951. DBQ Practice #17: HKDSE 2025 Q.4</p></div><div class="figure"><img src="../images/dbq_p225_1208.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p226"><div class="pagenum">Page 226</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th>Event</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1946</strong></td>
+    <td>- Churchill delivered the ‘Iron Curtain Speech’.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1947</strong></td>
+    <td>- President Truman asked for military and economic assistance from the US Congress for Turkey and Greece.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1949</strong></td>
+    <td>- The North Atlantic Treaty Organisation was formed in Washington. - The Berlin Blockade ended. - The Federal Republic of Germany was formed out of the American, French, and British sectors of Germany; the German Democratic Republic was established out of the USSR sector of Germany.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1950</strong></td>
+    <td>- The USA decided to build a hydrogen bomb.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1952</strong></td>
+    <td>- Britain exploded its first atomic bomb.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1955</strong></td>
+    <td>- The Warsaw Pact was formed.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1957</strong></td>
+    <td>- The USSR tested the first intercontinental ballistic missile. It also launched the first artificial satellite around the Earth.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1960</strong></td>
+    <td>- An American U-2 spy plane was shot down over the USSR.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) According to Source G, what was the main message of the French poster published in 1951? Cite one clue from Source G to explain your view. (3 marks) (b) According to Source H, infer and explain two features of the development of the Cold War in the period 1946-60. (4 marks) (c) To what extent was the development of the Cold War determined by US-USSR relations in the period 1946-60? Explain your answer with reference to Sources G and H, and using your own knowledge. (8 marks)</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p227"><div class="pagenum">Page 227</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. Answer</th>
+    <th>The USSR superficially called for nuclear disarmament and promoted peace, but actually lacked sincerity.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>The cartoon depicts Stalin holding a sign that says “Peace”, reflecting the Soviet Union’s outward call for international cooperation in nuclear disarmament and peace. However, in his other hand, Stalin holds an iron ball weapon, and the dove symbolizing peace is being tethered by a rope, indicating that he actually was not sincere to promote nuclear disarmament and peace.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source H, infer and explain two features of the development of the Cold War in the period 1946-60. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>the Cold War in the period 1946-60. (4 marks)</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st Answer + clue + explain</strong></td>
+    <td></td>
+    <td></td>
+    <td>The first feature is intense arms race. The source mentions that the US ‘decided to build a hydrogen bomb’ in 1950, Britain ‘exploded its first atomic bomb’ in 1952 and the USSR ‘tested the first intercontinental ballistic missile’. It shows that major countries invested enormously in military expansion to protect national security, which caused intense arms race.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd Answer + clue + explain</strong></td>
+    <td></td>
+    <td></td>
+    <td>The second feature is separation of two opposing military camp. The source mentions ‘the North Atlantic Treaty Organisation was formed in Washington’ in 1949 and ‘the Warsaw Pact was formed’ in 1955. It shows that the capitalist and communist camps established military cooperation organizations to counter each other, resulting in a division into two major hostile military camps.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p228"><div class="pagenum">Page 228</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Sources G and H, and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Small extent. Factor A: US-USSR relations Firstly, I would explain how US-USSR relations affected the development of the Cold War. From Source G, the USSR superficially called for nuclear disarmament and promoted peace, but actually lacked sincerity. It harmed relations with the US and intensified conflict of the Cold War. The cartoon depicts Stalin holding a sign that says “Peace”, reflecting the Soviet Union’s outward call for international cooperation in nuclear disarmament and peace. However, in his other hand, Stalin holds an iron ball weapon, and the dove symbolizing peace is being tethered by a rope, indicating that he actually was not sincere to promote nuclear disarmament and peace. Therefore, it harmed relations with the US and intensified conflict of the Cold War. From Source H, arms and space race between the US and the USSR harmed their relations and intensified hostility of the Cold War. Source H mentions ‘the USA decided to build a hydrogen bomb’ and ‘the USSR tested the first intercontinental ballistic missile. It also launched the first artificial satellite around the Earth’. It shows that US-USSR increasing intense arms and space race harmed their relations and intensified hostility of the Cold War. From my own knowledge, the USSR improved relations with the US that made the Cold War relax in the period 1953 to 1960. Khrushchev proposed peaceful coexistence with the US to improve relations. For example, the USSR organized the Berlin Conference in 1954 to discuss the European issue. Moreover, Geneva Summit was organized in 1955 to discuss disarmament. They also visited each other in 1959. It improved their relations and relaxed the Cold War. Other factors and comparison Other factors also affected the development of the Cold War. Firstly, ideological conflicts between Capitalism and Communism caused the outbreak of the Cold War. Co-existence was impossible because both of them believed that their ideology was the most superior. Therefore, the US and the USSR expanded their influence to promote their ideology to other countries and defeat another camp to secure their safety, which caused the outbreak of the Cold War. In comparison, ideological conflicts is more important. In terms of cause-and-effect relationship, ideological difference was the main factor that led to the deterioration of US-Soviet relations and caused the conflicts after 1946. Therefore, it is more important. Secondly, national interest also caused the outbreak of the Cold War. Since the US and USSR strengthened their power after WWII, they were strong enough to compete for global hegemonism (世界 霸權), expanding their military and economic influence to eliminate the ideology of the opposing camp,</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p229"><div class="pagenum">Page 229</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">which caused the outbreak of the Cold War. For example, the Soviet post-war expansion in Europe triggered the concern of the Western bloc and made the US adopt Truman Doctrine to counter and contain the USSR, which caused the outbreak of the Cold War and intensified hostility. In comparison, national interest is more important. In terms of cause-and-effect relationship, national interest was the main factor that led to the deterioration of US-Soviet relations. For example, it caused the post-war US-USSR military and economic expansion which intensified hostility of the Cold War.</p></div></div><div class="page" id="dbq_p230"><div class="pagenum">Page 230</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 14/15</p></div><div class="figure"><img src="../images/dbq_p230_1229.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p230_1230.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p230_1231.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p231"><div class="pagenum">Page 231</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p231_1236.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p231_1237.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p231_1238.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p232"><div class="pagenum">Page 232</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p232_1243.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p233"><div class="pagenum">Page 233</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 14/15</p></div><div class="figure"><img src="../images/dbq_p233_1248.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p233_1249.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p234"><div class="pagenum">Page 234</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p234_1254.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p234_1255.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p235"><div class="pagenum">Page 235</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p235_1260.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p235_1261.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p235_1262.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p236"><div class="pagenum">Page 236</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p236_1267.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p236_1268.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 3 Cold War · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

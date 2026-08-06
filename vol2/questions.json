@@ -1,0 +1,87 @@
+{
+ "vol": "vol2",
+ "questions": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Appeasement",
+   "q": "How far was the policy of Appeasement responsible for the outbreak of the Second World War in 1939?",
+   "parts": [],
+   "a": "Appeasement (Munich 1938) emboldened Hitler and lost Czechoslovakia as a ally, but WWII resulted from Hitler's expansionism, the Nazi-Soviet Pact, and failure of collective security. Appeasement bought time but failed to stop war; not the sole cause."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Rise of Nazism",
+   "q": "Source A is a Nazi rally speech. How reliable is it for understanding Nazi aims?",
+   "parts": [
+    "(a) What aim is stated?",
+    "(b) Limitation?"
+   ],
+   "a": "(a) Calls for Lebensraum and reversal of Versailles. (b) Biased self-presentation; use with caution, cross-check with Mein Kampf and territorial acts (Rhineland, Anschluss)."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Great Depression",
+   "q": "To what extent did the Great Depression cause the Second World War?",
+   "parts": [],
+   "a": "Depression (1929) discredited democracy, fuelled extremism (Nazis), prompted autarky/imperial expansion, and weakened will to resist. Important background cause, but not sufficient alone — ideological expansionism was decisive."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Munich",
+   "q": "Compare Sources B and C on the Munich Agreement. To what extent do they differ?",
+   "parts": [
+    "(a) One similarity.",
+    "(b) One difference."
+   ],
+   "a": "Similarity: both note Czechoslovakia was excluded. Difference: B (British) sees it as peace; C (Czech) sees betrayal. Shows perspective shapes judgement."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Course",
+   "q": "Why did France fall in 1940 despite Allied victory in WWI?",
+   "parts": [],
+   "a": "Blitzkrieg + Manstein's sickle cut, Maginot Line static mindset, German combined-arms, Italian entry, weak French leadership. Contrast with WWI static defence success."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Impact",
+   "q": "Why was the Second World War more destructive than the First?",
+   "parts": [],
+   "a": "Total war / strategic bombing of civilians, Holocaust, atomic bombs, wider global scope, ideology of annihilation. Civilian deaths exceeded military for first time."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Home front",
+   "q": "Source D is a British wartime poster. What is its purpose?",
+   "parts": [
+    "(a) Target audience?",
+    "(b) Message?"
+   ],
+   "a": "(a) Civilians. (b) Mobilise home front (rationing, secrecy); propaganda to sustain morale."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Post-war",
+   "q": "How important were the 1945 conferences (Yalta/Potsdam) in shaping the post-war world?",
+   "parts": [],
+   "a": "They divided Germany/Europe into spheres, set up UN, agreed on defeated-Germany treatment — directly producing the Cold War division. Crucial but implementation (Potsdam tensions) mattered as much."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Nazism vs Fascism",
+   "q": "Compare the rise of Nazism in Germany and Fascism in Italy.",
+   "parts": [],
+   "a": "Both: post-WW1 instability, fear of socialism, charismatic leaders, paramilitary. Differ: Nazism = racial ideology + mass party; Italian Fascism = national revival, less racial, earlier (1922)."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Pacific",
+   "q": "Source E (Japanese justification for expansion). Assess its value and limit.",
+   "parts": [
+    "(a) Claim.",
+    "(b) Bias."
+   ],
+   "a": "(a) 'Greater East Asia Co-Prosperity'. (b) Mask for imperialism; useful to show propaganda, not real motive (resources, security)."
+  }
+ ]
+}

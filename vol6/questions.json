@@ -1,0 +1,90 @@
+{
+ "vol": "vol6",
+ "questions": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "1911 Rev",
+   "q": "How far was the 1911 Revolution a success?",
+   "parts": [],
+   "a": "Ended imperial rule, founded republic — symbolic success. But warlordism, incomplete modernization, Yuan Shikai's betrayal. Political revolution succeeded; social/economic goals unmet."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "May Fourth",
+   "q": "Source A on the May Fourth Movement. What did it demand?",
+   "parts": [
+    "(a) Demands.",
+    "(b) Significance."
+   ],
+   "a": "(a) 'Mr Science & Mr Democracy', reject unequal treaties, anti-imperialism. (b) Birth of modern Chinese nationalism, turn of intellectuals to Marxism."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "CCP rise",
+   "q": "Why did the Chinese Communist Party win the Civil War (1945-49)?",
+   "parts": [],
+   "a": "Land reform won peasants, discipline/unity, mistakes of GMD (inflation, corruption, lost middle class). CCP grassroots organisation decisive."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Great Leap",
+   "q": "Source B on the Great Leap Forward. Assess reliability.",
+   "parts": [
+    "(a) Claim.",
+    "(b) Bias."
+   ],
+   "a": "(a) 'Leap to communism / steel output'. (b) Official optimism; masks famine (1959-61). Use with mortality data."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Cultural Rev",
+   "q": "To what extent was the Cultural Revolution a disaster for China?",
+   "parts": [],
+   "a": "Yes: economic disruption, education lost decade, persecution, deaths, factionalism. Only 'positive' from Mao's view (purge rivals). Widely judged a catastrophe."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Reform",
+   "q": "Source C on the Open Door policy. What changed?",
+   "parts": [
+    "(a) Reform.",
+    "(b) Effect."
+   ],
+   "a": "(a) Special Economic Zones, market elements, foreign investment. (b) Rapid growth, integration into global economy from 1980s."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Mao vs post",
+   "q": "Compare Maoist (1949-76) and Reform-era (1978-) China.",
+   "parts": [],
+   "a": "Mao: class struggle, planned, isolation, political movement. Reform: economic modernisation, pragmatism, opening, growth. Different priorities; continuity in one-party rule."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "KMT",
+   "q": "Source D on the Nanjing decade. Perspective?",
+   "parts": [
+    "(a) Whose?",
+    "(b) Limit."
+   ],
+   "a": "(a) GMD self-presentation (modernisation). (b) Omits repression, uneven development; needs opposition sources."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Modernisation",
+   "q": "How successful was China's modernisation 1900-2000?",
+   "parts": [],
+   "a": "By 2000: industrial power, poverty reduced, global player — very successful vs 1900. But uneven, political liberalisation absent, environmental cost."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Tiananmen",
+   "q": "Source E on 1980s reforms. Usefulness & limit.",
+   "parts": [
+    "(a) Use.",
+    "(b) Limit."
+   ],
+   "a": "(a) Shows shift to market. (b) Single-source, may understate social cost; cross-check."
+  }
+ ]
+}

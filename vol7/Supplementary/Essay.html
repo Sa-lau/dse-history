@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 7 · Japan — Supplementary: Essay Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 7 · Japan — Supplementary: Essay Bank</h1>
+  <p class="subtitle">Model Essays · Marking Scheme Analysis · Source: Johnnyma History (English)</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>Essay Bank</h4><ul class="toc"><li><a href="#sec_essay_4">ESSAY Bank — Japan</a><ul><li><a href="#sub_essay_4">HKDSE 2012 — Japan modernized by late 1920s</a></li><li><a href="#sub_essay_10">HKDSE 2014 — PRC-China &amp; Japan relations 1949-2000</a></li><li><a href="#sub_essay_16">HKDSE 2015 — Why militarism rose in 1930s</a></li><li><a href="#sub_essay_22">HKDSE 2017 — Diplomacy with Asian countries 1952-2000</a></li><li><a href="#sub_essay_28">HKDSE 2018 — Post-WWII development up to 1960s (US factor)</a></li><li><a href="#sub_essay_40">HKDSE 2020 — USA facilitated/hindered Japan after WWII</a></li><li><a href="#sub_essay_58">HKDSE 2021 — Domestic problems vs foreign expansion (militarism)</a></li><li><a href="#sub_essay_78">HKDSE 2022 — Impact of foreign policy 1931-1952</a></li><li><a href="#sub_essay_84">HKDSE 2023 — End of WWII changes (1920s-1960s)</a></li><li><a href="#sub_essay_109">HKDSE 2024 — Political/economic/cultural conditions 20th c</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_essay_4"><h2 class="bigtopic">ESSAY Bank — Japan</h2><div class="subtopic" id="sub_essay_4"><h3>HKDSE 2012 — Japan modernized by late 1920s</h3></div><div class="page" id="essay_p4"><div class="pagenum">Page 4</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Type of question: Second Type Extent Question – Extent Question without cause-and-effect relationship (第二種程度問題 – 沒有因果關係的程度題) II. Requirement of question (題目要求) 1) The question requires student to discuss two-sided arguments, which is ⚫ Japan was modernized by the late 1920s ⚫ Japan was NOT modernized by the late 1920s 2) If student only discussed one of them (Japan was modernized / Japan was NOT modernized), marks will be deducted significantly 3) The stance must be answered in ‘extent’ (程度) ⚫ To large extent Japan was modernized: Modernized &gt; NOT modernized ⚫ To small extent Japan was modernized: NOT modernized &gt; Modernized 4) Covered topic: Japanese situation and modernization in the early 20th century III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>III. Outline (大綱)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong></strong></td>
+    <td>Introduction: To large extent Japan was modernized</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Large extent (To large extent modernized)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect A) Modernized: Economic development was prosperous and industrialization was mature B) NOT modernized<br>⚫ The economic resources were controlled by the zaibatsu<br>⚫ The people’s livelihood was still very poor C) Comparison: NOT Modernized > NOT Modernized</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p5"><div class="pagenum">Page 5</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect A) Modernized: International status of Japan enhanced B) NOT modernized<br>⚫ Japan was discriminated by the Western powers<br>⚫ International status was lower than the Western powers C) Comparison: Modernized > NOT Modernized</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Educational aspect A) Modernized: Education level greatly enhanced and many talents were cultivate B) NOT modernized: Brain-washing education was adopted C) Comparison: Modernized > NOT Modernized</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect A) Modernized: Military power was strong to protect the country and the naval power ranked third in the world B) NOT modernized: Military development was restricted by disarmament treaty C) Comparison: Modernized > NOT Modernized</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Small extent (To small extent modernized)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect A) Modernized: Party Politics were realized B) NOT modernized<br>⚫ The political power was controlled by the Emperor<br>⚫ The ministry of army and navy were only responsible to the Emperor but not cabinet and people<br>⚫ The women did not have voting right by the late 1920s C) Comparison: NOT Modernized > Modernized</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p6"><div class="pagenum">Page 6</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">To large extent Japan was modernized in 1920s. Japan was to large extent modernized in economic, diplomatic, educational and military aspect. However, Japan was to small extent modernized in political, social. Therefore, Japan was modernized to large extent by the late 1920s as a whole.</p>
+<h5 class="sub-header">A) Large extent (To large extent modernized)</h5>
+<ol class="content-list"><li class="num-item">Economic aspect</li></ol>
+<p class="prose">Definition: Economically, economic modernization means the economic development was balanced and prosperous. Economic achievement could improve the people’s livelihood. Under this criteria, Japan was to large extent modernized. Modernized Japan had realized mature industrialization after the industrial revolution. Japan had constructed 3,400 miles railways, which laid down a solid foundation to the economic development. Although the economic development declined in 1920s, Japan still realized mature industrialization. Machinery industry increased fourfold (機械工業 上升四倍) and steel production increased sevenfold (鋼鐵生產上升七倍) from 1913-23. It reflects that Japan completed the industrialization in late 1920s. NOT Modernized However, the economic resources were controlled by the zaibatsu. The eight largest zaibatsu held more than 20% of all private capital in 1918. It even reached 38% in 1931. It caused very imbalanced economic development.      //     Moreover, the people’s livelihood was still very poor. For example, the Rice Riots broke out in 1918 which intensified the burden of the people. Moreover, the peasants bear very high rental expense, which aroused their discontent. Finally, three economic crises such as the Kanto Earthquake (1923), the Banking crisis (1927) and the Great Depression (1929) caused economic decline in 1920s.   //   Comparison To compare, although Japan’s economic development slowed down in 1920s, Japan successfully realized mature industrialization. Japanese industrial level and skills became the most powerful in Asia and was close to European countries and the US. Therefore, to large extent Japan was modernized economically. [DSE 2012 Q.3] To what extent was Japan modernized by the late 1920s? Explain your answer.</p></div></div><div class="page" id="essay_p7"><div class="pagenum">Page 7</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Diplomatic aspect</li></ol>
+<p class="prose">Definition: Diplomatically, diplomatic modernization means that the country had high international status and established equal diplomacy with other countries. Under this criteria, Japan was to large extent modernized. Modernized The victory of the Sino-Japanese War (中日甲午戰爭) (1895) and the Russo-Japanese War (日俄戰爭) (1905) enhanced the international status of Japan. Japan even signed the Anglo-Japanese Alliance (英日同盟) in 1902. Japan even became one of the permanent members of the LN in 1920 cooperate with Britain, France and Italy to maintain world peace. It also reflected that the international status of Japan enhanced greatly. Japan became a hegemony (強權) in Asia. The signing of the Five Power Treaty also shows the strong naval power, which enhanced the international status of Japan. NOT Modernized However, Japan was still discriminated by the West. For example, the powers rejected the proposal of racial equality by Japan in the Paris Peace Conference. The US passed a new Immigration Act (移民法) in 1924 to prohibit Japanese immigration entirely.     //    Secondly, Japan signed unequal disarmament treaties in 1920s, which also reflected that the Japan’s international status was lower than the West. For example, the capital ship’s ratio (主力艦比率) of Britain, the US and Japan was fixed at 5:5:3. Besides, the Nine-Power Treaty (九國公約) was signed in 1922 to force Japan to return Shandong to China. It shows that Japan faced the foreign discrimination and threat in early 20th century.    //    Comparison To compare, although Japan was discriminated by the US in early 20th century, the situation was not very serious. Oppositely, Japan’s international status greatly enhanced and even became one of the permanent members of the LN with Britain, France and Italy. It shows that the Japan’s international status and influence was recognized by other foreign powers. Therefore, to large extent Japan was modernized diplomatically.</p>
+<ol class="content-list"><li class="num-item">Educational aspect</li></ol>
+<p class="prose">Definition: Educationally, educational modernization means that the people had high educational level and the country is able to cultivate many talents. Under this criteria, Japan was to large extent modernized. Modernized Firstly, the government invested resources to build many schools to accelerate the popularization of education. The government followed the Western education system, dividing the country into 8 regions. An university, 32 secondary schools and 200 primary schools were established in each region to enhance the educational level. Secondly, the government also implemented Compulsory education in 1872 and extended to 6 years in 1907, which lasted till 1920s. Therefore, the enrollment rate became 99% in 1920. It successfully cultivated many talents such as Mori Ogai (森鷗外), a well-known literary writers who studied in Germany.</p></div></div><div class="page" id="essay_p8"><div class="pagenum">Page 8</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) NOT Modernized However, content of the textbooks were controlled by the Ministry of Education (文部省). The government adopted more state-centered curriculum, encouraging the students to completely follow the orders from Emperor and sacrifice for the countries. For example, the Imperial Rescript on Education (教育敕語) was introduced in 1890, which emphasized the idea to sacrifice for Japan. It resulted in blind obedience of country and failed to cultivate the students’ independent thinking.   //   Comparison To compare, the education was brain-washing, which paved the way for rise of militarism. However, it successfully established Western educational system and realized popularization of education. Many talents were cultivated, which was beneficial to the development of the country as a whole. Therefore, Japan was to large extent modernized educationally.</p>
+<ol class="content-list"><li class="num-item">Military aspect</li></ol>
+<p class="prose">Definition: Militarily, military modernization means the military power was strong enough to protect the country from aggression of foreign powers. Under this criteria, Japan was to large extent modernized. Modernized Firstly, Japan implemented military reforms by following Germany’s army model and Britain’s naval model. Therefore, Japan successfully established a modernized and powerful army, which greatly strengthened the military power of Japan. For example, Japan defeated China in the First Sino-Japanese War (甲午戰爭) (1895), the Russo-Japanese War (日俄戰 爭) (1905). Moreover, The Japanese naval power ranked third in the world, just after the United States and Britain. Japan also successfully built the first Aircraft carrier in 1922. NOT Modernized However, Japanese military development was restricted by the disarmament treaty in 1920s. For example, Japan signed the Five-Power Treaty (五國公約) in Washington Conference (1921-22). The US, Britain, Japan, France and Italy agreed to fix the ratio of capital ship’s at 5:5:3:1.75:1.75 (By Tonnage). Moreover, Japan extended the Five-Power Treaty with Britain and The US and discussed other disarmament arrangements in the London Conference (1930).   // Comparison To compare, although the military development was restricted in 1920s, Japan became a military power. Japanese naval power even ranked behind the US and Britain only. Therefore, Japan was to large extent modernized militarily.</p></div></div><div class="page" id="essay_p9"><div class="pagenum">Page 9</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>B) Small extent (To small extent modernized)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>7) Political aspect Definition: Politically, political modernization means that democratic system was established to ensure the separation of power and universal suffrage was realized. The power was not controlled by a single man. Under this criteria, Japan was to small extent modernized only. Modernized Japan had achieved party politics in 1918. Hara Takashi (原敬), the leader of Seiyukai (政友會) formed the cabinet and became Prime Minister in 1918. All members of the cabinet came from his party (Seiyukai 政友會) except minister of army. It means that the whole cabinet was formed by the largest party of the Diet, which had the support from the Japanese. Therefore, the Prime Minister and cabinet were authorized by the people to rule the country. It was democratic to a certain extent. // Moreover, the members of House of Representatives were elected. All males aged 25 or above had the power to vote in 1925. Therefore, the political system was representative and democratic. NOT Modernized However, there were limitations that made the system only democratic limitedly. Firstly, the political power was controlled by the Emperor. The Emperor had the power to dissolve the Diet and influence the policies of the cabinet. // Secondly, the ministry of army and navy was independent from the Prime minister and cabinet. It made the power of militarists uncontrollable. For example, Kwantung Army (關東軍) assassinated Zhang Zhoulin (張作霖), a Chinese warlord, in 1928 without the approval from the Japanese cabinet. // Moreover, the women did not have voting right by the late 1920s. // Comparison To compare, although election on the House of Representatives and party politics were implemented in 1918, the political power was still controlled by the Emperor and Genro. Rule of political party was restricted by Emperor and military. Moreover, women were not granted voting right. Therefore, democratic development was limited and Japan was modernized to small extent politically.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>8) Conclusion In conclusion, Japan was to large extent modernized in economic, diplomatic, educational and military aspect. However, Japan was to small extent modernized in political, social. Therefore, Japan was modernized to large extent by the late 1920s as a whole.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_10"><h3>HKDSE 2014 — PRC-China &amp; Japan relations 1949-2000</h3></div><div class="page" id="essay_p10"><div class="pagenum">Page 10</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: Favorable factors for development of the relationship between the People’s Republic of China and Japan ◼ Subject B: Unfavorable factors for development of the relationship between the People’s Republic of China and Japan Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: Favorable factors for development of the relationship between</li></ul>
+<p class="prose">the People’s Republic of China and Japan</p>
+<ul class="content-list"><li>Subject B: Unfavorable factors for development of the relationship between</li></ul>
+<p class="prose">the People’s Republic of China and Japan</p>
+<ol class="content-list"><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student is not required to provide a stance</li><li class="num-item">Covered topic: Factors of Sino-Japanese relations in 1949 – 2000 (Japanese</li></ol>
+<p class="prose">diplomacy) [DSE 2014 Q.3] Discuss the factors that worked for, and those that worked against, the development of the relationship between the People’s Republic of China and Japan in the period 1949-2000.</p></div></div><div class="page" id="essay_p11"><div class="pagenum">Page 11</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect Relaxation and end of the Cold War (冷戰緩和及結束)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect Reform and Opening-up of China (中國改革開放)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Social aspect Japanese unofficial and official interaction (民間以及官方交流)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B) Unfavorable factors</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Diplomatic aspect Factor / Outbreak of the Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Diplomatic and social aspect Historical problems</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political aspect Sino-Japanese territorial conflicts (中日領土紛爭)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p12"><div class="pagenum">Page 12</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">Relations between the People’s Republic of China and Japan was very hostile in 1949 – 72 and their relations has improved since 1972. I would explain the factors that worked for the relationship between the PRC and Japan first, and then discuss the factors that worked against the relationship between the PRC and Japan. Subject A: Favorable factors (有利因素)</p>
+<ol class="content-list"><li class="num-item">Relaxation and end of Cold War (冷戰緩和及結束)</li></ol>
+<h4 class="sec-header">I would explain the factors that worked for the relationship between the PRC and Japan first.</h4>
+<p class="prose">Diplomatically, relaxation and end of the Cold War alleviated the hostility between capitalist bloc and communist bloc and improved relationship between the PRC and Japan. Relations of the US and the USSR has improved since 1963. For example, hotline (熱線) was set up in 1963 to improve the communication. The US, the USSR and Britain also signed the Nuclear Test Ban Treaty (核子禁試條約) in 1963. Hostility of the Cold War further relaxed in the 1970s. Therefore, the US improved relations with China in early 1970s. For example, the US improved relations with China after the Ping-pong diplomacy (乒乓外交) in 1971. The US also agreed the entry of the PRC in the United Nations in 1971.      //     Relaxation of the Cold War made Japan, ally of the US, followed U.S. diplomacy to improve relations with China. For example, after the US visited to China in 1972, Japan visited China and signed the Japan–China Joint Declaration (中日聯合聲明) and established official diplomacy with China. After that, Japan also signed the China-Japan Peace and Friendship Treaty (和平友好條約) with China to tighten the relations with China in 1978.     // Besides, end of Cold War the marked the end of confrontations between capitalist bloc and communist bloc. The US further promoted the globalization (全球化) after 1991 and improved Sino-US relations. Therefore, Japan maintained good relations with China.</p>
+<ol class="content-list"><li class="num-item">Reform and Opening-up of China (中國改革開放)</li></ol>
+<p class="prose">Economically, China’s Reform and Opening-up promoted economic cooperation and improved relationship between Japan and China. China implemented the Reform and Opening-up in 1978. Special economic zones (SEZ) (經濟特區) was established to develop the coastal cities and realize common prosperity in future. In order to attract the foreign capital, investment and technology in SEZ, China promoted the economic cooperation and improved relationship with Japan significantly. For example, 14 coastal SEZ were further established such as Shanghai, Tianjin and [DSE 2014 Q.3] Discuss the factors that worked for, and those that worked against, the development of the relationship between the People’s Republic of China and Japan in the period 1949-2000.</p></div></div><div class="page" id="essay_p13"><div class="pagenum">Page 13</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Ningbo in 1984 to attract Japanese investment.    //    Besides, the economic growth of Japan slowed down in 1970s. Therefore, Japan would like to grab the chance of Reform and Opening-up to tighten the cooperation with China to promote the economic development. For example, Japanese Prime Minister Masayoshi Ohira (大平正芳) visited and promised to provide loan to China. Japan announced to grant $470 billion Yen loan to China in 1984. The Sino-Japanese trade also increased greatly. For example, it tripled from 1978 to 1987 and reached $39 US billion in 1993. It reflects a close economic cooperation and close Sino-Japanese relation.</p>
+<ol class="content-list"><li class="num-item">Japanese unofficial and official interaction (民間以及官方交流)</li></ol>
+<p class="prose">Socially, Japanese unofficial and official integration improved the relationship between the PRC and Japan. In unofficial level (民間層面), Japan maintained unofficial interaction with China even in the Cold War. It was helpful to maintained the relations of the PRC and Japan. For example, the Sino-Japanese Non-official Trade Agreement (中日民間貿易協定) was signed in 1952. Japan established the Japan-China Cultural Exchange Association (中日文化交流協會) and organized Chinese postage stamps’ exhibition (中國郵票展) in Nagasaki (長崎) in 1956. Frequent Japanese unofficial interaction with China maintained good unofficial relations and provided a good foundation to improve relations for both countries in future.    //    In official level (官 方層面), some Japanese Prime Ministers were more pro-China and eager to improve the Sino-Japanese relations. For example, Tanzan Ishibashi (石橋湛山), Japanese Prime Minister visited to China in 1959 and it was the first semi-official visit. The Sino-Japanese Long-term Trade Memorandum (中日長期綜合貿易備忘錄) was signed in 1962 to stimulate the trade. Japan even replaced the USSR as the largest trading partner of China since the mid-1960s.    //     Besides, Emperor Akihito (明仁天皇) the first Emperor who visited China in 1992. Japanese Prime Minister Tomiichi Murayama (村山富市) also apologized for the invasion of China in 1995. Therefore, it further improved Sino-Japanese relation.</p></div></div><div class="page" id="essay_p14"><div class="pagenum">Page 14</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Subject B: Unfavorable factors (不利因素)</p>
+<ol class="content-list"><li class="num-item">Factor of Cold War (冷戰因素)</li></ol>
+<h4 class="sec-header">I would now move to discuss the factors that worked against the relation between the PRC and</h4>
+<p class="prose">Japan. Diplomatically, outbreak of the Cold War divided the PRC and Japan into two opposing camps for many years, which harmed the development of their relations. Outbreak of the Cold War (1946) marked the beginning of confrontations between the capitalist and communist bloc. For example, the US supported Chinese Nationalist Party in the Chinese Civil War. After 1949, the US maintained a hostile relations with the PRC. The PRC implemented ‘one-sided’ pro-Soviet diplomatic policies (一面倒親蘇聯外交政策) and only developed close diplomacy with Communist countries and Soviet Union. For example, both side signed the Treaty of Friendship, Alliance and Mutual Assistance (中蘇友好同盟互助條約) in 1950. Therefore, the US assisted the economic development of Japan to counterbalance the spread of Communism in Asia, which worsened the Sino-Japanese relations.     //    Moreover, Japan followed U.S. diplomacy and maintained a hostile relations with China. For example, Japan did not recognize the PRC as the legitimate government of China after 1949. The Treaty of Taipei (日台和約) was signed between Japan and Taiwan in 1952. Japan established official diplomacy with Taiwan. Therefore, Japan established close relations with Taiwan, South Korea and the US to counter and contain the PRC, which worsened the Sino-Japanese relations in the 1950 – 60s.</p>
+<ol class="content-list"><li class="num-item">Historical problems (歷史問題)</li></ol>
+<p class="prose">Diplomatically and socially, historical problems were not favorable to Sino-Japanese relation. Japan launched the September 18th Incident (九一八事變) in 1931 and established the Manchukuo (滿州國) in 1931, which caused political instability. After that, Japan launched the full invasion in 1937 and lasted for eight years. The Chinese led a very poor livelihood during these eight years. Moreover, Japan launched large-scale cruel military actions such as the Nanjing Massacre (南京大屠 殺) and biological warfare experiments of ‘unit 731’ (731 部隊的生物戰爭計劃) which left a permanent traumatic destruction on the Chinese people. Japan also destroyed the cities after invasion, which caused serious destruction to the main cities. The people lost their homeland and family. Therefore, the hatred of Chinese people hindered the development of Sino-Japanese relation. //     Moreover, the Japanese government was criticized of widely denouncing as distorting history (篡改歷史) of history textbooks since 1982. The government also disclaimed the fact of comfort women (慰安婦), other war crimes and rejected the civil suits filed by Chinese victims. In addition, some Prime Ministers visited Yasukuni Shrine (靖國神社) officially after 1985. China and the Chinese people were very dissatisfied with the WWII historical problems which hindered the development of the Sino-Japanese relationship.</p></div></div><div class="page" id="essay_p15"><div class="pagenum">Page 15</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Sino-Japanese territorial conflicts (中日領土紛爭)</li></ol>
+<p class="prose">Politically, the Sino-Japanese territorial conflicts were also unfavorable to development of Sino-Japanese relations. Since the PRC and Japan also claimed their sovereignty in the Diaoyu Islands (釣魚台), the territorial conflict became unsolvable and hindered the development of relations. The Diaoyu Islands were claimed under U.S. trusteeship (託管) according to the San Francisco Peace Treaty (1951). In 1971, the US declared that the sovereignty of the Diaoyu Islands belonged to Japan. Although China strongly opposed and condemned, Japan ignored.    //    Moreover, some of Japanese rightists (右翼) built a beacon in one of Diaoyu Islands in 1996. It triggered a large-scale anti-Japanese protest in China. Therefore, the Sino-Japanese territorial conflict was unsolvable and hindered the development of their relationship.</p></div></div><div class="subtopic" id="sub_essay_16"><h3>HKDSE 2015 — Why militarism rose in 1930s</h3></div><div class="page" id="essay_p16"><div class="pagenum">Page 16</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: Why Japan’s militarism rose in 1930s? ◼ Subject B: Why Japan’s militarism did not rise before 1930s? Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: Why Japan’s militarism rose in 1930s?</li><li>Subject B: Why Japan’s militarism did not rise before 1930s?</li><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student is not required to provide a stance</li><li class="num-item">Covered topic: Factors of rise of militarism</li></ul>
+<p class="prose">Why Japan’s militarism rose in 1930s?  Factors of rise of militarism → Why Japan’s militarism did not rise before 1930s? [DSE 2015 Q.3] Why did militarism rise in Japan in the 1930s but not earlier? Justify your view.</p></div></div><div class="page" id="essay_p17"><div class="pagenum">Page 17</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political factor</strong></td>
+    <td>Subject A: Why militarism rose in 1930s</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why militarism did not rise in 1930s</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic factor</strong></td>
+    <td>Subject A: Why militarism rose in 1930s</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why militarism did not rise in 1930s</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic factor</strong></td>
+    <td>Subject A: Why militarism rose in 1930s The weak diplomacy adopted by political parties caused the rise of militarism</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why militarism did not rise in 1930s Japanese international status was very high before 1930s. Therefore, it did not cause rise of militarism</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> International circumstances</strong></td>
+    <td>Subject A: Why militarism rose in 1930s Chinese Northern Expedition (中國北伐) and rise of totalitarianism caused the rise of militarism in 1930s</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why militarism did not rise in 1930s International circumstance was not favorable to rise of militarism. In China, China was still in the Warlordism (軍閥割據) before 1928</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p18"><div class="pagenum">Page 18</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political factor (政治因素)</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject A: Why Japan’s militarism rose in 1930s? Politically, political parties’ corruption and incompetence caused the rise of militarism. Many cases of corruption and electoral fraud were exposed in election. For example, the people who were prosecuted for violation of electoral law reached around 17,000 in 1930. The genro (元老) and people gradually lost their faith on political parties due to the corruption and turned to support the militarists, who would fight for the Japanese prestige and interest. It therefore enhanced the status and influence of militarists and caused many assassinations which threatened the party politics and caused the rise of militarism. Finally, May 15 Incident marked the end of party politics and rise of militarism in 1932.</strong></td>
+    <td>Subject A: Why Japan’s militarism rose in 1930s?</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why Japan’s militarism did not rise before 1930s? However, Japanese and genro (元老) were satisfied with the rule of political parties before 1930s. Therefore, it did not cause the rise of militarism. Firstly, the Japanese were satisfied with the rule of political parties. For example, Hara Takashi (原敬) successfully solved the Rice Riot in 1918. Besides, the government implemented the General Election Law (普通選舉法) in 1925 to promote democratic development. All males aged 25 or above had voting right. It accounted for 20% of total population. Therefore, the satisfaction of the Japanese did not cause the rise of militarism. // Moreover, the economic development of the democratic countries such as Britain, France and the US was prosperous before outbreak of the Great Depression. It made many Japanese support democracy to strengthen Japan. Therefore, the satisfaction of the rule of political parties and support of democracy before 1930s did not cause the rise of militarism.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p19"><div class="pagenum">Page 19</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th> Economic factor 經濟因素</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject A: Why Japan’s militarism rose in 1930s? Economically, Japanese political parties failed to solve the economic problem and caused rise of militarism. The Great Depression caused serious economic problem after 1929. For example, the export of silk decreased by 50%, total export decreased by 31.6% in 1930 and the unemployed people also reached 3 million in 1931. The people were discontented that the government failed to solve the economic problem. Some businessmen even formed organizations such as the Imperial Middle Class Federated Alliance (帝國中產者總連盟) to express their discontent towards the political parties. // Since the parties failed to resolve the economic problem, more and more people turned to support the militarists because they believed that the foreign expansion could solve the economic problem. Therefore, more and more militarists supported invasion of China to solve the economic problem and gained the support from genro and people. It enhanced the status of militarists. Finally, it caused the Mukden Incident (九一八事變) and rise of militarism.</strong></td>
+    <td>Subject A: Why Japan’s militarism rose in 1930s?</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why Japan’s militarism did not rise before 1930s? However, the genro and Japanese were satisfied with the economic development before 1930s. Therefore, it did not cause the rise of militarism. Japan realized industrial revolution (產業革命) after the Meiji modernization. Japan realized mature industrialization. Moreover, Japan occupied the Asian market during the WWI to accelerate the economic development and gained the interest of Shandong after signing of the 21 demands. Japan therefore became an Asian economic power and catch up with Europe and the US. For example, machinery industry increased fourfold and steel production increased sevenfold from 1913-23. // Although the Kanto Earthquake (關 東大地震) and the Banking Crisis (銀行危機) broke out in 1923 and 1927, the economic problem was not fatal enough to make the Japanese dissatisfied with the rule of political parties. To conclude, Japanese economic development was very prosperous before 1930s. Most of Japanese and genro supported the rule of political parties. Therefore, the idea of foreign expansion was not supported by the people and did not cause rise of militarism before 1930s.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p20"><div class="pagenum">Page 20</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th> Diplomatic factor (外交因素)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject A: Why Japan’s militarism rose in 1930s? Diplomatically, the weak diplomacy adopted by political parties caused the rise of militarism. Before 1930s, the victory of the First Sino-Japanese War (中日甲午戰爭) (1895), the First World War and the Russo-Japanese War (日俄戰爭) (1904-05) enhanced the international status of Japan. For example, Japan formed alliance with Britain in 1902, which greatly elevated the national prestige. // However, Japan was discriminated by the West in 1920s. For example, the US rejected the proposal of racial equality (種族平等) suggested by Japan in the Paris Peace Conference and even passed a new Immigration Act in 1924 to prohibit Japanese immigration entirely. Moreover, Washington Naval Conference (華盛頓會議) (1921-22) and London Naval Conference (及倫敦會議) (1930) were called to limit the Japanese naval expansion. The government adopted moderate diplomatic policies (溫和外交政策) against the discrimination of the West, which made the militarists very discontent. Therefore, they organized assassinations such as the Sakurai (櫻會) and the Blood League (血盟團) to assassinate the politicians to grab the political power such as May 15 Incident (五一五事件), which caused the rise of militarism.</strong></td>
+    <td>Subject A: Why Japan’s militarism rose in 1930s?</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why Japan’s militarism did not rise before 1930s? However, Japanese international status was very high before 1930s. Therefore, it did not cause rise of militarism. Although USA adopted discrimination policy against Japan and Japan was forced to disarm in Washington Naval Conference (1921-22) and London Naval Conference (1930), Japan still had high international status. For example, Japan was one of permanent members of League of Nations. The arrangement of disarmament conferences also reflect that Japan’s naval power was only behind Britain and the US. // Therefore, without the above mentioned political and economic factors, Japanese genro and people supported the coordination diplomacy (協調外交) because it could improve the relation with the Western countries and enhanced international status. // Although some radical militarists promoted foreign expansion such as the Outline Plan for the Reorganization of Japan (日本改造 法案大綱) proposed by Kita Ikki (北一輝) in 1923, they could not gain the support from the people. Therefore, militarism did not rise before 1930s.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p21"><div class="pagenum">Page 21</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th> International circumstances (國際形勢)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject A: Why Japan’s militarism rose in 1930s? For international circumstances, the Chinese Northern Expedition (中國北伐) and rise of totalitarianism caused the rise of militarism in 1930s. In terms of China, Japan had interest in Northeast China such as ownership of the South Manchuria Railway (南滿鐵路). Success of the Chinese Northern Expedition (中國北伐) ended the Warlordism in 1928. Chang Hsueh-liang (張學良), warlord of Manchuria (滿州軍閥), joined the Nanjing Government. Therefore, it harmed the Japanese interest in Northeast China. Moreover, Japan worried that a united and strong China would threaten her interest in Northeast China. It made Japan adopt more hostile policy towards China to protect her interest. // At the same time, more and more Japanese militarists and politicians supported invasion of China to solve the economic problems. Therefore, the Kwantung Army (關東軍) invaded North China in 1931 and established the Manchukuo (滿州國) in 1932. Inukai Tsuyoshi (犬養毅) was assassinated in 1932 because he did not agree with the establishment of the Manchukuo (滿州國). It caused the rise of militarism. // In terms of international circumstance, Germany recovered economy quickly after the rise of Nazism in 1933. The success of Nazism made the Japanese genro and militarists follow. Therefore, it further consolidated the influence of militarism and militarism and caused the rise of militarism.</strong></td>
+    <td>Subject A: Why Japan’s militarism rose in 1930s?</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Why Japan’s militarism did not rise before 1930s? However, the international circumstance was not favorable to rise of militarism. In China, China was still in Warlordism (軍閥割據) before 1928. In order to gain the support of Japan, the warlords maintained a close relations with Japan, which could protect the Japanese interest in North China (中國東北). Therefore, Japan kept friendly relationship with Zhang Zuolin (張作霖), Chinese warlord before 1928. The idea of invasion of China therefore was not supported by the people before 1928. // In terms of international circumstance, although Fascism rose in Italy in 1922, the influence was not sufficient to make the Japanese genro and people support. Moreover, the powers such as Britain, USA, France and Germany adopted democratic system. Japanese genro and people still supported democratic system and party politics. Therefore, the rise of Fascism did not affect Japan. Therefore, However, the international circumstance was not favorable to rise of militarism and did not caused militarism before 1930s.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_22"><h3>HKDSE 2017 — Diplomacy with Asian countries 1952-2000</h3></div><div class="page" id="essay_p22"><div class="pagenum">Page 22</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: Primarily (主要) ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: Compensating its war guilt ◼ Result: Japanese diplomacy with other Asian countries Type of question: First Type Relative Importance Question – Single Factor Comparison Question (第一種相對重要性題目 – 單因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to explain</li><li>How compensating its war guilt (Factor A) affected the Japanese diplomacy</li></ul>
+<p class="prose">with other Asian countries</p>
+<ul class="content-list"><li>List out other factors affecting the Japanese diplomacy with other Asian</li></ul>
+<p class="prose">countries (Factor B, C, D), explain the importance of other factors and compare with compensating its war guilt (Factor A)</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of compensating its war guilt (Factor A) and B)</li></ol>
+<p class="prose">Importance of other factors + comparison should be almost balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: Agree / Disagree</li><li>Agree: compensating its war guilt is primary factor: Compensating its war</li></ul>
+<p class="prose">guilt &gt; Other factors</p>
+<ul class="content-list"><li>Disagree: compensating its war guilt is NOT primary factor: Other factors &gt;</li></ul>
+<p class="prose">Compensating its war guilt</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of Japanese diplomacy (not common topic)</li></ul>
+<p class="prose">[DSE 2017 Q.3] ‘In the period 1952-2000, Japanese diplomacy with other Asian countries aimed primarily at compensating its war guilt.’ Do you agree? Explain your view.</p></div></div><div class="page" id="essay_p23"><div class="pagenum">Page 23</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: I don’t agree with the statement</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Japanese diplomacy with other Asian countries aimed at compensating its war guilt to a certain extent</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> Limitation 1: The Japanese government was insincere to compensate for the</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>war guilt</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> Limitation 2: This factor was not applied to the Japanese diplomacy towards</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>China</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Importance of other factors and comparison</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor B) Change of international circumstances & 2) Compare: Change of international circumstances is more important</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor C) Japanese diplomatic policies & 2) Compare: Japanese diplomatic policies are more important</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor D) Economic factor & 2) Compare: Economic factor is more important</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p24"><div class="pagenum">Page 24</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I do not agree with the statement. Apart from compensating war guilt, Japanese</h4>
+<p class="prose">diplomacy with other Asian countries was also affected by change of international circumstances, Japanese government diplomatic policies and economic factor. Comparing with these factors, compensating its war guilt is less important.</p>
+<h5 class="sub-header">A. Importance of compensating war guilt (Factor A)</h5>
+<ol class="content-list"><li class="num-item">Importance of Factor A (compensating war guilt)</li></ol>
+<p class="prose">In the period 1952 - 2000, Japanese diplomacy with other Asian countries aimed at compensating war guilt. I would explain in the following passage. During the WWII, Japan invaded many Asian countries such as China, Korea and Southeast Asian countries, the Asian countries were entitled compensation after the WWII.    // After the WWII, under the arrangement of the US in 1951, Japan signed the Treaty of San Francisco (三藩市條約) with Southeast Asian countries which stated that the reparations could be paid in kind of labor of material. Moreover, Japan exported industrial products to them as the reparations.    //   In 1950s, Japan provided 200 million US reparations to Burma, 400 million US reparations to Indonesia and USD 550 million reparations to Philippines. Japan’s reparations lasted until 1980 and 1990s. From 1986 -1989, Japan’s investment in ASEAN countries increased 5 times. Japan also expanded its economic aid to Southeast Asia. In 1990s, 65% of the aid was given to the Southeast Asian countries.    //   Besides, Japan the Treaty on Basic Relations between Japan and the Republic of Korea (日韓基本條約) was signed in 1965. Japan also granted USD 800 million economic aid to Korea as post-war compensation. It shows that Japan aimed at compensating for the war guilt to the countries it invaded in the WWII by paying the reparation and providing loan to them. [DSE 2017 Q.3] ‘In the period 1952-2000, Japanese diplomacy with other Asian countries aimed primarily at compensating its war guilt.’ Do you agree? Explain your view.</p></div></div><div class="page" id="essay_p25"><div class="pagenum">Page 25</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Limitation of compensating war guilt</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3) The limitation of compensating war guilt However, this factor should not be overrated because the Japanese government was insincere to compensate for the war guilt. // The Japanese government was criticized of widely denouncing as distorting history (篡改歷史) of history textbooks since 1982. The government also disclaimed the fact of comfort women (慰安婦), other war crimes and rejected the civil suits filed by Chinese victims. // Besides, the Japanese Prime Minister visited the controversial Yasukuni Shrine (靖國神社). It made China and the Chinese very dissatisfied. It shows that the Japanese government was insincere to compensate for the war guilt.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4) The limitation of compensating war guilt Moreover, this factor should not be overrated because this situation was not applied to the Japanese diplomacy towards China. The Japanese diplomacy was mainly affected by the US and international circumstances. China was also invaded by Japan in the WWII. However, Japan followed U.S. anti-Communist diplomacy in 1950 and 1960s and did not provide compensation to China. Moreover, the US improved relations with China in early 1970s. Japan also followed U.S. diplomacy and improved relations with China. In 1984, Nakasone (中曾根康 弘) visited China and provided 470 billion Yen long-term long to China as financial aid. Therefore, this factor has limitation because the Japanese diplomacy to China was mainly affected by the US and international circumstances rather than compensating for the war guilt.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B. Other factors: How other factors affected Japanese diplomacy & Compare</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>5) Change of international circumstances (Factor B) Importance of change of international circumstances (Factor B) Change of international circumstances also affected Japan diplomacy with Asian countries. After outbreak of the Cold War, the US strengthened Japanese power to counter the communist expansion in Asia. Therefore, Japan’s diplomacy was deeply affected by the US. For example, the US arranged Japan and South Korea to improve relations after the WWII. Japan established official diplomacy with South Korea in 1965. Japan also paid reparations and offered loans to South Korea. // Moreover, the relations of Japan with other communist countries was hostile in 1952 – early 1970s. For example, Japan did not establish official diplomacy with the PRC before 1972. However, the US improved relations with China in early 1970s, which changed the Japanese diplomacy. For example, Japan visited China and recognized the PRC as the only legal government of China in 1972. Moreover, they signed the China-Japan Peace and Friendship Treaty in 1978. Japan also provided loan to China to improve relations. It shows that the Japanese diplomacy was deeply affected by the US.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p26"><div class="pagenum">Page 26</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Comparison In comparison, change of international circumstances is more important. In terms of extent of impact, the Japanese diplomacy was affected by the US more. For example, the Treaty of San Francisco and compensation to South Korea was mainly arranged by the US rather than compensating for the war guilt.   //  Moreover, the Japanese diplomacy towards China is another obvious example. China was invaded by Japan in the WWII. However, Japan did not establish official diplomacy with the PRC and provide compensation before 1972 because the Sino-US relations was hostile before early 1970s. Therefore, it shows that Japanese diplomacy was affected by the US factor more.</p>
+<ol class="content-list"><li class="num-item">The desire to expand influence (Factor C)</li></ol>
+<p class="prose">Importance of the desire to expand influence (Factor C) The desire to expand influence also affected Japanese diplomacy with Asian countries. After 1952, Japanese government became more autonomous diplomatically. It wanted to become the political power and leader in Asia again. The diplomacy therefore aimed to strengthen the leadership of Japan by strengthening the economic cooperation and providing economic aid to the Asian countries.    //   For example, Fukuda Takeo (福田赴夫), the Japanese Prime Minister, proposed the Fukuda Doctrine (福田主義), which aimed to strengthen the cooperation and develop closer diplomatic relation in equal basis. From 1982 to 1987, the Prime Minister Nakasone Yasuhiro (中曾根康弘) aimed to transform Japan to a political power and provided more economic subsidy to Asian countries. For example, the government introduced the Official Development Assistance (ODA) (政府開發援助) in 1980s to provide more financial aid to the Asian countries. In 1991, the total amount exceeded US and became the biggest in the world. Comparison In comparison, it is more important. In terms of duration of time, the compensation to the Asian countries mainly focused in 1950 to 1960s. However, the desire to expand influence of the Japanese government dominated the Japanese diplomacy in 1970s – 2000, which further strengthened the relations with the Asian countries. Therefore, this factor is more important because the duration of time was longer than the compensation for war guilt.</p></div></div><div class="page" id="essay_p27"><div class="pagenum">Page 27</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Economic factor (Factor D)</li></ol>
+<p class="prose">Importance of economic factor (Factor D) Economic factor also affected Japanese diplomacy with Asian countries. Like mentioned above, the US determined to strengthen Japanese economy to counter the communist expansion in Asia. Therefore, the US arranged Japan to sign the Treaty of San Francisco (三藩市條約) with Asian countries to help the Japanese products entering to the Southeast Asian market. Moreover, Japan aimed at strengthening the economic relationship with Asian countries to accelerate the economic development. For example, Japan’s investment in ASEAN countries increased 5 times from 1986 - 1989. Moreover, the Sino-Japanese trade also increased tripled from 1978 to 1987. It shows that Japanese diplomacy was also affected by the economic factor. Comparison In comparison, economic factor is more important. Firstly, in causal relations, signing of the Treaty of San Francisco mainly aimed at promoting the Japanese economy rather than compensating for the war guilt. Secondly, Japan did not make any compensation to China and establish diplomatic relations with the PRC before 1972. Japanese government further improved relations with China in 1978 because it wanted to enhance the economic cooperation with China after China implemented the Reform and Opening-up. Therefore, economic factor is more important.</p></div></div><div class="subtopic" id="sub_essay_28"><h3>HKDSE 2018 — Post-WWII development up to 1960s (US factor)</h3></div><div class="page" id="essay_p28"><div class="pagenum">Page 28</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: Primarily (主要) ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: US factor ◼ Result: Japan’s development in 1945 to the 1960s Type of question: First Type Relative Importance Question – Single Factor Comparison Question (第一種相對重要性題目 – 單因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to explain</li><li>How the US (Factor A) affected the Japan’s development in 1945 – 1960s</li><li>List out other factors affecting the Japan’s development in 1945 – 1960s</li></ul>
+<p class="prose">(Factor B, C, D), explain the importance of other factors and compare with US factor (Factor A)</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of the US factor (Factor A) and B) Importance of</li></ol>
+<p class="prose">other factors + comparison should be almost balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: Agree / Disagree</li><li>Agree: The US factor is primary factor: The US factor &gt; Other factors</li><li>Disagree: The US factor is NOT primary factor: Other factors &gt; the US</li></ul>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: How the US affected the Japanese post-war development</li><li class="num-item">Special wordings of the question:</li></ul>
+<p class="prose">⚫ Development: Student should not only focus on economic development. Since the question asks the Japanese development, student should also discuss political, economic, diplomatic, military, social aspects etc. ⚫ Impact: Positive and negative impacts should also be mentioned [DSE 2018 Q.3] Was Japan’s development in the period after the Second World War up to the end of the 1960s primarily due to the US factor? Explain your view.</p></div></div><div class="page" id="essay_p29"><div class="pagenum">Page 29</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction:</strong></td>
+    <td>I agree with the statement</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect The US implemented democratic reform after occupation in 1945, established democratic system and achieved democratization (民主化)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect The US accelerated the Japanese economic recovery</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Diplomatic aspect The US made Japan adopt Anti-communist diplomacy</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Military aspect The US made Japan adopt defensive military policies</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Other factors & Compare</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor B) Japanese government policies & 2) Compare: The US is more important than Japanese government policies</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor C) Change of international circumstances & 2) Compare: The US is more important than international circumstances</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1) (Factor D) Effort of Japanese & 2) Compare: The US is more important than effort of Japanese</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p30"><div class="pagenum">Page 30</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 1. Introduction Although other factors also affected Japanese development such as Japanese government policies, effort of Japanese and change of international circumstances, I think the US factor is more important. Therefore, I agree that Japan’s development was primarily due to the US factor</p>
+<h4 class="sec-header">A. (Factor A): How the US affected the Japanese development?</h4>
+<p class="prose">2. Political aspect Politically, the US implemented democratic reform after occupation in 1945, established democratic system and achieved democratization (民主化). The Showa Constitution (昭和 憲法) enacted in 1947. It stated that the Emperor was only the ‘symbol of the State and of the unity of the people’ and had no real political power. The constitution resulted in the restoration of party politics. The political power was returned back to the people. The Emperor did not enjoy the real power related to the government. The Diet was elected by the people. At least 1/2 members of cabinet must be selected from Diet. To be simple, the recognition from the Japanese was granted to the cabinet members. Moreover, the cabinet was also monitored by the Diet members. They could question the cabinet’s policies and force the cabinet to resign by a motion of no confidence (不信任動議). Therefore, Japan achieved real party politics and democratization. To conclude, the US accelerated the democratic development of Japan, established party politics and weakened the power of Emperor. [DSE 2018 Q.3] Was Japan’s development in the period after the Second World War up to the end of the 1960s primarily due to the US factor? Explain your view.</p></div></div><div class="page" id="essay_p31"><div class="pagenum">Page 31</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 3. Economic aspect Economically, the US accelerated the Japanese economic recovery. The US implemented many economic reforms during the Occupation Period to boost the economic development. For example, the Anti-monopoly Act (禁止壟斷法) (1945) was passed to create a fairer business environment to enhance the competitiveness of middle business. Land Reform was also implemented in 1946 to release the productivity of peasants. Moreover, the Nine Principles of Economic Stabilization (九項經濟穩定原 則) was introduced the stabilize the Japanese economy and currency. These policies successfully recovered Japanese economy. For example, Japan’s GNP per capita (人均國民生產總值) also increased from USD 17 in 1946 to USD 98 in 1952, which reached the pre-war level. The foundation of the Occupation period also continued to contribute to economic development after 1952. For example, the Japan - U.S. Security Treaty (美日安全保障條約) (1951) enabled Japanese government save military expenditure and invest more on economic development. Therefore, the US accelerated the post-war economic development of Japan. 3. Diplomatic aspect Diplomatically, the US made Japan adopt Anti-communist diplomacy. After outbreak of the Cold War in 1946, the US determined to strengthen Japan to combat against the communist expansion in Asia. Therefore, Japanese government followed the US and adopted anti-communist diplomacy. For example, Japan followed the US and did not recognize the PRC as the legitimate government of China. Moreover, the Treaty of Taipei (日台和約) was signed between Japan and Taiwan in 1952. Hostility between Japan and China was very serious until late 1960s. Moreover, the San Francisco Peace Treaty (舊金山條約) was signed in 1951 under the arrangement of the US, Japan settled the post-war reparation with the Asian countries and improved relations. Therefore, the US dominated Japanese diplomatic development.   //  However, it made Japan lose the diplomatic autonomy. Japanese diplomacy was mainly affected by the US after the WWII. For example, Japan did not establish official diplomacy with the PRC because the Sino-US relations was hostile in this period. 4. Military aspect Militarily, the US made Japan adopt defensive military policies (防禦軍事政策). In order to prevent the restoration of militarism, the US implemented policy of demilitarization (非軍事化政策) during Occupation Period to disband the armed forces of Japan. The US even signed the Japan – U.S. Security Treaty (美日安全保障條約) with Japan in 1951. It granted the right of the US to establish military bases and station troops in Japan to protect the security of Japan. Japan only had to keep a Self-Defense Force (自衛隊) to protect the national safety.    //   However, it made Japan lose part of sovereignty. For example, many U.S. military bases were established in Okinawa (沖繩). Therefore, U.S. established post-war defensive military policies but harmed Japanese sovereignty.</p></div></div><div class="page" id="essay_p32"><div class="pagenum">Page 32</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h4 class="sec-header">B. Other factors: How other factors affected Japanese development</h4>
+<p class="prose">&amp; Compare 5. Policies of Japanese government (Factor B) Importance of Japanese government (Factor B) Japanese government also affected the Japanese development. It implemented different economic plans to unite the people for boosting the economic development after 1952 such as the Five Year Plan of Economic Independence (經濟自立五年計劃)</p>
+<ol class="content-list"><li class="num-item">and the Income Doubling Plan (收入倍增計劃) (1960). It made Japan realize the Jinmu</li></ol>
+<p class="prose">Boom (神武景氣) in 1955-57 and the Iwato Boom (岩戶景氣) in 1958-64.   //   Moreover, Japanese government continued the policies of the SCAP such as party politics, anti-Communist diplomacy and defensive military policy. Therefore, it affected the Japanese development. Comparison However, in comparison, the US factor is more important. Firstly, the policies of Japanese government were following policies of the SCAP such as party politics, anti-Communism diplomatic policy and defensive military policies. The US formulated and implemented these policies in Occupation Period. Japanese government only followed and continued. Therefore, the importance of the US factor was more direct.   //  Secondly, although Japanese government successfully realized a rapid economic growth, it was based on the foundation of the SCAP and assistance of the US such as economic reform implemented by the SCAP and impact of the Japan – U.S. Security Treaty which made Japan reduce military expenditure in less than 1% of GDP. It shows that the US factor was more direct and important. 6. Shift of international circumstances (Factor C) Importance of shift of international circumstances (Factor C) International circumstances also affected the Japanese development. For example, the US determined to strengthen Japan to combat against the Communist expansion in Asia after outbreak of the Cold War, which resulted in rapid economic growth due to the US support and favorable international circumstances such as special procurement of the Korean War and the Vietnam War.   //    Moreover, the Cold War also made Japan follow the US anti-Communist diplomacy. Comparison However, in comparison, the US factor is more important. Firstly, in terms of the scope (範圍性), the aspects affected by the US were more widespread. It affected Japanese economic, political, military and diplomatic development. Oppositely, international circumstances only affected the economic and diplomatic development.   //  Secondly, in terms of the extent of impact (影響程度性), the US dominated the Japanese development. Even if international circumstances was favorable, the dominated factor was the US. For example, the US determined to strengthen Japan after outbreak of the Cold War to counter the communist expansion. It shows that the US factor was more direct and important.</p></div></div><div class="page" id="essay_p33"><div class="pagenum">Page 33</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 7. Effort of the Japanese (Factor D) Importance of Effort of Japanese (Factor D) The effort of Japanese also affected the Japanese development. Firstly, the Japanese worked hard to realize the rapid economic growth. Secondly, the Japanese supported the policies of government. It was beneficial for the Japanese development. For example, the Japanese supported the democratization, anti-Communist policy and defensive military policy. Comparison However, in comparison, the US factor is more important. In terms of extent of impact, the US factor is more direct because she formulated the policies and dominated the Japanese development. Oppositely, Japanese only followed and facilitated the policies of the government. The role was passive.   //  Moreover, it was difficult for the Japanese to change the policies of the government. For example, some Japanese organized the Anpo protest against the renewal of the Japan – U.S. Security Treaty in 1960, it could not stop the decision of the government. It shows that the US factor is more direct and dominate, and therefore more important. 8. Conclusion In conclusion, although other factors also affected Japanese development such as Japanese government policies, effort of Japanese and change of international circumstances, I think that the US factor is more important. Therefore, I think that Japan’s development was primarily due to the US factor</p></div></div><div class="page" id="essay_p34"><div class="pagenum">Page 34</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample (20/25)</p></div><div class="figure"><img src="../images/essay_p34_382.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p34_383.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p35"><div class="pagenum">Page 35</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p35_393.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p36"><div class="pagenum">Page 36</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p36_403.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p37"><div class="pagenum">Page 37</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p37_413.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p38"><div class="pagenum">Page 38</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p38_423.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p39"><div class="pagenum">Page 39</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p39_433.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_40"><h3>HKDSE 2020 — USA facilitated/hindered Japan after WWII</h3></div><div class="page" id="essay_p40"><div class="pagenum">Page 40</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: More than (更多) ⚫ The question provides two subjects (兩個主項) ◼ Subject A: The USA facilitated Japanese development after WWII ◼ Subject B: The USA hindered Japanese development after WWII Type of question: Two Subjects Comparison Question (雙主項比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss how the USA facilitated Japanese development after WWII</li></ul>
+<p class="prose">(Subject A) and how the USA hindered Japanese development after WWII (Subject B)</p>
+<ul class="content-list"><li>Compare the if the USA facilitated Japanese development (Subject A) more</li></ul>
+<p class="prose">than hindered (Subject B)</p>
+<ul class="content-list"><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree with the statement</li><li>Agree: The USA facilitated Japanese development (Subject A) &gt; The USA</li></ul>
+<p class="prose">hindered Japanese development (Subject B)</p>
+<ul class="content-list"><li>Disagree: The USA hindered Japanese development (Subject B) &gt; The USA</li></ul>
+<p class="prose">facilitated Japanese development (Subject A)</p>
+<ul class="content-list"><li>However, student should agree with this statement in this question</li><li class="num-item">Covered topic: How the US affected the Japanese post-war development</li><li class="num-item">Special wordings of the question</li></ul>
+<p class="prose">⚫ The USA facilitated Japan’s development: Positive impact of the US ⚫ The USA hindered Japan’s development: Negative impact of the US [DSE 2020 Q.3] “The USA facilitated more than hindered Japan’s development after the Second World War.” Do you agree? Explain your view with reference to Japan’s development in the period 1945-2000.</p></div></div><div class="page" id="essay_p41"><div class="pagenum">Page 41</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: I agree</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic</strong></td>
+    <td>1) Subject A: USA facilitated Japan’s development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political</strong></td>
+    <td>1) Subject A: USA facilitated Japan’s development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic</strong></td>
+    <td>1) Subject A: USA facilitated Japan’s development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military</strong></td>
+    <td>1) Subject A: USA facilitated Japan’s development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p42"><div class="pagenum">Page 42</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 1. Introduction The US occupied Japan after WWII for 7 years and brought significant and long-term impact to Japan. I agree that “The USA facilitated more than hindered Japan’s development after the Second World War.” I would divide by economic, political, diplomatic and military aspects to explain. 2. Economic aspect Subject A: Facilitated Japan Economically, the USA provided assistance to Japan’s post-war economic reconstruction and caused the post-war economic miracle.    //    Firstly, the USA implemented economic reforms during Occupation Period to boost the economic development. For example, the Anti-monopoly Act (禁止壟斷法) (1945) was passed to create a fairer business environment to enhance the competitiveness of middle business. Land Reform was also implemented in 1946 to release the productivity of peasants. Moreover, the Nine Principles of Economic Stabilization (九項經濟穩定原則) was introduced the stabilize the Japanese economy and currency. These policies successfully recovered Japanese economy. For example, Japan’s GNP per capita (人均國民生產總值) also increased from USD 17 in 1946 to USD 98 in 1952, which reached the pre-war level.   //   Moreover, the foundation of the Occupation period also contributed to economic development after 1952. For example, the Japan – U.S. Security Treaty (美日安全保障條約) (1951) enabled Japanese government to invest more on economic development.     //    Besides, the USA significantly purchased the military equipment from Japan during Korean War and Vietnam War. The special procurement boosted the Japan’s post-war economic development. Subject B: Hindered Japan However, the USA also hindered Japanese economic development. The US trade deficit with Japan (美國對日本貿易逆差) has expanded continuously since mid-1970s, which caused destruction to the US industrial development. Therefore, the USA restricted the Japanese exports to the US market. For example, the “Super 301” (超級301 條款) was passed in 1988 to grant the power to the US government to impose penalty to the countries which their domestic market was unfairly closed (授權美國可以懲罰以不公平手段壟斷國內市場的國家) to counterbalance the rise of Japan.    //    Moreover, USA signed the ‘Plaza Accord’ (廣場協議) with Japan and other countries to intervene in exchange market (匯率市場), which caused significant appreciation of Yen (日元急速升值). Yen appreciated from 220 Yen: dollar in 1985 to 150 Yen: dollar in 1986. It reduced the Japanese exports.</p>
+<h4 class="sec-header">C. Comparison In comparison, the USA facilitated more than hindered Japan’s economic development.</h4>
+<p class="prose">Japanese economy was greatly destructed in WWII. The economic policies of the SCAP and economic assistance of the USA established a very sound foundation for Japan’s rapid economic recovery and [DSE 2020 Q.3] “The USA facilitated more than hindered Japan’s development after the Second World War.” Do you agree? Explain your view with reference to Japan’s development in the period 1945-2000.</p></div></div><div class="page" id="essay_p43"><div class="pagenum">Page 43</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) post-war economic miracle in long run. The economic benefits were more long-term and important to Japan. Although the USA attempted to suppress the Japanese export, the impact was short-term and only focused on 1980 to 1990s. Therefore, the USA facilitated more than hindered Japan’s development. 3. Political aspect Subject A: Facilitated Japan Politically, the USA promoted Japanese democratization.    // Firstly, USA implemented democratic reform after occupation in 1945, established democratic system and achieved democratization (民主化). Showa Constitution enacted in 1947. It stated that the Emperor was only the ‘symbol of the State and of the unity of the people’ and had no real political power. The constitution resulted in the restoration of party politics. The political power was returned back to the people. The Emperor did not enjoy the real power related to the government. The Diet was elected by the people. At least 1/2 members of cabinet must be selected from Diet. To be simple, the recognition from the Japanese was granted to the cabinet members. Moreover, the cabinet was also monitored by the Diet. Therefore, Japan achieved real party politics and democratization.   //  Moreover, the democratic system established by the US operated very efficiently, which stabilized the political environment. For example, the LDP (自民黨) ruled Japan for 38 years since 1955. Political stability was beneficial to Japan’s development. Subject B: Hindered Japan However, the USA also caused Japanese political struggle. Many Japanese and politicians criticized that the policies of the SCAP period harmed the Japan’s sovereignty. Therefore, they proposed to abolish or amend some of policies of the SCAP period. For example, many people protested against the renewal of the Japan - U.S. Security Treaty (美日安全保障條約) in 1960.    // Moreover, the USA also harmed the Japan’s sovereignty. Since Japan’s national security was dependent on the USA, Japan’s diplomatic and military polices mainly followed USA, which harmed the autonomy and sovereignty. The Japanese even criticized that it was a ‘dependent independence’ (從屬性獨立) after 1952.</p>
+<h4 class="sec-header">C. Comparison In comparison, the USA facilitated more than hindered Japan’s political</h4>
+<p class="prose">development. Although the sovereignty was harmed, democratization brought political stability to Japan and was beneficial to long-term development. Moreover, the USA’s assistance also provided strong foundation to Japan’s post-war economic miracle and enhanced international status and influence. Therefore, it brought more benefits to Japan in general.</p></div></div><div class="page" id="essay_p44"><div class="pagenum">Page 44</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 4. Diplomatic aspect Subject A: Facilitated Japan Diplomatically, the USA dominated the Japanese anti-communist diplomacy, which stabilized the political environment. After outbreak of the Cold War in 1946, the US determined to strengthen Japan to counter the Communist expansion in Asia. Therefore, Japan followed this anti-communist diplomacy. For example, Japan did not recognize the PRC as the legitimate government of China. Moreover, the Treaty of Taipei (日台和約) was signed between Japan and Taiwan in 1952. Hostility between Japan and China was very serious until late 1960s. Moreover, the San Francisco Peace Treaty (舊金山條約) was signed in 1951 under the arrangement of the US. Japan and Southeast Asian countries could negotiate bilateral reparations agreements. It greatly improved their relation.     //     Moreover, the USA also improved Japan’s diplomacy with Southeast Asia, promoted diversified diplomacy and solved the problem of post-war indemnity. For example, Japan signed the San Francisco Peace Treaty (三藩市條約) with Southeast Asia in 1951. They successfully negotiated bilateral reparations agreements and improved their relation. Subject B: Hindered Japan However, the USA also hindered Japan’s diplomatic development. Since post-war diplomacy was dominated by the USA, Japan still followed diplomacy of the US after 1952.     //    For example, Sino-US relations has improved since early 1970s after Ping Pong Diplomacy (1971). USA also agreed the PRC’s entry to the United Nations (聯合國). After that, Japan followed the US diplomacy. For example, the Japanese Prime Minister visited China and established official diplomacy with the PRC in 1972. Moreover, they signed the Treaty of Peace and Friendship between Japan and China (中日友好和平條約) in 1978 to further tighten relations. It shows that USA harmed the Japanese diplomatic autonomy.</p>
+<h4 class="sec-header">C. Comparison In comparison, the USA facilitated more than hindered Japan’s diplomatic</h4>
+<p class="prose">development. Although Japan’s diplomatic autonomy was harmed, Japanese post-war diplomacy followed the USA and maintained friendly relations with other capitalist countries. It enhanced Japan’s trade with other capitalist countries and paved the way for post-war economic miracle. Moreover, the USA also helped Japan maintain good relations with Southeast Asian countries, which was beneficial for Japan to open market of Southeast Asian countries. It therefore brought more benefits than harms to Japan.</p></div></div><div class="page" id="essay_p45"><div class="pagenum">Page 45</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5. Military aspect Subject A: Facilitated Japan Militarily, the USA formed military alliance with Japan and protected Japan’s national security. The USA implemented policy of demilitarization (非軍事 化政策) during the Occupation Period to disband the armed forces of Japan. The US also signed the Japan – U.S. Security Treaty (美日安全保障條約) with Japan in 1951. It granted the right of the US to establish military bases and station troops in Japan to protect the safety of Japan. Japan only had to keep a Self-Defense Force (自衛隊) to protect the national safety.    // Moreover, under protection of the US, establishment of Self-Defense Force greatly reduced the military expenditure. The military expenditure remained less than 1% of GDP after the occupation period. It made the government utilize more resources on economic development, which facilitated the economic miracle. Subject B: Hindered Japan However, the USA hindered the military development and harmed the Japanese sovereignty. The Japan – U.S. Security Treaty allowed USA to establish military bases and station troops in Japan (設立軍事基地及駐兵). It harmed Japanese sovereignty. Although the US returned Okinawa (沖繩) to Japan in 1972, the U.S. military bases still covered 20% of Okinawa in late 20th century.    //    Moreover, the Japan – U.S. Security Treaty made Japan possible to get involved in regional conflict or war such as Korean War and Vietnam War.</p>
+<h4 class="sec-header">C. Comparison In comparison, the USA facilitated more than hindered Japan’s military</h4>
+<p class="prose">development. Although the sovereignty was harmed, the Japan – U.S. Security Treaty was successful to protect Japan and bring a very long-term peaceful period, which provided opportunity for Japan to focus on economic development. Moreover, reduction of military expenditure also provided a foundation for Japanese post-war economic recovery. It was more beneficial to Japanese long-term development. Therefore, it brought more benefits to Japan.</p></div></div><div class="page" id="essay_p46"><div class="pagenum">Page 46</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #1: 21/25</p></div><div class="figure"><img src="../images/essay_p46_491.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p46_492.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p47"><div class="pagenum">Page 47</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p47_502.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p48"><div class="pagenum">Page 48</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p48_512.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p49"><div class="pagenum">Page 49</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: 19/25</p></div><div class="figure"><img src="../images/essay_p49_522.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p49_523.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p50"><div class="pagenum">Page 50</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p50_533.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p51"><div class="pagenum">Page 51</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p51_543.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p52"><div class="pagenum">Page 52</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p52_553.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p53"><div class="pagenum">Page 53</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p53_563.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p54"><div class="pagenum">Page 54</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p54_573.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p55"><div class="pagenum">Page 55</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p55_583.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p56"><div class="pagenum">Page 56</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p56_593.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p57"><div class="pagenum">Page 57</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p57_603.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_58"><h3>HKDSE 2021 — Domestic problems vs foreign expansion (militarism)</h3></div><div class="page" id="essay_p58"><div class="pagenum">Page 58</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: More important (更重要) ⚫ The question provides two factors (兩個因素) ◼ Factor A: Domestic problems ◼ Factor B: Drive for foreign expansion Type of question: Second Type Relative Importance Question – Two factors comparison (第二種相對重要性題目 - 雙因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the impact of Domestic problems (Factor A) and Drive for foreign</li></ul>
+<p class="prose">expansion (Factor B)</p>
+<ul class="content-list"><li>Compare the relative importance of Domestic problems (Factor A) and</li></ul>
+<p class="prose">Drive for foreign expansion (Factor B)</p>
+<ul class="content-list"><li class="num-item">The content of two factors should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree with the statement</li><li>Agree: Domestic problems (Factor A) &gt; Drive for foreign expansion (Factor</li></ul>
+<ul class="content-list"><li>Disagree: Drive for foreign expansion (Factor B) &gt; Domestic problems</li></ul>
+<p class="prose">(Factor A)</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of rise of militarism</li></ul>
+<p class="prose">[DSE 2021 Q.3] ‘Domestic problems were more important than the drive for foreign expansion in leading to the rise of militarism in Japan in 1930s.’ Do you agree with this statement? Explain your view with reference to Japan’s development in the period 1918-37.</p></div></div><div class="page" id="essay_p59"><div class="pagenum">Page 59</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: I agree</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic</strong></td>
+    <td>1) Factor A: Domestic problems</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic</strong></td>
+    <td>1) Factor A: Domestic problems</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political</strong></td>
+    <td>1) Factor A: Domestic problems</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Ideological</strong></td>
+    <td>1) Factor A: Domestic problems</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p60"><div class="pagenum">Page 60</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 1. Introduction Japan’s militarism rose in 1930s. I think that domestic problems were more important than the drive for foreign expansion. I would explain by economic, diplomatic, political and cultural aspects below. 2. Economic aspect Factor A: Domestic problems Economically, internal serious economic problems caused the rise of militarism. the political parties failed in solving the economic problem. The Great Depression caused serious economic destruction to Japanese economy in 1929. For example, the export of silk decreased by 50%, total export decreased by 31.6% in 1930 and the unemployed people also reached 3 million in 1931. The people were discontented that the government failed to solve the economic problem. Therefore, they turned to support the militarists because they believed that the foreign expansion policy could solve the economic problem.    // Therefore, more and more militarists supported invasion of China to solve the economic problem and gained the support from genro and Japanese. It enhanced the status of militarists. Finally, it caused the Mukden Incident (九一八事變) and rise of militarism. Factor B: Drive for foreign expansion Oppositely, drive for foreign expansion also caused the rise of militarism. Since Japan is an island country, it did not have sufficient resources to develop. For example, the oil heavily relied on import. Moreover, Japanese population continuously increased in 20th century. It therefore provided a drive for militarists to promote foreign expansion to seize the external resources and improve economy.    //    Besides, China had sufficient resources and was weaker. It provides a drive for Japanese militarists to promote invasion of China. It finally caused the outbreak of the Mukden Incident (九一八事變) and rise of militarism.</p>
+<h4 class="sec-header">C. Comparison In comparison, domestic problems were more important. Political parties failed to</h4>
+<p class="prose">solve the economic problems in early 1930s. It is the root cause that the people turned to support foreign expansion, which enhanced the status of militarists and caused the rise of militarism. Therefore, domestic economic problem is more important. [DSE 2021 Q.3] ‘Domestic problems were more important than the drive for foreign expansion in leading to the rise of militarism in Japan in 1930s.’ Do you agree with this statement? Explain your view with reference to Japan’s development in the period 1918-37.</p></div></div><div class="page" id="essay_p61"><div class="pagenum">Page 61</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 3. Diplomatic aspect Factor A: Domestic problems Diplomatically, domestic weak diplomacy caused the rise of militarism. Japan was discriminated by the West in 1920s. For example, the US rejected the proposal of racial equality proposed by Japan in the Paris Peace Conference and even passed a new Immigration Act in 1924 to prohibit Japanese immigration. Moreover, the Washington Naval Conference (華盛頓會議) (1921-22) and the London Naval Conference (及 倫敦會議) (1930) were organized to limit the Japanese naval expansion such as 5:5:3 limit in the Five Power Pact (五國公約)   //   The government adopted moderate diplomatic policies (溫和外交政策) against the discrimination of the West, which made the militarists very discontent. Therefore, they organized assassinations such as Sakurai (櫻 會) and Blood League (血盟團) to assassinate the party politicians to grab the political power such as the May 15 Incident (五一五事件), which caused the rise of militarism. Factor B: Drive for foreign expansion Oppositely, drive for foreign expansion also caused the rise of militarism. Japanese international status was weakened by the weak diplomacy. It made the extreme nationalists very discontent. They promoted foreign expansion to enhance the international status against Western threat. For example, Tanaka Giichi (田中義一) founded the Imperial Military Reserve Association (帝國在鄉軍人 會) in 1910. The members reached 2 million in 1918.    //    Besides, the foreign threat provided drive of foreign expansion to extreme nationalists. It made more militarists support invasion of China to enhance Japanese international status. Therefore, they assassinated the party politicians to grab the political power such as the May 15 Incident (五一 五事件), which caused the rise of militarism.</p>
+<h4 class="sec-header">C. Comparison In comparison, domestic problems were more important. Japanese weak</h4>
+<p class="prose">diplomacy caused low international status. It therefore provides a drive for militarists and extreme nationalists to promote foreign expansion to combat against foreign threat. Therefore, it is the root cause. Moreover, the political parties failed to prevent the extreme nationalists from spreading the idea of militarism and caused the rise of militarism. Therefore, domestic problems were more important.</p></div></div><div class="page" id="essay_p62"><div class="pagenum">Page 62</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 4. Political aspect Factor A: Domestic problems Politically, corruption and incompetence of political parties and institutional weaknesses of Meiji Constitution caused the rise of militarism. Firstly, many cases of corruption and electoral fraud were exposed in election. For example, the people who were prosecuted for violation of electoral law reached around 17,000 in 1930. The genro (元老) and people gradually lost their faith on political parties due to the corruption and turned to support the militarists, who would fight for the Japanese prestige and interest. It therefore enhanced the status and influence of militarists and caused many assassinations which threatened the party politics and caused the rise of militarism.    //    Moreover, Article 11 of the Meiji constitution specified that the military was directly responsible to the emperor. Since the Emperor directly controlled the army and navy, the Prime minister and cabinet could not intervene in the military policies. They did not require the approval from the Prime Minister and cabinet, which weakened the power of the cabinets. For example, the Kwantung Army (關 東軍) initiated the Mukden Incident (九一八事變) without the approval of the cabinet. The loophole of the ‘Meiji Constitution’ enhanced the status of militarists. They threatened the ruling parties by violent assassination such as the May 15 Incident (五一五事件), which caused the rise of militarism. (如時間不足，可以只討論其中一個論點) Factor B: Drive for foreign expansion Oppositely, end of the Warlordism provided a drive of foreign expansion to Japan and caused the rise of militarism. Japan had interest in Northeast China such as ownership of the South Manchuria Railway (南滿鐵路). Success of the Chinese Northern Expedition (中國北伐) ended the Warlordism in 1928. Chang Hsueh-liang (張學良), warlord of Manchuria (滿州軍閥), joined the Nanjing Government and even planned to take back the South Manchuria Railway. Therefore, it harmed the Japanese interest in Northeast China. Moreover, Japan worried that a united and strong China would threaten her interest in Northeast China. It made Japan adopt more hostile policy towards China to protect her interest. At the same time, more and more Japanese military and people supported invasion of China to seize the resource to solve the economic problem. Therefore, the Kwantung Army (關東軍) organized the Mukden Incident (九一八事變) in 1931 and caused the rise of militarism.</p>
+<h4 class="sec-header">C. Comparison In comparison, domestic problems were more important. Although end of the</h4>
+<p class="prose">Warlordism provided a drive of foreign expansion to Japan, Japanese politicians did not agree with invasion of China. However, weaknesses of the Meiji constitution made the military not be restricted by the cabinet. For example, the Kwantung Army organized the Mukden Incident without approval of the cabinet. Inukai Tsuyoshi was even assassinated because</p></div></div><div class="page" id="essay_p63"><div class="pagenum">Page 63</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) he did not agree with establishment of the Manchukuo (滿州國). It directly caused the end of party politics and rise of militarism. 5. Ideological aspect Factor A: Domestic problems Ideologically, Japanese education and culture advocated the idea of militarism, which paved the way for rise of militarism. Firstly, the educational reform did not only encourage the students to learn the Western ideas, but also emphasized the traditional Japanese culture. For example, the Bushido (武士道精神) was still planted in the mind of Japanese. It encouraged them to solve the conflicts by force. Some of radical militarists were also affected to organize assassinations to grab the political power, which caused the rise of militarism.   //   Moreover, the government adopted more state-centered curriculum, encouraging the students to completely follow the orders from Emperor and sacrifice for the countries. For example, the Imperial Rescript on Education (教育敕語) was introduced in 1890, which emphasized the idea to sacrifice for Japan. It encouraged the idea of foreign expansion and paved the way for the rise of militarism Factor B: Drive for foreign expansion Oppositely, drive for foreign expansion also caused the rise of militarism. The economic recovery of totalitarian states such as Nazi Germany and Fascist Italy was rapider than democratic countries. It made the Japanese lose confidence on democratic system and turned to support the militarists. Therefore, it provided drive for foreign expansion and caused the rise of militarism. For example, Japan recovered far faster than the Western countries after the aggression of China in 1931. The industrial output increased by 82% in 1931 – 34. The success of the foreign expansion in early 1930s consolidated the confidence of genro on rule of militarists, which consolidated the rise of militarism.</p>
+<h4 class="sec-header">C. Comparison In comparison, domestic problems were more important. The Japanese culture</h4>
+<p class="prose">and education encouraged the idea of militarism, which planted in the mind of Japanese. In this situation, foundation of democracy was very weak. It was easy for the Japanese to be influenced by other ideologies such as totalitarianism after outbreak of crisis under this situation. Therefore, it is a root cause of militarism. Therefore, domestic political problems were more important.</p></div></div><div class="page" id="essay_p64"><div class="pagenum">Page 64</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #1: 20/25 OR 19/25</p></div><div class="figure"><img src="../images/essay_p64_661.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p64_662.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p65"><div class="pagenum">Page 65</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p65_672.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p66"><div class="pagenum">Page 66</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p66_682.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p67"><div class="pagenum">Page 67</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p67_692.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p68"><div class="pagenum">Page 68</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p68_702.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p69"><div class="pagenum">Page 69</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p69_712.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p70"><div class="pagenum">Page 70</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: 20/25</p></div><div class="figure"><img src="../images/essay_p70_722.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p70_723.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p71"><div class="pagenum">Page 71</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p71_733.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p72"><div class="pagenum">Page 72</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p72_743.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p73"><div class="pagenum">Page 73</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p73_753.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p74"><div class="pagenum">Page 74</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p74_763.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p75"><div class="pagenum">Page 75</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p75_773.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p76"><div class="pagenum">Page 76</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p76_783.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p77"><div class="pagenum">Page 77</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p77_793.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_78"><h3>HKDSE 2022 — Impact of foreign policy 1931-1952</h3></div><div class="page" id="essay_p78"><div class="pagenum">Page 78</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question only requires the candidates to explain how the Japanese foreign policy affected the development of Japan. Type of question: Single Subject Direct Question (單主項直述題) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">Students MUST discuss the impact of Japanese foreign policy to Japan in below</li></ol>
+<p class="prose">two different periods.</p>
+<ul class="content-list"><li>Period A: 1931 – 45 (Period of militarism)</li><li>Period B: 1945 - 52 (Post-war Occupation period)</li><li class="num-item">Stance: Student is not required to provide a stance</li><li class="num-item">Covered topic: Impact of the rise of militarism and Japanese post-war</li></ul>
+<p class="prose">development in the Occupation period.</p>
+<ol class="content-list"><li class="num-item">Reminder: Impact: Student should discuss the positive and negative impact at the</li></ol>
+<p class="prose">same time [DSE 2022 Q.2] Examine the impact on Japan of its foreign policy from 1931 to 1952.</p></div></div><div class="page" id="essay_p79"><div class="pagenum">Page 79</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political<br>⚫ 1931 – 1945: foreign expansion caused political instability and harmed democratic development.<br>⚫ 1945 – 1952: Japan entered the Occupation period after defeat of the WWII. The US transformed Japan to a democratic country.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic<br>⚫ 1931 – 1945: Japanese foreign expansion made the economic development lop-sided to heavy industry<br>⚫ 1945 – 1952: Japan entered the Occupation period after defeat of the WWII. The US promoted Japanese economic recovery to counter communist expansion in Asia.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic<br>⚫ 1931 – 1945: Japanese foreign expansion harmed Japanese diplomacy with the West and made Japan more isolated<br>⚫ 1945 – 1952: Japan entered the Occupation period after defeat of the WWII. Japanese diplomatic autonomy was weakened and followed the U.S. anti-communist diplomacy.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Social<br>⚫ 1931 – 1945: Japanese foreign expansion worsened people’s livelihood and caused the traumatic damage to the people.<br>⚫ 1945 – 1952: Japan entered the Occupation period after defeat of the WWII. Women status further enhanced.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Educational<br>⚫ 1931 – 1945: Japanese foreign policy made Japan further promote idea of foreign expansion.<br>⚫ 1945 – 1952: Japan entered the Occupation period after defeat of the WWII. To prevent the restoration of militarism, the SCAP adopted educational reform to realize demilitarization.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p80"><div class="pagenum">Page 80</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I would discuss the impact on Japan of its foreign policy from 1931 to 1952 by political,</h4>
+<p class="prose">economic, diplomatic, social and educational aspects below.</p>
+<ol class="content-list"><li class="num-item">Political</li></ol>
+<p class="prose">Politically, foreign expansion caused political instability and harmed democratic development. Japanese foreign policy Japan adopted foreign expansion in the early 1930s. The Kwantung Army (關東軍) organized the Mukden Incident (九一八事變) to invade Northeast China in 1931 without approval of the Prime minister and cabinet. It caused the rise of militarists and threatened the party politics. Impact (1931 - 1945) The extreme nationalists and the militarists established many organizations to assassinate the Prime Minister and cabinet members due to discontent of the ruling parties such as the Sakurai (櫻會) and the Blood League (血盟團). It caused unstable political environment. Moreover, the cabinet and Prime Minister changed frequently due to the assassination. For example, Inukai Tsuyoshi (犬養毅), Japanese Prime Minister, was assassinated (May 15 Incident) in 1932.   // Moreover, it set back democratic development. The rise of militarism ended the party politics. After the militarists took power in 1932, it ended the party politics. Moreover, Japan followed Nazism and Fascism to dissolve all parties in 1940. A single party, Imperial Rule Assistance Association (大政翼贊會) was established. It reflected the end of the party politics and implementation of one-party dictatorship, which damaged the democratic development. //  Finally, the military government adopted oppressive administration against the people who spread the idea of anti-war or anti-emperor. It shows that the foreign expansion set back the democratic development.   //   Impact (1945 - 1952) Japan entered the Occupation period after defeat of the WWII. The US transformed Japan to a democratic country. The SCAP introduced the Showa Constitution in 1947 to promote democratic progress. The emperor was only the ‘symbol of the State and of the unity of the people’, which means the emperor had no real political power. The Diet was elected by the people and the Prime Minister was appointed by the emperor symbolically after he was elected by the Diet. Therefore, the Prime Minister and the cabinet had the political recognition from the Japanese people to rule the country. It shows that Japan restored party politics realized democratization after the WWII. [DSE 2022 Q.2] Examine the impact on Japan of its foreign policy from 1931 to 1952.</p></div></div><div class="page" id="essay_p81"><div class="pagenum">Page 81</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Economic</li></ol>
+<p class="prose">Economically, Japanese foreign expansion made the economic development lop-sided to heavy industry. Japanese foreign policy After rise of militarism, Japan invaded Northeast China in 1931, the whole China in 1937 and Asian countries after outbreak of the WWII. Impact (1931 - 1945) The economic development shifted from light industry to heavy industry after the rise of militarists in 1930s to support the foreign expansion. It caused serious imbalanced economic development. For example, the military budget accounted for 1/3 of total budget in 1930. This ratio increased to 3/4 in 1937. The government invested most of resources in heavy industry and ignored the development of agriculture and light industry.    //   Moreover, the National General Mobilization Law (國家總動員法) was passed in 1938. The government could control and allocate all resources and manpower without the approval from Diet. Therefore, the economy was greatly lop-sided to the heavy industry and made the development become imbalanced. //   Impact (1945 - 1952) Japan entered the Occupation period after defeat of the WWII. The US promoted Japanese economic recovery to counter communist expansion in Asia. For example, the Land Reform was also implemented in 1946 to release the productivity of peasants. Moreover, the Nine Principles of Economic Stabilization (九 項經濟穩定原則) was introduced the stabilize the Japanese economy and currency. These policies successfully recovered Japanese economy. The foundation of the Occupation period also continued to contribute to economic development after 1952. For example, the Japan – U.S. Security Treaty (美日安全保障條約) (1951) enabled Japanese government to invest more on economic development. It shows that defeat of the WWII balanced Japanese economy and paved the way for the economic recovery and miracle.</p>
+<ol class="content-list"><li class="num-item">Diplomatic</li></ol>
+<p class="prose">Diplomatically, Japanese foreign expansion harmed Japanese diplomacy with the West and made Japan more isolated. Japanese foreign policy After rise of militarism, Japan ignored the warning of the LN and continued her aggression in Northeast China in the early 1930s. After that, Japan even withdrew from the LN in 1933 and formed alliance with Italy and Germany in the late 1930s such as the Anti-Comintern Pact (1935) and the Tripartite Pact (1940). Therefore, it greatly harmed the relations with the West. Impact (1931 - 1945) Besides, Japan invaded in many colonies of traditional European democratic countries such as Britain, France and United States, which further deteriorated their relation. For example, United States abolished the commercial agreement with Japan and imposed petrol sanction on Japan in 1939. Therefore, militarism intensified the hostility with the West.   //   Impact (1945 - 1952) Japan entered the Occupation period after defeat of the WWII. Japanese diplomatic autonomy was weakened and followed the U.S. anti-communist diplomacy. For example, Japan did not</p></div></div><div class="page" id="essay_p82"><div class="pagenum">Page 82</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) recognize the PRC as the legitimate government of China and sign the Treaty of Taipei (日 台和約) with Taiwan. Moreover, Japan also fully supported the US in the Korean War to combat against the PRC and North Korea.</p>
+<ol class="content-list"><li class="num-item">Social</li></ol>
+<p class="prose">Socially, Japanese foreign expansion worsened people’s livelihood and caused the traumatic damage to the people. Japanese foreign policy After rise of militarism, Japan adopted foreign expansion. China and Asia were invaded by Japan. The outbreak of WWII caused serious traumatic damage to the people. Impact (1931 - 1945) Overall Japanese death toll was close to 2.5 million. 1.7 million Soldiers were dead. Many Japanese people lost their homeland and family members.   //   Moreover, the US initiated a counterattack quickly after the declaration of war. Air raids (空襲) were launched in many cities, which caused serious destruction to the infrastructure of the cities and destroyed the Japanese people’s homeland. United States even dropped two atomic bombs (原子彈) in Hiroshima (廣島) and Nagasaki (長崎), which destroyed these two cities and killed 200,000 Japanese people. Another 100,000 or above bomb victims died in the following years because of the aftermath of atomic bomb. The traumatic destruction of war still affected the Japanese people.   //   Besides, Japanese foreign expansion enhanced the women status. Since most of the men were deployed as armed forces, the government encouraged the women to register as potential workers to stimulate the production of heavy industry. Women aged between 12 to 39 were ordered to participated in the Women’s Volunteer Labor Corps (婦人勤勞挺身隊). More than 470,000 women joined from 1943-45, which accounted for 1/3 of total wartime female employment. Since the women accumulated wartime work experience, the women continued their work after the war and therefore improved their social status.    //    Impact (1945 -</p>
+<ol class="content-list"><li class="num-item">Japan entered the Occupation period after defeat of the WWII. Women status</li></ol>
+<p class="prose">further enhanced. Article 14 of the Showa Constitution (昭和憲法第十四條) specified that all people were equal regardless of their gender. It promoted the idea of gender equality. Article 24 also specified that husband and wife enjoyed equal rights after marriage. The wife had the right of inheritance (繼承財產權) and divorce. It greatly enhanced the status of women in a family. Moreover, the constitution granted voting right to women in 1945. Both sexes enjoyed the same political right. In the first post-war elections, 39 women were elected into the Diet.</p></div></div><div class="page" id="essay_p83"><div class="pagenum">Page 83</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Educational</li></ol>
+<p class="prose">Educationally, Japanese foreign policy made Japan further promote idea of foreign expansion. Japanese foreign policy After rise of militarism, Japan adopted foreign expansion. In order to cultivate more Japanese to contribute and sacrifice for the country, Japanese education indoctrinated more idea of foreign expansion to the Japanese people. Impact (1931 - 1945) The Japanese education emphasized the traditional Japanese culture. For example, the Bushido (武士道精神) was still planted in the mind of Japanese. It encouraged them to solve the conflicts by force and consolidated the status of militarists. Moreover, the government adopted more state-centered curriculum, encouraging the students to completely follow the orders from Emperor and sacrifice for the countries (服從 天皇命令以及為國家而犧牲). For example, the Imperial Rescript on Education (教育 敕語) was introduced in 1890 to emphasize the idea to sacrifice for Japan and obey Emperor. It encouraged the idea of foreign expansion and paved the way for the rise of militarism.   //   Impact (1945 - 1952) Japan entered the Occupation period after defeat of the WWII. To prevent the restoration of militarism, the SCAP adopted educational reform to realize demilitarization. For example, it ordered the Ministry of Education to replace lessons for war and loyalty to the state with teachings of peace and democracy. Wartime textbooks were also rewritten to promote idea of peace. Moreover, the ‘imperial’ (帝國) label was removed from the prewar universities, renamed simply as Tokyo University (東京大學) or Kyoto University (京都大學).</p></div></div><div class="subtopic" id="sub_essay_84"><h3>HKDSE 2023 — End of WWII changes (1920s-1960s)</h3></div><div class="page" id="essay_p84"><div class="pagenum">Page 84</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question only requires the candidates to explain how the end of the WWII caused the change to Japan and explain the fundamental change before (1920s to</p>
+<ol class="content-list"><li class="num-item">and after the WWII (1945 to 1960s).</li></ol>
+<p class="prose">Type of question: Direct question (直述題) → Similar with Turning Point (轉捩 點) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to explain</li></ol>
+<h4 class="sec-header">A) Before: Development before the WWII (1920s to 1945) (40% Passage)</h4>
+<h4 class="sec-header">B) Middle: How defeat of the WWII caused the change? (15% Passage)</h4>
+<h4 class="sec-header">C) After: Development after the WWII (1945 to 1960s) (40% Passage)</h4>
+<h4 class="sec-header">D) Conclusion: The change is fundamental (5% Passage)</h4>
+<ol class="content-list"><li class="num-item">Discussion of development before WWII and development after WWII should be</li></ol>
+<p class="prose">balanced (50:50 / 60:40)</p>
+<ol class="content-list"><li class="num-item">If student only discusses the development before WWII and development after</li></ol>
+<p class="prose">WWII and does not discuss how defeat of WWII caused the change, the answer cannot fulfil the requirement of the question.</p>
+<ol class="content-list"><li class="num-item">Stance:</li></ol>
+<p class="prose">⚫ Agree: The WWII brought about tremendous changes to Japan ⚫ Disagree: The WWII DID NOT bring about tremendous changes to Japan ⚫</p>
+<h5 class="sub-header">C) To large extent agree: Change &gt; NO change</h5>
+<h5 class="sub-header">D) To small extent agree: NO Change &gt; Change</h5>
+<ol class="content-list"><li class="num-item">Covered topic: Japanese development before and after the WWII</li><li class="num-item">Pay attention to the period of question: Before the WWII (1920s - 1945) // After the</li></ol>
+<p class="prose">WWII (1945 - 1960s) [DSE 2023 Q.3] ‘The end of the Second World War brought about tremendous changes to Japan.’ Comment on the validity of this statement with reference to Japan’s development from the 1920s to the 1960s.</p></div></div><div class="page" id="essay_p85"><div class="pagenum">Page 85</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: There were 5 changes of Japan after defeat of WWII</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td>1) Before defeat of WWII Autocratic rule 2) Middle: How it caused the change Japan was occupied by the US for 7 years after WWII. The SCAP implemented democratic reform after occupation in 1945, established democratic system and achieved democratization 3) After defeat of WWII Establishing democratic system</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect</strong></td>
+    <td>1) Before defeat of WWII Imbalanced and destructed economy 2) Middle: How it caused the change The US greatly supported the Japanese economic recovery after the WWII because the US had to counter the Communist expansion in Asia. It was beneficial for Japan to recover the economy and establish a strong foundation for the economic miracle after the WWII. 3) After defeat of WWII Balanced and prosperous economy</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Educational aspect</strong></td>
+    <td>1) Before defeat of WWII Advocating idea of militarism 2) Middle: How it caused the change Japan was occupied by the US in 1945 – 52. Since the US worried the restoration of militarism, the SCAP implemented education reform to advocate the idea of demilitarization and peace. 3) After defeat of WWII Advocating idea of demilitarization and peace</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect</strong></td>
+    <td>1) Before defeat of WWII Hostility with the West and Southeast Asia 2) Middle: How it caused the change Japanese diplomacy was dominated by the US after WWII. Japan became an important ally of the US and joined the capitalist camp. US also arranged Japan to improve relations with the Southeast Asian countries. 3) After defeat of WWII Improved relationship with the West and Southeast Asia</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect</strong></td>
+    <td>1) Before defeat of WWII Aggressive military policy 2) Middle: How it caused the change The SCAP determined to realize Japan’s demilitarization (去軍事化) after WWII to avoid the restoration of militarism. Therefore, it changed Japan to defensive military policy. 3) After defeat of WWII Defensive military policy</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p86"><div class="pagenum">Page 86</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">After the defeat of WWII in 1945, Japan was occupied by the US for 7 years. It brought caused many changes in political, economic, educational, diplomatic and military aspect. I will explain in below passage.</p>
+<ol class="content-list"><li class="num-item">Political aspect</li></ol>
+<p class="prose">Before: Before defeat of WWII Politically, Japan changed from autocratic rule to establishing democratic system after WWII. Although Japan realized party politics in 1918, the power was greatly controlled by the Emperor. For example, members of the House of Peers were appointed. The Emperor had power to dissolve the Diet and appoint the Prime Minister by his own will. Moreover, Japan adopted autocratic rule after rise of militarism. It ended the party politics and harmed the democratic development. For example, the five Prime Ministers were also nonparty between 1932-37.    //   Moreover, Japan even dissolved all parties in 1940 and established the Imperial Rule Assistance Association (大政翼贊會) to adopt single-party dictatorship in 1940. Therefore, Japan adopted autocratic rule before WWII. Real democracy was not realized. Middle: How 1945 caused the change? However, Japan was occupied by the US for 7 years after WWII. The SCAP implemented democratic reform after occupation in 1945, established democratic system and achieved democratization. After: After defeat of WWII The SCAP introduced the Showa Constitution in 1947 to promote democratic progress. The Emperor was only the ‘symbol of the State and of the unity of the people’, which means the Emperor had no real political power. The constitution also restored the party politics. The political power was returned to the people. The Diet was elected by the people and the Prime Minister was elected by the Diet. At least 1/2 members of cabinet must be selected from Diet. Therefore, the Prime Minister and the cabinet had the political recognition from the Japanese people to rule the country.    //    It shows that Japan restored party politics and weakened the power of the Emperor and realized democratization. Therefore, it caused the political change from autocratic rule to democratization. [DSE 2023 Q.3] ‘The end of the Second World War brought about tremendous changes to Japan.’ Comment on the validity of this statement with reference to Japan’s development from the 1920s to the 1960s.</p></div></div><div class="page" id="essay_p87"><div class="pagenum">Page 87</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Economic aspect</li></ol>
+<p class="prose">Before: Before defeat of WWII Economically, Japan changed from imbalanced and destructed economy to balanced and prosperous economy. Japan faced many economic crises in 1920s such as the Kanto Earthquake (1923), the Banking Crisis (1927) and the Great Depression (1929). They hindered the Japanese economic development. Moreover, the economic development shifted from light industry to heavy industry after the rise of militarists in 1930s to support the foreign expansion policies. It caused serious imbalanced economic development. For example, the military budget accounted for 1/3 of total budget in 1930. This ratio increased to 3/4 in 1937. The imbalanced economic development hindered the light-industrial and agricultural development.     // Moreover, WWII also caused serious economic destruction to Japan. The people’s livelihood was very poor. The real wages of Japanese fell by 60% from 1934 to 1945 but it rose by 20% in the US and Britain in the same period. Middle: How 1945 caused the change? However, the US greatly supported the Japanese economic recovery after the WWII because the US had to counter the Communist expansion in Asia. It was beneficial for Japan to recover the economy and establish a strong foundation for the economic miracle after the WWII. After: After defeat of WWII After the WWII, the SCAP implemented many economic reforms during the Occupation Period to boost the Japanese economic development. For example, the Land Reform was also implemented in 1946 to release the productivity of peasants. Moreover, the Nine Principles of Economic Stabilization (九項經濟穩定原則) was introduced the stabilize the Japanese economy and currency. These policies successfully recovered Japanese economy. The foundation of the Occupation period also continued to contribute to economic development after 1952. For example, the Japan – U.S. Security Treaty (美日安全保障條約) (1951) enabled Japanese government to invest more on economic development. Moreover, Japanese government followed the policies to realize the ‘Economic Miracle’ in 1960 and 70s. For example, Japan’s GNP (國民生產總 值) increased by 10% per year from 1950-73.    //   It shows that Japanese post-war economic development was more balanced and prosperous. Therefore, it caused the economic change from imbalanced and destructed economy to balanced and prosperous economy.</p>
+<ol class="content-list"><li class="num-item">Educational aspect</li></ol>
+<p class="prose">Before: Before defeat of WWII Educationally, Japan changed from advocating idea of militarism to advocating idea of demilitarization and peace. Before the WWII, the Japanese education emphasized the traditional Japanese culture. For example, the Bushido (武士道精神) was still planted in the mind of Japanese. It encouraged them to solve the conflicts by force and consolidated the status of militarists.    //   Moreover, the government adopted more</p></div></div><div class="page" id="essay_p88"><div class="pagenum">Page 88</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) state-centered curriculum, encouraging the students to completely follow the orders from Emperor and sacrifice for the countries (服從天皇命令以及為國家而犧牲). For example, the Imperial Rescript on Education (教育敕語) was introduced in 1890 to emphasize the idea to sacrifice for Japan and obey Emperor. It encouraged the idea of foreign expansion and paved the way for the rise of militarism. Middle: How 1945 caused the change? However, Japan was occupied by the US in 1945 – 52. Since the US worried the restoration of militarism, the SCAP implemented education reform to advocate the idea of demilitarization and peace. After: After defeat of WWII In order to prevent the restoration of militarism after the WWII, the SCAP adopted educational reform to realize demilitarization. For example, it ordered the Ministry of Education to replace lessons for war and loyalty to the state with teachings of peace and democracy. Wartime textbooks were quickly rewritten.    //   Moreover, the ‘imperial’ (帝國) label was removed from the prewar universities, renamed simply as Tokyo University (東京大 學) or Kyoto University (京都大學).   //    It shows that Japan promoted the peaceful idea in school after the WWII. Therefore, the education changed from advocating idea of militarism to advocating idea of demilitarization and peace</p>
+<ol class="content-list"><li class="num-item">Diplomatic aspect</li></ol>
+<p class="prose">Before: Before defeat of WWII Diplomatically, Japan changed from having hostile relations with the West and Asian countries to friendly relation with them. Japanese were very dissatisfied with the Western threat and discrimination in the 1920s. For example, Japan was forced to return Shandong (山東) to China in the Nine-Power Treaty (九國公約). Moreover, Japan adopted more aggressive diplomacy since the 1930s. It further harmed her relations with the West. For example, Japan invaded Northeast China in 1931 and ignored the warning of the LN, it intensified the tension among Japan with the West. Moreover, Japan invaded Southeast Asian countries, including colonies of Britain and the US in 1940s such as Malaysia, Philippines and Thailand, which worsened their relation. Moreover, Japan had hostile relations with the Allies because Japan formed alliance with Nazi Germany and Italy. Middle: How 1945 caused the change? However, Japanese diplomacy was dominated by the US after WWII. Japan became an important ally of the US and joined the capitalist camp. US also arranged Japan to improve relations with the Southeast Asian countries. After: After defeat of WWII During the occupation period, Japan improved relationship and ended the hostility with the US and the West. Moreover, the US arranged Japan to sign the</p></div></div><div class="page" id="essay_p89"><div class="pagenum">Page 89</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) San Francisco Peace Treaty (舊金山條約) with other Southeast Asian countries in 1951 and reached bilateral reparations agreements. It greatly improved their relation and helped Japan to export industrial products to Southeast Asia. Japan further consolidated their cooperation in 1970s. For example, the Fukuda Doctrine was expressed in 1977. Japan developed closer diplomatic relation in equal basis and promised no restoration of militarism in the future. It shows that Japan greatly improved relationship with the West and Southeast Asia. Therefore, it caused the change from having hostile relations with the West and Asian countries to friendly relation with them.</p>
+<ol class="content-list"><li class="num-item">Military aspect</li></ol>
+<p class="prose">Before: Before defeat of WWII Militarily, Japan changed from aggressive military policy to defensive military policy. Japan adopted foreign expansion before the WWII. Japanese military policy became more aggressive after rise of militarism in the 1930s. For example, Japan launched the September 18th Incident (九一八事變) in 1931 and established the ‘Manchukuo’ (滿 州國) in 1931. China and Southeast Asian countries were also invaded by Japan in 1937 and 1940s. It caused the outbreak of the WWII directly. Middle: How 1945 caused the change? However, the SCAP determined to realize Japan’s demilitarization (去軍事化) after WWII to avoid the restoration of militarism. Therefore, it changed Japan to defensive military policy. After: After defeat of WWII Therefore, Japan adopted demilitarization and defensive military policy. For example, The Japan’s armed forces were disbanded after WWII. Article 9 of Showa Constitution also committed Japan to renounce war as a sovereign right. (永久放棄以國權放動戰 爭的權力)    //   Moreover, the US signed the Japan – U.S. Security Treaty (美日安全保障條 約) with Japan in 1951. It granted the US the right to establish military bases and keep troops in Japan to protect the safety of Japan. Japan only needed to keep a Self-Defense Force to protect the national safety. Therefore, Japan did not adopt foreign expansion policy after the WWII. It therefore changed Japan’s military policy from aggressive to defensive policy.</p></div></div><div class="page" id="essay_p90"><div class="pagenum">Page 90</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #1: 19/25</p></div><div class="figure"><img src="../images/essay_p90_899.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p90_900.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p91"><div class="pagenum">Page 91</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p91_910.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p92"><div class="pagenum">Page 92</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p92_920.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p93"><div class="pagenum">Page 93</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p93_930.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p94"><div class="pagenum">Page 94</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p94_940.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p95"><div class="pagenum">Page 95</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p95_950.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p96"><div class="pagenum">Page 96</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p96_960.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p97"><div class="pagenum">Page 97</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p97_970.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p98"><div class="pagenum">Page 98</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p98_980.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p99"><div class="pagenum">Page 99</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p99_990.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p100"><div class="pagenum">Page 100</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p100_1000.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p100_1001.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p101"><div class="pagenum">Page 101</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: M1: 18/25 // C1: 17/25</p></div><div class="figure"><img src="../images/essay_p101_1011.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p101_1012.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p102"><div class="pagenum">Page 102</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p102_1022.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p103"><div class="pagenum">Page 103</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p103_1032.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p104"><div class="pagenum">Page 104</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p104_1042.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p105"><div class="pagenum">Page 105</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p105_1052.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p106"><div class="pagenum">Page 106</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p106_1062.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p107"><div class="pagenum">Page 107</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p107_1072.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p108"><div class="pagenum">Page 108</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/essay_p108_1082.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_109"><h3>HKDSE 2024 — Political/economic/cultural conditions 20th c</h3></div><div class="page" id="essay_p109"><div class="pagenum">Page 109</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question requires the candidates to explain development of two periods and explain whether development of the last three decades of the 20th century was different with development of the first three decades of the 20th century Type of question: Direct question → change and continuity (轉變與延續) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to explain</li></ol>
+<h4 class="sec-header">A) Development of Japan in the first three decades of the 20th century</h4>
+<h4 class="sec-header">B) Development of Japan in the last three decades of the 20th century</h4>
+<h4 class="sec-header">C) Comparison: Change / Continuity (No change)</h4>
+<ol class="content-list"><li class="num-item">Discussion of development in the first and last three decades of the 20th century should be</li></ol>
+<p class="prose">balanced (50:50 / 60:40)</p>
+<ol class="content-list"><li class="num-item">Common mistake: Only discuss the development in the first and last three decades of the</li></ol>
+<p class="prose">20th century without elaborating whether development in the of the last three decades of the 20th century was different with development of the first three decades of the 20th century</p>
+<ol class="content-list"><li class="num-item">Stance:</li></ol>
+<p class="prose">⚫ NOT exist: Development of 1970 to 2000 was different with the period of 1900 - 1930 ⚫ Exist: Development of 1970 to 2000 was similar with the period of 1900 - 1930 ⚫ To large extent exist / continue: Continuity &gt; Change ⚫ To small extent exist / continue: Change &gt; Continuity</p>
+<ul class="content-list"><li>Since there was change and continuity, it is suggested to discuss both</li><li class="num-item">Covered topic: Japanese development in 1900 to 1930 and 1970 to 2000</li><li class="num-item">Period: First three decades of the 20th century (1900 to 1930) and last three decades of the</li></ul>
+<p class="prose">20th century (1970 to 2000) [DSE 2024 Q.3] Describe the political, economic and cultural conditions of Japan in the first three decades of the 20th century, and discuss whether these conditions still existed in Japan in the last three decades of the 20th century.</p></div></div><div class="page" id="essay_p110"><div class="pagenum">Page 110</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td>1 2 in 3 a m</td>
+    <td>) Development in 1900 to 1930</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td>1 2 3</td>
+    <td>) Development in 1900 to 1930</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect</strong></td>
+    <td></td>
+    <td>1) Development in 1900 to 1930</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect</strong></td>
+    <td></td>
+    <td>1) Development in 1900 to 1930</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Cultural aspect</strong></td>
+    <td>1) Development in 1900 to 1930</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p111"><div class="pagenum">Page 111</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I would discuss Japanese development in the period 1900 to 1930 by political, economic and</h4>
+<p class="prose">cultural aspects below, and discuss whether they continued or changed in the period 1970 to 2000.</p>
+<ol class="content-list"><li class="num-item">Political aspect</li></ol>
+<p class="prose">Subject A (1900 - 1930) Politically, Japan has promoted democratic development since the 1900s. For example, Japan realized party politics in 1918. Hara Takashi (原敬), the leader of Seiyukai (政友會), was appointed as Prime minister in 1918. Moreover, all members of the cabinet were formed by Seiyukai (政友會), which was the largest party of Diet, except minister of army. Moreover, the members of House of Representatives were elected. People’s opinion could be reflected in the Diet. Japanese government also expanded election right such as passing the General Election Law (普通選舉法) in 1925 to allow all males aged 25 or above to vote.   // However, the power was greatly controlled by the Emperor. For example, members of the House of Peers were appointed. The Emperor had power to dissolve the Diet and appoint the Prime Minister by his own will. Subject B (1970 - 2000) Oppositely, Japan realized democratization after WWII. Showa constitution was introduced in 1947 to promote democratic progress. It restored the party politics. The political power was returned to the people. The Diet was elected by the people and the Prime Minister was elected by the Diet. At least 1/2 members of cabinet must be selected from Diet. Therefore, the Prime Minister and the cabinet had the political recognition from the Japanese people to rule the country.    //    It shows that Japan restored party politics and realized democratization. This system continued to the late 20th century. Comparison In comparison, constitutional monarchy (君主立憲) and party politics remained unchanged. The Prime minister was appointed by the Emperor to rule the country.   // However, in terms of extent of democracy, Japan was more democratic in the period 1970 to 2000. Firstly, all Diet members were elected by people after WWII while House of peers was elected by Emperor in the period 1900 to 1930. Moreover, women were granted voting right after WWII. Therefore, Japan became more democratic. [DSE 2024 Q.3] Describe the political, economic and cultural conditions of Japan in the first three decades of the 20th century, and discuss whether these conditions still existed in Japan in the last three decades of the 20th century.</p></div></div><div class="page" id="essay_p112"><div class="pagenum">Page 112</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Political aspect</li></ol>
+<p class="prose">Subject A (1900 - 1930) Politically, Japanese Emperor and militarist had huge political influence and power. Although Japan realized party policies, power was controlled by the Emperor. Members of the House of Peers were appointed. The Emperor had power to dissolve the Diet and appoint the Prime Minister by his own will. For example, the Emperor did not appoint partymen to be the Prime minister in 1922 to 1924. Party politics was not realized.   //   Besides, militarists were also influential. Many Prime ministers were taken by militarists before 1918. Moreover, the Military Ministers to be Active-Duty Officers Law (軍部大臣現役武官制) was adopted before 1913, which made the militarist able to influence formation of cabinet. Subject B (1970 - 2000) Oppositely, their influence was greatly weakened. The Showa constitution stated that the Emperor was only the ‘symbol of the State and of the unity of the people’, which means the Emperor had no real political power. The Prime minister was elected by the Diet members and then appointed by the Emperor. It made the Emperor lose a real power of appointing the Prime minister.    //   Besides, demilitarization was adopted after WWII. The militarist was mot allowed to join the cabinet. It made the Emperor and militarists lost their political influence and power. Comparison In comparison, in terms of influence of the Emperor and militarists, their influence was significant in the period 1900 to 1930. However, their power was s significantly weakened after WWII. The Emperor is only a symbol of Japan. Therefore, it did not exist in the period 1970 to 2000.</p>
+<ol class="content-list"><li class="num-item">Economic aspect</li></ol>
+<p class="prose">Subject A (1900 - 1930) Economically, although Japan realized rapid economic growth after the Meiji modernization, economic development struggled in the 1920s. Japanese industry rapidly developed after realization of industrial revolution. For example, machinery industry increased fourfold (機械工業上升四倍) and steel production increased sevenfold (鋼鐵生產上升七倍) from 1913-23. However, three economic crises that broke out in the 1920s caused economic downturn. For example, the Kanto Earthquake (關東大地震) (1923) destructed economy of Tokyo. The Banking Crisis (銀行危機) (1927) made many small banks close down. The Great Depression also significantly destructed Japanese economy. Therefore, although Japanese economy rapidly developed, it struggled in the 1920s. Japanese economic power was much weaker than European powers and the US. Subject B (1970 - 2000) Oppositely, Japanese economic development became more prosperous. Japanese economy continue to grow in the 1970s after realizing rapid growth after WWII, which expanded Japanese economic influence and power. For example, Japan became the second</p></div></div><div class="page" id="essay_p113"><div class="pagenum">Page 113</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) largest economic entity in the 1970s. Many Japanese-made industrial products exported to the world. Moreover, FDI increased to 50 billion in late 1980s. Mitsubishi Estate (三菱地所) even bought the Rockefeller Center in New York (紐約的洛克菲勒中心) in 1989. The economic prosperity also boosted the stock price. By the end of 1989, the Nikkei stock Index increased by approximately three times in 1986 to 1989.    //   Although Japan experienced ‘lost decade’ in the 1990s, she still remained the second largest economic entity. It shows that Japan’s economy was very prosperous and influential in the world. Comparison In comparison, in terms of extent of prosperity, Japanese economic development was mature in both periods. However, Japanese economy was more prosperous and influential in the period 1970 to 2000. For example, Japan became the second largest economic entity in the 1970s. Its economic power was stronger than European countries. Oppositely, Japan was weaker than European powers before WWII.</p>
+<ol class="content-list"><li class="num-item">Economic aspect</li></ol>
+<p class="prose">Subject A (1900 - 1930) Economically, Japan focused on industrial development in the period 1900 to 1930. Japan implemented industrial revolution (產業革命) in the Meiji modernization. Light-industry was very prosperous.   //   Moreover, heavy industry also developed rapidly. For example, machinery industry increased fourfold and steel production increased sevenfold from 1913-23. The rapid industrial growth accelerated development of infrastructure. Japan had constructed 3,400 miles railways, which laid down a solid foundation to the economic development. Subject B (1970 - 2000) Oppositely, Japanese economic development became more diversified in the period 1970 to 2000. Apart from industry, service industry and financial industry were also very prosperous. Japan followed Western industrial knowledge and experience to develop light-industry after WWII. Many Japan-made products exported to the world such as Television, washing machine, refrigerator, air-conditioner and car.   //  Besides, heavy-industry also developed rapidly. For example, high-speed ‘bullet train’ (子彈列車) also began service in 1964, which greatly shortened the travel time between Tokyo (東京) and Osaka (大阪) from 8 hours to 3 hours.   // tourism and financial industry were also prosperous. For example, value of Japanese stock market was the highest in Asia. Comparison In comparison, in terms of economic development, Japanese industry was prosperous in both periods. However, economic development was more diversified in the period 1970 to 2000. Japan mainly focused on industry in 1900 to 1930.</p></div></div><div class="page" id="essay_p114"><div class="pagenum">Page 114</div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p>
+<ol class="content-list"><li class="num-item">Cultural aspect</li></ol>
+<p class="prose">Subject A (1900 - 1930) Culturally, Japanese Western and traditional culture co-existed in the period 1900 to 1930. Western culture was introduced to Japan. For example, Japan engaged foreign music teacher to formulate a modern music education for Japan. Besides, Japanese government promoted Western style of oil painting. Besides, foreign religions were allowed to promote in Japan. //   Moreover, At the same time, Japanese traditional culture persisted. Although Western music was introduced to Japan, traditional music such as shamisen (三味線) and koto (日本琴) playing were still popular. Besides, traditional arts such as Kabuki (歌舞伎) and the Noh theater (能劇) still remained. Subject B (1970 - 2000) Oppositely, co-existence of Western and traditional culture continued and Japanese cultural influence was stronger in the period 1970 to 2000. Japan continued to be influenced by foreign culture after WWII. More Japanese wore Western-style clothes instead of kimono (和服). There were also many foreign museums of art in Japan.   //   Moreover, Japan became a cultural power in Asia. Japanese cultural influence was stronger. Many Asian countries or regions were affected by the Japanese pop songs. For example, half of the songs of the album of ‘Love Trap’ (愛情陷阱) which was issued by Hong Kong singer Alan Tam in 1985 were revised from Japanese pop music. Moreover, the Japanese comics and animation also spread to most of the Asian countries and affected their lifestyle such as ‘Doraemon’ (叮噹) and ‘Masked Rider’ (蒙 面超人) in 1970s, ‘Captain Tsubasa’ (足球小將) and ‘Dr. Slump’ (IQ 博士) in 1980s, ‘Detective Conan’ (名偵探柯南), ‘Chibi Maruko-Chan’ (櫻桃小丸子), ‘One Peace’ (海賊王) in 1990s. Comparison In comparison, Japan was influenced by foreign culture and preserved traditional culture in both periods. However, Japanese cultural influence was stronger in the period 1970 to 2000. Many countries were affected by Japanese culture.</p></div></div></section>
+    <footer>DSE History Study Kit · Vol 7 Japan · Essay Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

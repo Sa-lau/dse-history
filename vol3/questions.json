@@ -1,0 +1,87 @@
+{
+ "vol": "vol3",
+ "questions": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Cold War origins",
+   "q": "How far was the Cold War caused by US-Soviet ideological rivalry rather than mutual suspicion?",
+   "parts": [],
+   "a": "Ideology (capitalism vs communism) framed the conflict, but mutual suspicion (Stalin's security needs, US containment) drove actual division. Both intertwined; ideological rivalry provided the language, suspicion the trigger."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Containment",
+   "q": "Source A is Kennan's Long Telegram (1946). What policy does it recommend?",
+   "parts": [
+    "(a) Main recommendation.",
+    "(b) Why?"
+   ],
+   "a": "(a) Containment of Soviet expansion. (b) Belief USSR was inherently expansionist; use political/economic pressure, not war."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Detente",
+   "q": "'Detente (1960s-70s) reduced Cold War tension permanently.' Comment.",
+   "parts": [],
+   "a": "Detente (SALT, Helsinki) eased tension but was temporary — revived by Afghan War (1979) and Reagan's arms build-up. Not permanent; based on nuclear parity, fragile."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Cuban Missile",
+   "q": "Sources B and C on the Cuban Missile Crisis. To what extent do they agree on who won?",
+   "parts": [
+    "(a) Similarity.",
+    "(b) Difference."
+   ],
+   "a": "Similarity: both note peaceful resolution. Difference: B (US) claims US victory; C (USSR) claims Khrushchev gained promise not to invade. Shows no clear winner."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "End of CW",
+   "q": "How important was Gorbachev's reforms (glasnost/perestroika) in ending the Cold War?",
+   "parts": [],
+   "a": "Crucial — withdrew force, allowed Eastern Europe to break free (1989), ended arms race. But also economic failure and US pressure (Reagan). Gorbachev's choice to not use force was decisive."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Factors",
+   "q": "Compare the importance of military and economic factors in the Cold War.",
+   "parts": [],
+   "a": "Military (nuclear stalemate, NATO/Warsaw) prevented direct war; economic competition (burden on USSR) ultimately decided it. Economic factor more important in the long run."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Berlin",
+   "q": "Source D (1961 Berlin Wall speech). What perspective?",
+   "parts": [
+    "(a) Whose?",
+    "(b) Purpose?"
+   ],
+   "a": "(a) East German/GDR justification. (b) To stop brain drain, present as 'anti-fascist protection'; actually to halt emigration."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Detente vs confrontation",
+   "q": "Why did the Cold War alternate between confrontation and relaxation?",
+   "parts": [],
+   "a": "Driven by events: Korean/Vietnam (confrontation), Cuba (peak), SALT (relaxation), Afghanistan (confrontation again). Both sides sought advantage but feared nuclear war."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "SDI",
+   "q": "Source E on Reagan's SDI. Assess reliability.",
+   "parts": [
+    "(a) Claim.",
+    "(b) Limit."
+   ],
+   "a": "(a) US tech superiority. (b) SDI was partly bluff; Soviets feared it — useful to show psychological impact, not actual capability."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "USSR collapse",
+   "q": "To what extent was the dissolution of the USSR (1991) due to internal problems rather than Western pressure?",
+   "parts": [],
+   "a": "Mostly internal: economic stagnation, nationality tensions, failed reforms. Western pressure (arms race, ideas) accelerated but did not cause. Internal collapse was primary."
+  }
+ ]
+}

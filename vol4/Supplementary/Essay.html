@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 4 · International Cooperation — Supplementary: Essay Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 4 · International Cooperation — Supplementary: Essay Bank</h1>
+  <p class="subtitle">Model Essays · Marking Scheme Analysis · Source: Johnnyma History (English)</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>Essay Bank</h4><ul class="toc"><li><a href="#sec_essay_5">ESSAY Bank — International Cooperation</a><ul><li><a href="#sub_essay_5">HKDSE 2012 Q.5 — European cooperation achieving lasting peace</a></li><li><a href="#sub_essay_13">HKDSE 2015 — Factors promoting/hindering European unity</a></li><li><a href="#sub_essay_35">HKDSE 2022 — EU economic/political development</a></li><li><a href="#sub_essay_55">HKDSE 2021 — European integration achievements/difficulties</a></li><li><a href="#sub_essay_61">HKDSE 2023 — European integration since 1945</a></li><li><a href="#sub_essay_75">HKDSE Sample Paper — International cooperation</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_essay_5"><h2 class="bigtopic">ESSAY Bank — International Cooperation</h2><div class="subtopic" id="sub_essay_5"><h3>HKDSE 2012 Q.5 — European cooperation achieving lasting peace</h3></div><div class="page" id="essay_p5"><div class="pagenum">Page 5</div><div class="ptext"><h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">Keywords of the question: Trace and explain (追溯並解釋) Type of question: Trace and Explain Question (追溯並解釋題目) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to separate different stages and</li></ol>
+<p class="prose">⚫ Trace the development of European economic integration in the period 1948-2000: Indicate the features (特徵) of development of European economic integration and list out examples to trace the development ⚫ Explain the development of European economic integration: Explain the reasons of different stages of development of European economic integration</p>
+<ol class="content-list"><li class="num-item">Discussion of two subjects (Trace and explain) should be balanced (50:50 / 60:40)</li><li class="num-item">Student is not required to provide stance</li><li class="num-item">The period / stage student outline must have historical significance (歷史意義).</li></ol>
+<p class="prose">It means that each stage should have their own specific feature (獨特特徵), which is different with other stages. On another side, student could outline the stages by turning points (轉捩點) ⚫ 1948 – 1952: European countries started the European integration ⚫ 1952 – 1967: The Inner Six formed the ECSC in 1952. This is the first large-scale Western European economic cooperation ⚫ 1967 – 1991: The Inner Six formed the European Community in 1952 to expand the scale of economic cooperation. More and more countries joined ⚫ 1991 - 2000: The COMECON dissolved in 1991 and the European Union was formed in 1993. The Eastern European countries applied to join the European Union gradually.</p>
+<ol class="content-list"><li class="num-item">Covered topic: Development of Cold War (冷戰發展)</li></ol>
+<p class="prose">[DSE 2012 Q.5] Trace and explain the process of European economic integration in the period 1948-2000.</p></div></div><div class="page" id="essay_p6"><div class="pagenum">Page 6</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1948 – 1952 Beginning period (統合萌芽期)</strong></td>
+    <td></td>
+    <td>A) Tracing 1) Feature: This stage is the beginning of economic integration. The members had economic cooperation but not frequent. They were still exploring the direction of economic integration 2) Trace the development & provide examples to support B) Explaining 3) Explain: Why European countries would initiate economic integration</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1952 – 1967 Expansion period (統合擴張期)</strong></td>
+    <td></td>
+    <td>A) Tracing 1) Feature: This stage is the extension of economic integration. More European countries participated in the economic integration and further extended the economic cooperation 2) Trace the development & provide examples to support B) Explaining 3) Explain: Explain the reasons of the new stage</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1967 - 1991 Consolidation period (統合鞏固期)</strong></td>
+    <td></td>
+    <td>A) Tracing 1) Feature: The economic integration became more mature in this period and the cooperation expanded to other areas, which further consolidated the economic integration 2) Trace the development & provide examples to support B) Explaining 3) Explain: Explain the reasons of the new stage</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1991 – 2000 Mature period (統合成熟期)</strong></td>
+    <td></td>
+    <td>A) Tracing 1) Feature: Eastern European countries started to begin economic cooperation with Western Europe in this period. Many Eastern Europe joined European Union (EU) (歐盟). The economic integration became more and more mature 2) Trace the development & provide examples to support B) Explaining 3) Explain: Explain the reasons of the new stage</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p7"><div class="pagenum">Page 7</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1st period: 1948 – 1952: Beginning period (統合萌芽期)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>Tracing</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The first stage is the beginning period (統合萌芽期) in 1948 – 51. Feature This stage is the beginning of economic integration. The members had economic cooperation but not frequent. They were still exploring the direction of economic integration. Development + Examples For Western Europe, they formed the Organization for European Economic Cooperation (OEEC) (歐洲經濟合作組織) in 1948 with the US to allocate USD 13 billion financial aid of the Marshall Plan and promoted the trade. Moreover, Netherlands, Belgium and Luxembourg formed the Benelux (比荷盧聯盟) to encourage the movement of goods, capital and people. // Oppositely, For Eastern Europe, the USSR formed the COMECON (經濟互助委員 會) with Eastern Europe in 1949 to allocate the financial aid of the Molotov Plan to assist the economic recovery. The USSR adopted planned economy. For example, it provided raw material to Eastern Europe for production to exchange for industrial products. // It reflects that both of Eastern and Western Europe were exploring and only had limited cooperation. For example, the OEEC only aimed to allocate the financial aid of the Marshall Plan.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Explaining</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>There are three causes for this period. Firstly, the post-war economic destruction caused the economic cooperation. WWII brought serious economic destruction to European countries. It made the European countries to initiate economic integration to recover the economy such as Benelux Union Secondly, outbreak of the Cold War also encouraged the economic cooperation. In order to expand the influence in Western Europe and enhance the economic power of Western Europe to combat against Communism, OEEC was established to allocate the aid of Marshall Plan. Moreover, Soviet Union determined to expand economic influence in Eastern Europe to combat against expansion of capitalism. COMECON therefore was established. The third one is preserving the world peace. After horrible experience of WWII, the European</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p8"><div class="pagenum">Page 8</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2nd period: 1952 – 1967: Expansion period (統合擴張期)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>Tracing</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The second stage is expansion period (統合擴張期) in 1952 – 66. Feature This period is the extension of economic integration. More European countries participated in the economic integration and further extended the economic cooperation. Development + Examples For Western Europe, the Inner Six formed the European Coal and Steel Community (ECSC) (歐洲煤鋼共同體) in 1952 to remove the internal tariff on coal and steel to promote the trade. The European Economic Community (歐洲經濟共同體) was also formed in 1958 to extend the cooperation to another area such as implementation of common agricultural policy in 1962. On another side, the Outer Seven also established the European Free Trade Association (EFTA) in 1960 to reduce the tariff of member states and promote the trade. // It shows that Western European economic cooperation expanded to two major organizations. // For Eastern Europe, Soviet Union further tightened the economic cooperation with Eastern European countries. Khrushchev implemented diversified economic development in Eastern Europe, allowing them to develop their own economic policies and cooperated together. It significantly enhanced the production and trade of Eastern European countries. For example, the trade of the COMECON rose from RUB 3 billion (盧布) in 1950 to 23 billion in 1964. // It reflects that both of Eastern and Western Europe also extended to wider cooperation.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Explaining</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>There are three causes for the expansion. Firstly, effort of France also extended the economic integration. In order to improve the relationship with West Germany and reduce the reliance on the US, Jean Monnet (莫奈), French Economist and Robert Schuman (舒曼), French Foreign Minister proposed to establish a European economic organization, which accelerated the establishment of the ESCS in 1952. Secondly, effort of Britain also extended the economic integration. Britain did not join the EEC and decided to establish the EFTA in 1960 with other members of Outer Seven because she did not want to give up the economic benefit with the Commonwealth and sovereignty. Thirdly, the economic effectiveness extended the economic cooperation. For example, financial aid of the Marshall Plan was effectively allocated by the OEEC, which successfully recovered the economy of Western European countries. It encouraged the Western Europe to further cooperate. Moreover, the success of ECSC also encouraged the Inner Six to form the EC. // Besides, the USSR also strengthened economic cooperation with the COMECON members due to its success. For example, the trade of the COMECON rose from RUB 3 billion (盧布) in 1950 to 23 billion in 1964.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p9"><div class="pagenum">Page 9</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3rd period: 1967 – 1991: Consolidation period (統合鞏固期)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>Tracing</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The third period is consolidation period (統合鞏固期) in 1967 – 90. Feature The economic integration became more mature in this period and the cooperation expanded to other areas, which further consolidated the economic integration. Development + Examples For Western Europe, the Inner Six combined the ECSC, the EEC and the EURATOM (歐洲原子能共同體) to the Economic Community (EC) in 1967 to set a common external tariff and promote the trade and economic integration. Many policies were implemented to consolidate the cooperation. For example, the Exchange Rate Mechanism (匯率機制) was introduced in 1979 to link the currency of member states to stabilize currency and pave the way for the monetary integration. The Single European Act (單一歐洲法案) was also signed in 1986 to promote the common market (共同市場). Besides, More Western European countries joined the EC in this period. For example, Britain, Denmark and Ireland joined in 1973, Greece joined in 1981 and Spain and Portugal joined in 1986. It further consolidated the economic integration of Western Europe. // Oppositely, For Eastern Europe, the USSR tightened the economic cooperation with Eastern European countries. For example, the International Bank for Economic Co-operation (國際經濟合作銀行) was established in 1964 to provide more financial aid to the members. A resolution was also passed in 1971 to require the member states achieve integration stage by stage in 15 to 20 years, including production, technology, foreign trade and currency.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Explaining</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>There are three causes for the consolidation. The first cause is effectiveness of the EEC. The EEC was very successful and brought enormous economic benefits to the Inner Six. For example, the EEC became the world’s largest exporter of raw material (原料出口組織) after 5 years of establishment. It encouraged the ； to further integrate. Secondly, the performance of the EFTA was less successful than the EEC. For example, the GNP of the EFTA members was only 2/3 of the EEC. Therefore, the success of the EC attracted the member states of the ETFA to join the EC. For example, Britain, Denmark and Ireland joined EC in 1973. Thirdly, Leonid Brezhnev, the USSR leader, would like to strengthen the control over the Eastern Europe. Therefore, he promoted closer economic cooperation with Eastern Europe such as establishing the International Bank for Economic Co-operation (國際經濟合作銀行) in 1964.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p10"><div class="pagenum">Page 10</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4th period: 1991 – 2000: Mature period (統合成熟期)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>Tracing</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The fourth stage is mature period (1991 - 2000) (統合成熟期). Feature Eastern European countries started to begin economic cooperation with Western Europe in this period. Many Eastern Europe joined European Union (EU) (歐盟). The economic integration became more and more mature. Development + Examples The members of the EC sighed the ‘Maastricht Treaty’ (馬城條約) in 1992. The EC changed to the European Union (EU) in 1993, which further expanded the economic cooperation. For example, the single market was introduced in 1993, which further promoted free movement of goods, capital, labor and service. Besides, the ‘Schengen Agreement’ (申根公約) was effective in 1995 to abolish border checks and promote the free movement of people. Moreover, the EURO (歐元) was introduced in 1999 to replace the currency of the member states to promote the internal trade and reduce the fluctuation of currency. // Moreover, more and more countries joined the EU. For example, Sweden, Finland and Austria joined in 1995, which made the development of the EU more mature.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Explaining</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>There are two causes for this period. Firstly, the effectiveness of the EU encouraged the member states to expand the cooperation. The success of integration strengthened the confidence of Western Europe and encouraged them to implement more policies for economic integration such as introduction of the single market (1993), the ‘Schengen Agreement’ (1995) and the EURO in 1999. Secondly, the dissolution of the USSR encouraged Eastern Europe to cooperate with Western Europe. The democratic movement of Eastern Europe overturned the rule of communist government. COMECON (經濟互助委員會) even dissolved in 1991. Without the control of the USSR, Eastern Europe tightened the relations with the Western Europe and applied to join EU to boost the economic development. Therefore, the economic integration became more mature and moved to integration between Western and Eastern Europe.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p11"><div class="pagenum">Page 11</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>II. R</th>
+    <th>equirement of question (題目要求)</th>
+  </tr>
+</table>
+<h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">Keywords of the question: Less dependent (日益減少) and more autonomous (日 益自主) Type of question: Trend Question (趨勢題目)</p>
+<ol class="content-list"><li class="num-item">The question requires student to discuss whether the European countries</li></ol>
+<p class="prose">became less and less dependent on the assistance of the US and the USSR, and became more and more autonomous in the period.</p>
+<ol class="content-list"><li class="num-item">Since the question is trend question, students should periodize different stages to</li></ol>
+<p class="prose">explain the development and compare. (Whether European countries became less and less dependent on the assistance of the US and the USSR, and became more and more autonomous)</p>
+<ol class="content-list"><li class="num-item">Since the question covers Western Europe and Eastern Europe, student should</li></ol>
+<p class="prose">discuss separately and keep it balanced (50:50 / 60:40)</p>
+<ol class="content-list"><li class="num-item">Stance</li></ol>
+<p class="prose">⚫ Agree: Western and Eastern European countries became less and less dependent on the assistance of the US and the USSR, and became more and more autonomous ⚫ Not agree: Western and Eastern European countries did not become less and less dependent on the assistance of the US and the USSR, and more and more autonomous ⚫ Partly agree: Only Western or Eastern European countries did not become less and less dependent on the assistance of the US and the USSR, and more and more autonomous</p>
+<ol class="content-list"><li class="num-item">Covered topic: Development of European economic integration and role of the</li></ol>
+<p class="prose">US and the USSR [DSE2015 Q.6] ‘In the period 1945-2000, European countries became less dependent on the superpowers and more autonomous in their economic cooperation.’ Do you agree? Justify your view.</p></div></div><div class="page" id="essay_p12"><div class="pagenum">Page 12</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: I agree with the statement</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1st period: 1945 – 51</strong></td>
+    <td></td>
+    <td>1) Development of Western Europe Very dependent on the US and lack of autonomy 2) Development of Eastern Europe Very dependent on the USSR and lack of autonomy</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 2nd period: 1952 – 90</strong></td>
+    <td></td>
+    <td>1) Development of Western Europe: Gradually reduce dependence on the US and became more autonomous & Comparison: Compare with last period 2) Development of Eastern Europe: Gradually reduce dependence on the USSR and became more autonomous & Comparison: Compare with last period</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 3rd period: 1991 – 2000</strong></td>
+    <td></td>
+    <td>1) Development of Western Europe: Gradually reduce dependence on the US and became more autonomous & Comparison: Compare with last period 2) Development of Eastern Europe Gradually reduce dependence on the USSR and became more autonomous & Comparison: Compare with last period</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_13"><h3>HKDSE 2015 — Factors promoting/hindering European unity</h3></div><div class="page" id="essay_p13"><div class="pagenum">Page 13</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1) Introduction The WWII brought serious economic destruction to Europe. Moreover, the US and the USSR expanded the influence in Europe after outbreak of the Cold War. It made European countries launch the economic integration. I agree with the statement and would explain in the following passage by dividing into 3 periods, which are 1945 – 51, 1952 – 90, 1991 – 2000.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>First period: 1945 – 1951</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) First period (1945 - 51): European countries were very dependent on the US and the USSR The first period is 1945 – 51. European countries were very dependent on the US and the USSR. For Western Europe, the US introduced the Marshall Plan in 1947 to provide USD 13 billion financial assistance to the Western Europe. Due to the serious economic destruction of the WWII, the Western Europe was very dependent on the financial aid. // Moreover, the US also formed the Organization for European Economic Cooperation (OEEC) with the Western European countries to distribute the aid of Marshall Plan. Since the US was the leader of forming the OEEC, it shows that the Western Europe was very dependent on the US. For Eastern Europe, the USSR introduced the Molotov Plan in 1947 to provide financial aid to the Eastern Europe to counter the expansion of the Marshall Plan. Due to the serious economic destruction of the WWII, the Eastern Europe was very dependent on the financial aid. // Moreover, the USSR formed the COMECON in 1949 to distribute the Molotov Plan to assist the post-war economic recovery of Eastern Europe. Therefore, Eastern Europe was very dependent on the USSR.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p14"><div class="pagenum">Page 14</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Second period: 1952 – 1990</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4) Second period (1952 - 90): European countries were less dependent on the US and the USSR The second period is 1952 - 90. European countries were less dependent on the US and the USSR. For Western Europe, they gradually recovered from the destruction of the WWII after receiving the financial aid of the Marshall Plan and starting economic integration. The economic cooperation of Western Europe did not have participation of the US in this period. It shows that they were less dependent. For example, the Inner Six formed the European Coal and Steel Community (ECSC) (歐洲煤鋼共同體) in 1952 and formed the European Economic Community (歐洲經濟共同體) in 1958. Moreover, the Outer Seven established the European Free Trade Association (EFTA) in 1960. Inner Six also formed the Economic Community (EC) in 1967 to fix the external tariff and further promote the economic integration. The member bases continuously expanded. For example, Britain, Denmark and Ireland joined in 1973. // Comparison In comparison with the previous period, the economic cooperation was very successful without the participation of the US. For example, industrial production of Western countries accounted for 25% and the trade accounted for 40% of the global trade in 1960. For Eastern Europe, they gradually recovered from the destruction of the WWII after receiving the financial aid of the Molotov Plan and starting economic integration. For example, the trade among the member states in the COMECON was increased from RUB 3 billion in 1950, to RUB 23 billion in 1964 and 36 billion in 1971. // Comparison In comparison with the previous period, the economy of the Eastern Europe recovered quickly because of the economic cooperation of the COMECON. Therefore, they were less dependent on the USSR.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p15"><div class="pagenum">Page 15</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>5) Second period (1945 - 51): European countries became more autonomous Moreover, the European countries became more autonomous. For Western Europe, they promoted the internal trade and set a common external tariff in the organization. It shows that they became more autonomous. Moreover, the Western European countries formulated schedule to implement different policies. For example, the Common Agricultural Policy (共同農業政策) was introduced in 1962 to promote the agriculture. The Exchange Rate Mechanism (匯率機制) was also introduced in 1979 to link the currency of member states to stabilize the currency and promote the trade. // Comparison In comparison with the previous period, the above development and policies were formulated and introduced by the Western Europe themselves without the participation of the US. Therefore, they became more autonomous. For Eastern Europe, they also became more autonomous. Although the COMECON was controlled by the USSR, they would oppose the policies of the USSR. For example, Khrushchev proposed the specialization policy but Eastern Europe rejected. Moreover, Leonid Brezhnev implemented single economic entity in 1970s but Eastern Europe was not interested and oppositely tightened the trading partnership with the Western Europe countries. The trade volume from 1970 to 1984 increased by 6.2 times. // Comparison In comparison with the previous period, the Eastern Europe did not blindly follow the order and instruction of the USSR. It shows that they became more autonomous.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Third period: 1991 – 2000</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) Third period (1991 – 2000): European countries were less dependent on the US and the USSR The second period is 1991 - 2000. European countries were less dependent on the US and the USSR. For Western Europe, they formed the European Union (EU) in 1993 to further promote the economic development because the economic integration was successful. The economic power of the EU was strong. It became one of the largest economic entities in the world and could challenge the US. For example, the GDP of the EU exceeded the US and became the first in the world in 2003. Britain, Italy, France and Germany, the four major member states in the EU, were the members of G8. // Comparison In comparison with the previous period, the economic power of the EU was very strong. It was not only independent but also challenged the US. Therefore, they became less dependent. For Eastern Europe, the COMECON was dissolved in 1991. The economic relations between the Eastern Europe and the USSR greatly weakened. Therefore, they became less dependent on the USSR. Moreover, the Eastern Europe tightened the economic relations with Western</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p16"><div class="pagenum">Page 16</div><div class="ptext"><p class="prose">Europe. For example, Poland and Hungary proposed the to join the EU in 1994.    // Comparison In comparison with the previous period, the USSR could no longer control the Eastern Europe via the COMECON. The Eastern Europe also further cooperated with the Western Europe. Therefore, they became less dependent.</p>
+<ol class="content-list"><li class="num-item">Third period (1991 - 2000): European countries became more autonomous</li></ol>
+<p class="prose">Moreover, the European countries became more autonomous. For Western Europe, they further strengthened the cooperation. For example, single market was introduced in 1993, which further promoted free movement of goods, capital, labor and service. The Schengen Agreement (申 根公約) became effective in 1995 to abolish border checks and promote the free movement of people. Besides, the EURO was introduced in 1999 to replace the currency of most of the member states.   //   Comparison In comparison with the previous period, the European countries became more autonomous and could decide not to implement the policies of the EU. For example, Britain did not replace their currency with the EURO. It shows that they became more autonomous. For Eastern Europe, the power of Russia greatly weakened after the dissolution of the USSR, it could no longer control the Eastern Europe. The Eastern Europe also overturned the communist government in late 1980s and were no longer the Soviet satellite states.    // Comparison In comparison with the previous period, the Eastern Europe got rid of the control of the USSR after the rapid change of the Eastern Europe. The USSR could no longer control the Eastern Europe by the COMECON. Therefore, the they became more autonomous.</p>
+<ol class="content-list"><li class="num-item">Conclusion</li></ol>
+<p class="prose">To conclude, the above three periods show that European countries gradually reduced the reliance on the US and the USSR and became more autonomous. Therefore, I agree with the statement.</p></div></div><div class="page" id="essay_p17"><div class="pagenum">Page 17</div><div class="ptext"><p class="prose">Sample 6F from HKEAA: 22/25, 13/15</p></div><div class="figure"><img src="../images/essay_p17_168.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p17_169.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p18"><div class="pagenum">Page 18</div><div class="figure"><img src="../images/essay_p18_174.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p19"><div class="pagenum">Page 19</div><div class="figure"><img src="../images/essay_p19_179.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p20"><div class="pagenum">Page 20</div><div class="figure"><img src="../images/essay_p20_184.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p21"><div class="pagenum">Page 21</div><div class="figure"><img src="../images/essay_p21_189.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p22"><div class="pagenum">Page 22</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: Economic cooperation in Eastern Europe was dominated by a superpower (USSR) ◼ Subject B: Economic cooperation in Western Europe was NOT dominated by a superpower (USA) Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: Economic cooperation in Eastern Europe was dominated by a</li></ul>
+<p class="prose">superpower (USSR)</p>
+<ul class="content-list"><li>Subject B: Economic cooperation in Western Europe was NOT dominated</li></ul>
+<p class="prose">by a superpower (USA)</p>
+<ul class="content-list"><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree / partly agree with the statement</li><li>Agree: Agree with subject A and subject B</li><li>Not agree: Not agree with subject A and subject B</li><li>Partly agree: Agree with subject A and disagree with subject B  //</li></ul>
+<p class="prose">Disagree with subject A and agree with subject B</p>
+<ul class="content-list"><li>However, student should agree with this statement in this question</li><li class="num-item">Covered topic: Development of European economic integration</li></ul>
+<p class="prose">[HKDSE 2016 Q.5] ‘Economic cooperation in Eastern and Western Europe adopted different models: while economic cooperation in Eastern Europe was dominated by a superpower that was not the case in Western Europe.’ Do you agree? Explain your view with reference to the period 1945-2000.</p></div></div><div class="page" id="essay_p23"><div class="pagenum">Page 23</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Introduction: I agree with the statement</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Period of Stalin: Eastern European countries became the Soviet Satellites states after WWII. USSR established Soviet Satellites states and controlled their economic development</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Period of Khrushchev</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Period of Leonid Brezhnev</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Period of Gorbachev</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Economic cooperation in Western Europe was NOT dominated by a superpower (USA)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> The aim of economic integration of Western Europe is to encourage the trade of members to achieve mutual benefits.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> USA only played an economic assistant and did not control the development of economic integration</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> The legislative procedure was discussed and decided by European Parliament (歐洲議會) and European Council (歐洲理事會) to avoid domination of single country</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> The members of Western European economic cooperation had the power of not adopting the policies. It reflects that to certain extent they had sovereignty and were not controlled</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p24"><div class="pagenum">Page 24</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">Outbreak of the Cold War and post-war economic destruction encouraged the European countries to start the economic integration. However, Western and Eastern Europe adopted two different models. Therefore, I agree with the statement. I will explain by Eastern and Western Europe separately.</p>
+<h5 class="sub-header">A) Eastern Europe (東歐國家)</h5>
+<ol class="content-list"><li class="num-item">Eastern Europe</li></ol>
+<h4 class="sec-header">I would discuss how Eastern European countries were controlled by the USSR.</h4>
+<p class="prose">For the period of Stalin, Eastern European countries became the Soviet satellites states after the WWII. The USSR controlled their economic development. For example, the Polish People&#x27;s Republic (波蘭人民共和國) was established in 1944. Germany was split into East Germany and West Germany after the outbreak of the Berlin Blockade, the German Democratic Republic (德意志民主共和國) was established in 1949 and became the Soviet satellites states. It shows that they were politically controlled by the USSR, they were also controlled economically by the USSR until collapse of the Warsaw Pact and dissolution of the COMECON in 1991.</p>
+<ol class="content-list"><li class="num-item">Eastern Europe: Period of Stalin</li></ol>
+<p class="prose">Secondly, the economic cooperation of Eastern Europe was controlled by the USSR. The Eastern Europe became the Soviet satellites states after the WWII. In order to counter the Capitalist expansion and expand the economic influence to Eastern Europe, the USSR established the COMECON (經濟互助委員會) in 1949 to allocate the financial aid of Molotov Plan (莫洛托夫計劃). In the COMECON, USSR dominated the economic policies and development. Planned economy was implemented. For example, USSR mainly provided raw material to member states for their economic reconstruction. In return, other member states provided industrial products to Soviet Union. It reflects that Eastern Europe was controlled by USSR. [HKDSE 2016 Q.5] ‘Economic cooperation in Eastern and Western Europe adopted different models: while economic cooperation in Eastern Europe was dominated by a superpower that was not the case in Western Europe.’ Do you agree? Explain your view with reference to the period 1945-2000.</p></div></div><div class="page" id="essay_p25"><div class="pagenum">Page 25</div><div class="ptext"><ol class="content-list"><li class="num-item">Eastern Europe: Period of Khrushchev</li></ol>
+<p class="prose">For the period of Khrushchev (1953 - 64), Eastern Europe was still dominated by the USSR. For example, Khrushchev adopted the diversified economic development and allowed diversified economic development of Eastern Europe. It significantly enhanced the volume of trade and production level. For example, the trade among the member states in COMECON rose from RUB 3 billion in 1950 to 23 billion in 1964. It shows that the development of dominated by the USSR.</p>
+<ol class="content-list"><li class="num-item">Eastern Europe: Period of Leonid Brezhnev</li></ol>
+<p class="prose">For the period of Leonid Brezhnev (1964 - 1982), Eastern Europe was still dominated by the USSR. He further adopted economic integration and enhanced the trade of members in the COMECON. For example, the trade among the member states in the COMECON rose from RUB 23 billion in 1964 to 36 billion in 1971. Moreover, a resolution was passed in 1971 to require the member states achieve integration stage by stage in 15 to 20 years, including production, technology, foreign trade and currency. It shows that the development of dominated by the USSR.</p>
+<ol class="content-list"><li class="num-item">Eastern Europe: Period of Gorbachev</li></ol>
+<p class="prose">For the period of Gorbachev (1985 - 91), he continued dominating the economic development of the COMECON. He shifted the cooperation of COMECON from industry to technology and hoped to narrow the technological gap with U.S. A resolution was passed in 1985 to require the member states to tighten cooperation in Computer application (電腦應用), Atomic Energy (原子能) and Biotechnology (生物科技) sector. Someone thinks that Eastern Europe had its autonomy and was not controlled by USSR. For example, Khrushchev proposed concentrating production policy but was rejected by Eastern Europe. They also enhanced the trade with Western Europe. For example, the trade with the EEC has risen 6.2 times by 1984 compared to the volume in 1970. However, like mentioned above, they were still controlled by USSR and only had limited economic autonomy. They needed to follow the economic direction of USSR. Therefore, they were controlled by USSR.</p></div></div><div class="page" id="essay_p26"><div class="pagenum">Page 26</div><div class="ptext"><h5 class="sub-header">B) Western Europe 西歐國家</h5>
+<ol class="content-list"><li class="num-item">Western Europe</li></ol>
+<p class="prose">Oppositely, the model of economic cooperation of Western Europe was different from Eastern Europe. They were not controlled by any one superpower. Firstly, the economic organizations formed by the Western Europe did not have the participation of the US since the establishment of the ECSC in 1952. Therefore, it was not controlled by the US. For example, the Inner Six formed the ECSC in 1952, the EEC in 1958 and the EC in 1967. Oppositely, the Outer Seven formed the EFTA in 1960. The above economic organizations did not have the participation of the US. It shows that they were not controlled by the US.    //   Moreover, the member bases continuously expanded. For example, Britain, Denmark and Ireland joined in 1973, Greece joined in 1981 and Spain and Portugal joined in 1986. After that, the EU was formed in 1993. The economic power of the EU was very strong and even became a competitor of the US. It shows that the economic integration of Western Europe in early 1950s was not controlled by the US, which was different with the Eastern Europe.</p>
+<ol class="content-list"><li class="num-item">Western Europe</li></ol>
+<p class="prose">Secondly, USA only played an economic assistant and did not control the development of economic integration. For example, the US implemented the Marshall Plan in 1947 to provide USD 13 billion economic assistance to Western Europe to recover the economic development and combat against the Communist expansion. Therefore, the US only determined to assist the economic recover of Western Europe to counter the Communist expansion and did not control the economic integration of Europe. The US also did not participate in economic integration of the Western Europe after early 1950s. Therefore, Western European countries were not controlled by US.</p>
+<ol class="content-list"><li class="num-item">Western Europe</li></ol>
+<p class="prose">Thirdly, the legislative procedure was discussed and passed by the European Parliament (歐洲議會) and the European Council (歐洲理事會) to avoid domination of a single country. The European Parliament was established in the EEC in 1958. Different member states were entitled to vote for the issue and policies. Moreover, the people of member states were even entitled to elect the members of the European Parliament directly in 1979. The meeting was held in Strasbourg (斯特拉斯堡). The members discussed the work and provided suggestion to the EC. Although the seats of the member states were not equal, no single country had absolute domination. Moreover, all members had the right to vote and express their opinion. It avoided centralization of power of a single country. Moreover, every member state was entitled to appoint a representative to attend the meeting of the European Council (歐洲理事會)</p></div></div><div class="page" id="essay_p27"><div class="pagenum">Page 27</div><div class="ptext"><p class="prose">to discuss the policies and participate in the legislative procedure. It reflects that the economic cooperation of Western Europe was not controlled by a single superpower.</p>
+<ol class="content-list"><li class="num-item">Western Europe</li></ol>
+<p class="prose">Fourthly, the Western European countries were autonomous of not adopting the policies. It reflects that they were not controlled by a single country or the organization. For example, Britain withdraw from the Exchange Rate Mechanism (匯率機制) in 1992 because she did not support the policy. Moreover, the EURO was introduced in 1999 to replace the currency of other 11 member states but Britain, Sweden and Denmark did not introduce. It reflects that the Western European countries could remain the sovereignty to a certain extent. If they did not agree with the policies, they could oppose. It reflects that they were not controlled by a single superpower. Someone says that the economic cooperation of Western Europe was dominated by the US in the late 1940s. Therefore, they were controlled by one superpower. I do not agree. Although the US established the OEEC with other Western Europe in 1948, the main purpose was to allocate the USD 13 billion financial aid of the Marshall Plan and enhance the economic power of Western Europe to counter the communist expansion. The purpose was not controlling the Western Europe. Moreover, the Western European countries established other forms of cooperation without participation of the US such as establishing the Benelux, the ECSC and the ETFA. They were not controlled by the US. It reflects that the economic cooperation was not controlled by one superpower.</p>
+<ol class="content-list"><li class="num-item">Conclusion</li></ol>
+<p class="prose">To conclude, the USSR dominated the development of the COMECON. The Eastern European countries could only follow the economic plan formulated by the USSR Therefore, I agree that economic cooperation of Eastern Europe was controlled by the USSR. Oppositely, Western Europe was not controlled by the US or any other single country.</p></div></div><div class="page" id="essay_p28"><div class="pagenum">Page 28</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: Impact of the North Atlantic Treaty Organization on development of Europe ◼ Subject B: Impact of the European Community on development of Europe Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: Impact of the North Atlantic Treaty Organization on</li></ul>
+<p class="prose">development of Europe</p>
+<ul class="content-list"><li>Subject B: Impact of the European Community on development of Europe</li><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student is NOT required to provide the stance</li><li class="num-item">Covered topic: Cold War (NATO) &amp; European economic integration (European</li></ul>
+<p class="prose">Community)</p>
+<ol class="content-list"><li class="num-item">Special wordings of the question:</li></ol>
+<p class="prose">⚫ Be careful of the period of question: Second half of the 20th century (1951 -</p>
+<ol class="content-list"><li class="num-item">: The arguments and examples should cover the whole period of question.</li></ol>
+<p class="prose">⚫ Impact: Both of positive and negative impacts should be discussed. [DSE 2021 Q.5] Examine the impact of the North Atlantic Treaty Organization and the European Community on the historical development of Europe in the second half of the 20th century.</p></div></div><div class="page" id="essay_p29"><div class="pagenum">Page 29</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. 拆 POINT</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction:</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect<br>⚫ Formation of the NATO spilt Europe into two opposing military camps and threatened the peace<br>⚫ Formation of the NATO also maintained the balance of power and peace</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political aspect<br>⚫ Formation of the NATO improved relations of Western Europe and maintained peace<br>⚫ after end of the Cold War in 1991, some of former Soviet Union Republics and Eastern European countries joined the NATO, which promoted the peace</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect Formation of the NATO reduced the military spending of European countries, which boosted their economic recovery and development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Diplomatic aspect formation of the NATO enlarged the gap of military strength between the US and the Western Europe. They relied on the protection of the US which made them lose the diplomatic and military independence</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Impact of European Community (歐洲共同體)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect Formation of the European Community promoted the European economic development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political aspect<br>⚫ The European Community improved the relations of Western Europe and promoted European peace<br>⚫ The European Community promoted more complete cooperation in other aspects to further promote integration<br>⚫ The European Community caused political struggles. Some member states were not satisfied with the policies of Economic Community and Economic Union</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect The European Community enhanced the international status of European countries</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p30"><div class="pagenum">Page 30</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I would explain the impact of the NATO and the European Community on development of Europe in</h4>
+<p class="prose">the second half of the 20th century separately in below ESSAY.</p>
+<h5 class="sub-header">A) NATO (北大西洋公約組織)</h5>
+<ol class="content-list"><li class="num-item">NATO: Military aspect</li></ol>
+<h4 class="sec-header">I would explain the impact of the NATO first. In military aspect, formation of the NATO spilt</h4>
+<p class="prose">Europe into two opposing military camps and threatened the world peace. The Berlin Blockade reflects the aggression of the USSR on Europe. Therefore, the US formed the NATO with other Western European countries in 1949 to counterbalance the military threat of the USSR and communist bloc in 1949. The USSR faced the increasing military threat from the NATO and applied to join the NATO in 1954 but rejected. Therefore, it formed the Warsaw Pact in 1955 to countercheck the NATO. It therefore spilt Europe into two opposing military camps and intensified the hostility, which threatened the world peace.   //   However, the formation of the NATO also maintained the balance of power and peace. Since the formation of the NATO only aimed to protect the national safety of member states. For example, the treaty stated that members would provide military support to the member state which was subject to armed attack. Therefore, it is defensive and would not embolden the aggression of European countries.   //   Moreover, although formation of Warsaw Pact spilt Europe into two opposing camps, it could maintain the balance of power and European peace because the power of the NATO and the Warsaw Pact was balanced.</p>
+<ol class="content-list"><li class="num-item">NATO: Political aspect</li></ol>
+<p class="prose">In political aspect, formation of the NATO improved relations of Western Europe and maintained peace. Franco-German relations was hostile before WWII. Although Germany was spilt into 4 occupied zones after WWII, the European countries concerned the restoration of Nazism and military expansion of Germany. However, since Germany joined the NATO in 1955 as ally with Western European countries, it greatly relieved their hostility and mistrust, improved their relations and maintained peace.    //    Moreover, after end of the Cold War in 1991, some of former Soviet Union Republics and Eastern European countries joined the NATO, which promoted the peace. For example, the NATO signed ‘Partnership for Peace’ (和平夥伴關係方案) with other states in Europe and the former Soviet Union in 1994. Hungary, Poland, and the Czech Republic also joined the NATO in 1999. [DSE 2021 Q.5] Examine the impact of the North Atlantic Treaty Organization and the European Community on the historical development of Europe in the second half of the 20th century.</p></div></div><div class="page" id="essay_p31"><div class="pagenum">Page 31</div><div class="ptext"><ol class="content-list"><li class="num-item">NATO: Economic aspect</li></ol>
+<p class="prose">In economic aspect, formation of the NATO reduced the military spending of European countries, which boosted their economic recovery and development. The US was one of founding members of the NATO. Formation of the NATO means that European countries were protected by ‘Nuclear Umbrella’ (核保護傘) and military assistance of US. For example, 400,000 US troops were stationed in Europe in 1962. Since US is the most powerful country, it could guarantee the national safety of Europe and made them reduce the military spending. For example, the military spending of most of the NATO member states is less than 2% of GDP. Therefore, they could invest more resources on the economic recovery and development.</p>
+<ol class="content-list"><li class="num-item">NATO: Diplomatic aspect</li></ol>
+<p class="prose">In diplomatic aspect, formation of the NATO enlarged the gap of military strength between the US and Western Europe. They relied on the protection of the US which made them lose the diplomatic and military independence. After the formation of the NATO, Western Europe greatly reduced the military spending and enlarged the gap of military strength between the US and Western Europe. Therefore, some of European countries concerned that they would lose the diplomatic and military autonomy. For example, Charles de Gaulle (戴高樂) proposed ‘Gaullism’ (戴高樂主義) in 1960s to enhance the national independence and reduce the reliance towards the US. Therefore, France developed nuclear weapons in 1960 and withdrew from the NATO (北約) in 1966.   // Moreover, the NATO member states had to send troops for military execution, which might weaken their military independence. For example, the NATO member states sent troops to intervene in Bosnian War (波斯尼亞戰爭) in 1992 to support the US.</p>
+<h5 class="sub-header">B) European Community (歐洲共同體)</h5>
+<ol class="content-list"><li class="num-item">European Community: Economic aspect</li></ol>
+<p class="prose">After explaining the impact of the NATO, I would discuss the impact of European Community on Europe below. In economic aspect, the formation of the European Community promoted the European economic development. The European Community proposed to reduce and even abolish the internal tariff of member states, which promoted the trade and economic development. Moreover, the economic scale of the European Community enlarged after more countries joined. For example, Britain, Denmark and Ireland joined in 1973. Spain and Portugal joined in 1986. It further enlarged the economic cooperation. For example, the GDP of Britain increased by 3 times in 1992 compared to 1950. France and Germany even increased by 4 times. Moreover, European Union became one of the largest economic entities. Per capita income (人均收入) of European Union was higher than US. Britain, France, Germany and Italy also became the members of G8 (八大工業國). It shows that the establishment of European Community promoted the economic development.   //   Moreover, European Community introduced policies to promote the development of different industries. For</p></div></div><div class="page" id="essay_p32"><div class="pagenum">Page 32</div><div class="ptext"><p class="prose">example, Common Agricultural Policy (共同農業政策) promoted the agricultural development of the member states.</p>
+<ol class="content-list"><li class="num-item">European Community: Political aspect</li></ol>
+<p class="prose">In political aspect, the European Community improved the relations of Western Europe and promoted European peace. The European Community was formed by European Economic Community (歐洲經濟共同體), the EURATOM and the European Coal and Steel Community (ECSC). One of the aims of the ECSC is to improve relations of Germany and France. For example, Robert Schuman (舒曼), French Foreign Minister declared the aim of ECSC is to ‘make war not only unthinkable but materially impossible’. It greatly improved the Franco-German relations and made wars avoidable. Therefore, it was effective in maintaining European peace.   //   Moreover, the European Community promoted more complete cooperation in other aspects to further promote integration (進一步統合). For example, the ‘Social Chapter’ (社會約章) was implemented in 1993 to improve the working conditions of workers. Moreover, the Schengen Agreement (申根公 約) became effective in 1995 to abolish border checks and promote the free movement of people. Besides, the EURO was introduced in 1999 to replace the currency of 11 member states to promote the monetary integration.    //   However, the European Community caused political struggles. Some member states were not satisfied with the policies of the Economic Community and the Economic Union. For example, Denmark and Britain disagreed to strengthen the power of European Parliament in the ‘Single European Act’ (單一歐洲法案). Moreover, Britain, Sweden and Denmark disagreed with the introduction of the EURO (歐元) in 1999.</p>
+<ol class="content-list"><li class="num-item">European Community: Diplomatic aspect</li></ol>
+<p class="prose">Finally, in diplomatic aspect, the European Community enhanced the international status of European countries. The US and the USSR became the two superpowers after the WWII, the international status and influence of European countries greatly declined. However, the rapid economic growth and economic power after economic integration enhanced international status and influence of Europe. Moreover, the Common Foreign and Security Policy (歐盟共同外交與安全政 策) was established in 1993 to implement common diplomatic policies, which made Europe more united and further enhanced their international status. For example, the EC admitted the independence of Slovenia (斯洛文尼亞) after Ten day war (十日戰爭) in 1991. The EC also intervened to reach an armistice with both sides to resolve the problems of Yugoslav Civil War.</p></div></div><div class="page" id="essay_p33"><div class="pagenum">Page 33</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides one subject only (一個主項): Favorable factors of European economic integration (歐洲經濟統合的有利因素) Type of question: Single Subject Direct Question (單主項直述題) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to discuss the factors that facilitated the European</li></ol>
+<p class="prose">economic integration. (Favorable factors of European economic integration 歐洲 經濟統合的有利因素)</p>
+<ol class="content-list"><li class="num-item">Student only needs to explain the reasons and does not need to provide stance.</li><li class="num-item">Covered topic: Favorable factors of European economic integration (歐洲經濟統</li></ol>
+<ol class="content-list"><li class="num-item">Reminder:</li></ol>
+<p class="prose">⚫ Period of the question: 1946 – 2000 ⚫ European economic integration: Candidate must discuss both of Eastern Europe and Western Europe at the same time [DSE 2022 Q.6] Analyse the factors that facilitated economic integration in Europe in the period 1946-2000.</p></div></div><div class="page" id="essay_p34"><div class="pagenum">Page 34</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect: Post-war economic recovery and effectiveness<br>⚫ In order to speed up the post-war economic recovery. European countries started the attempt of economic integration.<br>⚫ The economic effectiveness made the European countries continue to expand the integration.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect: Outbreak of the Cold War<br>⚫ In order to expand their influence to other European countries and strengthen the economic power of the allies, the US and the USSR provided financial aid and established economic organizations to allocate the economic aid. It paved the way for the European economic integration.<br>⚫ Since the USSR successfully controlled the Eastern European countries in the Cold War, it could promote the economic cooperation of the COMECON, which facilitated the cooperation.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect: Maintaining world peace The European countries hoped that the economic cooperation and integration was effective in improving the relation of European countries and avoid conflicts, especially France and Germany.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect: Enhancing the international status The decline of global domination and influence made the European countries start economic integration to tighten the economic cooperation among the members and strengthen the economic power to enhance the European countries’ international status and influence.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect: Concession made by Britain and France Britain was willing to make concession in the sovereignty’s issue. Moreover, French president Georges Pompidou (龐比度), the successor of Charles De Gaulle, was more friendly to Britain and agreed the entry of Britain, Ireland and Denmark to the EC in 1973.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect: End of the Cold War End of the Cold War marked the end of the confrontations of two opposing camps and facilitated the economic cooperation between Western and Eastern Europe, which promoted the European economic integration.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_35"><h3>HKDSE 2022 — EU economic/political development</h3></div><div class="page" id="essay_p35"><div class="pagenum">Page 35</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">The European countries explored the economic integration after the WWII. They attempted to expand the integration after establishment of the Benelux in 1948. There are factors that worked for and against the development of European economic integration in the period 1946-2000. I would explain the favorable factors first, then explain the unfavorable factors.</p>
+<ol class="content-list"><li class="num-item">Economic: Post-war economic recovery and effectiveness</li></ol>
+<p class="prose">Economically, the first favorable factor is post-war economic recovery and effectiveness. The WWII caused serious economic destruction to European countries, most of the infrastructure and transportation system were destroyed. For example, the industrial production of France in 1945 was only 40% of 1938, Germany only had 35%. Moreover, European countries lost the colonial interest and market after post war decolonization movement (非殖民地化運動), which further harmed the European economy.   //   In order to speed up the post-war economic recovery. European countries started the attempt of economic integration. For example, the Benelux was established in 1948 to promote the trade and free movement of goods and capital to recover the economy. Moreover, the European Coal and Steel Community (ECSC) was established in 1952 to create a common market for cool and steel and promote the trade of Inner Six.    //   Besides, the economic effectiveness made the European countries continue to expand the integration. For example, Britain, Denmark and Ireland joined the European Community (歐共體) in 1973 because of the achievement of the EC. Finally, the success of the EC encouraged the members to establish the European Union to further consolidate the cooperation.    //   Economy of Eastern European countries was also destructed after the WWII. The USSR formed the COMECOM with Eastern Europe in 1949 to promote the trade with Eastern Europe. For example, the trade within the COMECON increased from 3 billion Rubles (盧布) in 1950 to 36 billion in 1971. It reflects that European countries started economic cooperation due to post-war economic recovery and effectiveness. [DSE 2022 Q.6] Analyse the factors that facilitated economic integration in Europe in the period 1946-2000.</p></div></div><div class="page" id="essay_p36"><div class="pagenum">Page 36</div><div class="ptext"><ol class="content-list"><li class="num-item">Political: Outbreak of the Cold War</li></ol>
+<p class="prose">Politically, the second factor is outbreak of the Cold War. The WWII caused the rise of the US and the USSR. However, the mutual mistrust and ideological conflicts caused the Cold War in 1946. In order to expand their influence to other European countries and strengthen the economic power of the allies, the US and the USSR provided financial aid and established economic organizations to allocate the economic aid. It paved the way for the European economic integration. For example, the US introduced the Marshall Plan in 1947 to provide USD 13 billion financial aid to Western Europe and established the Organization for European Economic Cooperation (歐洲經濟合作組織, OEEC) in 1948 to allocate the economic aid and promoted trade among the members. It provided valuable experience and paved the way for European economic integration such as the ECSC (1952).    //    Oppositely, for Eastern Europe, the USSR introduced Molotov Plan and established COMECON to provide financial assistance to Eastern Europe and promoted the trade to counterbalance the expansion of Capitalist bloc. Therefore, outbreak of the Cold War paved the way to the economic integration.    // Moreover, since the long-lasting ideological confrontations in the Cold War, USSR consolidated the control on Eastern Europe to counter the threat of Capitalist bloc. For example, USSR suppressed the Hungarian Revolution (匈牙利十月革命) in 1956, Prague Spring (布拉格之春) in 1968 and protest of Polish Solidarity (波蘭團結工會) in early 1980s. Since USSR successfully controlled the Eastern European countries in the Cold War, it could promote the economic cooperation of the COMECON, which facilitated the cooperation.</p>
+<ol class="content-list"><li class="num-item">Political: Maintaining world peace</li></ol>
+<p class="prose">Politically, the third factor is that European countries aimed to improve relationship and preserve peace to avoid another large-scale war. After horrible experience of the WWII, the European countries were sacred of outbreak of another large-scale war. The European countries hoped that the economic cooperation and integration was effective in improving the relation of European countries and avoid conflicts, especially France and Germany. For example, one of the aims of establishing the ECSC in 1952 was to improve their relation to avoid war through pooling the coal and steel together. For example, Robert Schuman (舒曼), French Foreign Minister declared his aim of establishing the ECSC in 1952 is to “make war not only unthinkable but materially impossible”. Since the Inner Six had common economic interest after establishing the ECSC, it could improve their relationship and reduce the possibility of war.    // Moreover, the USSR established the COMECON with Eastern Europe in 1949 to counterbalance the US and Western Europe. The capitalist and communist bloc strike the balance of power and maintained the peace in Europe.</p></div></div><div class="page" id="essay_p37"><div class="pagenum">Page 37</div><div class="ptext"><ol class="content-list"><li class="num-item">Diplomatic: Enhancing the international status</li></ol>
+<p class="prose">Diplomatically, the fourth factor is to enhance the international status. Post-war economic destruction caused the decline of traditional European powers such as Britain and France. They were not able to maintain the colonial rule and handed over the global leadership role to the US and the USSR.   //   The decline of global domination and influence made the European countries start economic integration to tighten the economic cooperation among the members and strengthen the economic power to enhance the European countries’ international status and influence. For example, France considered the European Economic Community as the organization to revive the international influence of France in 1960s. Britain joined European Community because she was worried of being isolated. Finally, the European Union (1993) set the common diplomatic policies to enhance the international influence and domination of European countries.</p>
+<ol class="content-list"><li class="num-item">Diplomatic: Concession made by Britain and France</li></ol>
+<p class="prose">Politically, the fifth factor is the concession made by Britain and France. In order to maintain the economic benefits with Commonwealth and relations with US, Britain hesitated to join the EEC in 1958 and formed the EFTA in 1960 instead with Austria, Denmark, Norway, Portugal, Sweden and Swiss (Outer Seven). However, since EFTA was not as successful as EEC, Britain applied to join the EEC in 1961 and 1967 but was rejected by France in 1963 and 1967 respectively.   //   After that, Britain was willing to make concession in the sovereignty’s issue. Moreover, French president Georges Pompidou (龐比度), the successor of Charles De Gaulle, was more friendly to Britain and agreed the entry of Britain, Ireland and Denmark to the EC in 1973. Therefore, it expanded the economic integration. After that, more and more European countries participated in the economic integration. For example, Greece joined in 1981. Spain and Portugal joined in 1986.</p>
+<ol class="content-list"><li class="num-item">Political: End of Cold War</li></ol>
+<p class="prose">Politically, the sixth factor is end of the Cold War. It marked the end of the confrontations of two opposing camps and facilitated the economic cooperation between Western and Eastern Europe, which promoted the European economic integration. The democratization of Eastern Europe and end of the Cold War caused the dissolution of the COMECON. It paved the way for the Eastern European countries to join the European Union. For example, Estonia (愛沙尼亞), Latvia (拉脫維亞), Lithuania (立陶苑), Poland (波蘭), Czech (捷克), Slovakia (斯洛伐克) and Hungary (匈牙利) joined in 2004.</p></div></div><div class="page" id="essay_p38"><div class="pagenum">Page 38</div><div class="ptext"><p class="prose">5** Sample: 22/25</p></div><div class="figure"><img src="../images/essay_p38_258.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p38_259.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p39"><div class="pagenum">Page 39</div><div class="figure"><img src="../images/essay_p39_264.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p40"><div class="pagenum">Page 40</div><div class="figure"><img src="../images/essay_p40_269.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p41"><div class="pagenum">Page 41</div><div class="figure"><img src="../images/essay_p41_274.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p42"><div class="pagenum">Page 42</div><div class="figure"><img src="../images/essay_p42_279.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p43"><div class="pagenum">Page 43</div><div class="figure"><img src="../images/essay_p43_284.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p44"><div class="pagenum">Page 44</div><div class="figure"><img src="../images/essay_p44_289.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p45"><div class="pagenum">Page 45</div><div class="figure"><img src="../images/essay_p45_294.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p46"><div class="pagenum">Page 46</div><div class="figure"><img src="../images/essay_p46_299.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p47"><div class="pagenum">Page 47</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>II. R</th>
+    <th>equirement of question (題目要求)</th>
+  </tr>
+</table>
+<h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">Keywords of the question: How effective? (多大成效?) Type of question: Question of Effectiveness (成效題目)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the A) Achievement (成就) of the UN in solving environmental</li></ul>
+<p class="prose">problems and B) Limitation (局限) of the UN in solving environmental problems</p>
+<ul class="content-list"><li>Compare the A) Achievement (成就) of the UN in solving environmental</li></ul>
+<p class="prose">problems and B) Limitation (局限) of the UN in solving environmental problems</p>
+<ol class="content-list"><li class="num-item">The content of the achievement and limitation of the UN in solving environmental</li></ol>
+<p class="prose">problems should be balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: To large / small extent effective</li><li>To large extent effective: Achievement of the UN in solving environmental</li></ul>
+<p class="prose">problems &gt; Limitation</p>
+<ul class="content-list"><li>To small extent effective: Limitation of the UN in solving environmental</li></ul>
+<p class="prose">problems &gt; Achievement</p>
+<ul class="content-list"><li>Since the environmental problems were still very serious in second half of 20th</li></ul>
+<p class="prose">century, it is suggested to say ‘To small extent effective’</p>
+<ol class="content-list"><li class="num-item">Covered topic: International cooperation – Solving environmental problems</li><li class="num-item">Be careful of the period of question: Second half of the 20th century (1951 - 2000):</li></ol>
+<p class="prose">The arguments and examples should cover the whole period of question. [DSE SAMPLE PAPER Q.6] How effective was the United Nations in solving environmental problems in the second half of the 20th century?</p></div></div><div class="page" id="essay_p48"><div class="pagenum">Page 48</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: UN was effective to small extent</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Achievement 1 Establishing international organizations and formulating long-term target and measures</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Achievement 2 The UN organized conferences regularly to set up target for the countries to follow and enhance the global awareness</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Achievement 3 The countries signed international treaties to alleviate the environmental problem</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Limitation (局限) & Comparison</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Limitation 1 + Comparison The target set by international conference and treaties was general & Compare (Limitation > Usefulness)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Limitation 2 + Comparison The effectiveness is limited because the terms were not legal blinding to the countries. They did not comply with the agreement & Compare (Limitation > Usefulness)</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p49"><div class="pagenum">Page 49</div><div class="ptext"><p class="prose">1. Introduction The United Nations was determined to solve the environmental problem after WWII such as establishing departments and organizing conference to raise the global awareness. However, the environmental problem was still very serious. It was not solved significantly. Therefore, only to small extent I think the UN was effective to solve the environmental problem.</p>
+<h5 class="sub-header">A. Achievement of the LN (聯合國的成就)</h5>
+<p class="prose">2. Achievement 1: Establishing international organizations and formulating long-term target and measures</p>
+<h4 class="sec-header">I will discuss the attempts and effectiveness of the UN in solving the environmental problem first.</h4>
+<p class="prose">Firstly, the UN established international organizations and formulated long-term target and measures to tackle the environmental problem.    //   For example, the UN Industrial Development Organization (UNIDO) (聯合國工業發展組織) was established in 1966 to provide financial assistance to developing countries for industrialization.   //   Secondly, the UN Environmental Programme (UNEP) (聯合國環境規劃署) was established in 1972 to focus on the problem of Ozone Layer’s depletion (臭氧層損耗). For example, 24 countries and European Community signed the Montreal Protocol (蒙特利爾協定書) in 1987 to reduce the emission of toxic chemicals (有毒化學物質). It also launched the campaigns to clean the Mediterranean Sea (清潔地中海運動). More than 50% of polluted beaches can be used now.   // Thirdly, the World Commission on Environmental and Development (WCED) (世界環境與 發展委員會) published the Brundtland Report (布蘭特報告) in 1987 to define the concept of “sustainable development” (可持續發展) and suggest how the countries can achieve this target. It set a clearer direction for the countries to work together.   //   Moreover, the UN Commission on Sustainable Development (UNCSD) (聯合國可持續發展委員會) was established in 1992 to Organize conferences annually to monitor and ensure that the countries have implemented and achieved the policies of the Earth Summit (地球高峰會) and work with different parties to promote the concept of sustainable development.   //   Finally, the Global Environment Facility (全球環境基金) was founded in 1991 and managed by different UN organizations. The major duty is to provide financial assistance to developing countries to promote the idea of environmental protection. [DSE SAMPLE PAPER Q.6] How effective was the United Nations in solving environmental problems in the second half of the 20th century?</p></div></div><div class="page" id="essay_p50"><div class="pagenum">Page 50</div><div class="ptext"><p class="prose">3. Usefulness 2: The UN organized conferences regularly to set up target for the countries to follow and enhance the global awareness Secondly, the UN organized conferences regularly to set up target for the countries to follow and enhance the global awareness.   //   For example, the UN Conference on Human Environment (UNCHE) (聯合國人類環境會議) was organized in Sweden in 1972. 113 countries participated. The Declaration of U.N. Conference on Human Environment (聯合國人類環境會議宣言) was signed to propose the idea of environmental protection and establish UNEP (聯合國環境規劃署), which mainly focused on the problem of Ozone Layer’s depletion (臭氧層損耗).   //   Moreover, the Earth Summit (地球高峰會) was organized in Brazil (巴西). 179 countries signed the Rio Declaration (里 約宣言) in 1979 and the Agenda 21 (二十一世紀議程). They promised to promote and achieve the idea of “Sustainable Development” (可持續發展). It successfully set a clear direction and concept to the countries to follow. Moreover, the United Nations Framework Convention on Climate Change (聯合 國氣候變化框架公約) was signed. The countries promised to reduce the emission of Greenhouse gases. The Declaration of Forest Principle (森林原則聲明) was signed to promote the conservation and sustainable development forestry. It reflects that the UN organized global conferences with many countries to solve the environmental problem. It successfully raised the global concern and set a clearer direction for the countries to cooperate. 4. Usefulness 3: The countries signed international treaties to alleviate the environmental problem Moreover, United Nations arranged the countries to sign international treaties. They made promise to work together to solve the environmental problem.   //   For example, the UN Convention on the Law of the Sea (UNCLOS) (聯合國海洋法公約) was signed in 1994. It required the countries to take obligation to protect and preserve the maritime environment and cooperate with each other to conduct scientific research and protect living resources.   //   Moreover, the Kyoto Protocol (京都協 議) was signed in 1997 under the arrangement of the UN. The countries discussed the limitation of emission of Greenhouse gases such as Carbon Dioxide. The developed countries agreed to limit the emission of Greenhouse gases in 2008 – 2012. The target is to reduce to 5.2% below 1990. Total 142 countries signed the Kyoto Protocol in 2005.</p>
+<h5 class="sub-header">B. Limitation of UN &amp; Comparison (聯合國的局限 &amp; 比較)</h5>
+<p class="prose">5. Transitional paragraph Although the UN tried different attempts to solve the environmental problem, the limitations below reduced the effectiveness. Therefore, the UN was only effective to small extent.</p></div></div><div class="page" id="essay_p51"><div class="pagenum">Page 51</div><div class="ptext"><p class="prose">6. Limitation 1 + Comparison: The target set by international conference and treaties was general Firstly, the target set by international conference and treaties was general, which reduced the effectiveness. Although the UN established departments and organized conference to raise the global awareness, the UN failed to set a very clear direction and policy for the countries to follow. For example, the Rio Declaration (里約宣言) (1992) and the Agenda 21 (二十一世紀議程) promised to promote and achieve the idea of sustainable development. However, this target is too general. It was criticized that it only encouraged the countries to achieve but did not propose detailed policies for the countries to preserve and environment.   //   Secondly, although some countries signed the United Nations Framework Convention on Climate Change (聯合國氣候變化框架公 約) in 1992, the countries only promised to reduce the emission of Greenhouse gases but it did not formulate detailed policies how to achieve the goal.   //   Thirdly, the Brundtland Report (布蘭特 報告) (1987) proposed the concept of sustainable development. However, the target is also too general. It is difficult to bring transformation to the problem.   //   Moreover, the target of treaties was too conservative, which reduced the effectiveness. For example, The target of the Kyoto Protocol is to reduce to 5.2% below 1990. However, some experts criticized that the target was too conservative. Comparison In comparison, the UN was only effective to small extent. Although the treaties were signed to alleviate the environmental problem and enhanced the global awareness, the targets were set too general and it is very difficult to change the people’s livelihood. It failed to solve the root cause of pollution. The problems were still very serious such as Global Warming, Greenhouse Effect and hunting of whales.</p></div></div><div class="page" id="essay_p52"><div class="pagenum">Page 52</div><div class="ptext"><p class="prose">7. Limitation 2 + Comparison: The effectiveness is limited because the terms were not legal blinding to the countries. They did not comply with the agreement Secondly, although the UN formulated policies and encouraged the countries to follow, most of them did not comply with the target. Moreover, there was conflicts and mistrust between developing and developed countries. It is difficult for them to make consensus to solve the environmental problem. For example, the developing countries concerned that if the target was set too high, it would hinder their economic development. For example, China mentioned that ‘The developed countries should take action first to make the developing countries follow’.   // Moreover, developed countries did not achieve consensus because of economic interest. The U.S. president Bush (喬治布殊) criticized that it is unfair to exclude China from the Kyoto Protocol because the emission of China is the second largest in the world. Moreover, he thinks that the Kyoto Protocol would harm the economy of the US. Therefore, the US did not sign the Kyoto Protocol.   // Finally, Norway and Japan ignored the international ban after 1986 and continued to use scientific research as excuse to hunt the whales. Since the countries did not comply with the international treaties, the effectiveness was very limited. Comparison In comparison, the UN was only effective to small extent. Although the UN and other countries implemented measures to solve the environmental problems, these targets were set too conversative, which hindered the progress of cooperation. Moreover, some countries did not comply with the treaties due to economic interest. Therefore, the measures only alleviated the problems rather than solving fundamentally. The UN was only effective to small extent.</p></div></div><div class="page" id="essay_p53"><div class="pagenum">Page 53</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>II. R</th>
+    <th>equirement of question (題目要求)</th>
+  </tr>
+</table>
+<h5 class="sub-header">I. Types of question (題型)</h5>
+<p class="prose">Keywords of the question: Assess the effectiveness (評估成效?) Type of question: Question of Effectiveness (成效題目)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the A) Achievement (成就) of the UN in solving problems of</li></ul>
+<p class="prose">population and resources and B) Limitation (局限) of the UN in problems of solving population and resources</p>
+<ul class="content-list"><li>Compare the A) Achievement (成就) of the UN in solving problems of</li></ul>
+<p class="prose">population and resources and B) Limitation (局限) of the UN in problems of solving population and resources</p>
+<ol class="content-list"><li class="num-item">The content of the achievement and limitation of the UN in solving problems of</li></ol>
+<p class="prose">population and resources should be balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: To large / small extent effective</li><li>To large extent effective: Achievement of the UN in solving the problem of</li></ul>
+<p class="prose">population and resources &gt; Limitation</p>
+<ul class="content-list"><li>To small extent effective: Limitation of the UN in solving the problem of</li></ul>
+<p class="prose">population and resources &gt; Achievement</p>
+<ul class="content-list"><li>Since the problems of populations and resources were still very serious in</li></ul>
+<p class="prose">second half of 20th century, it is suggested to say ‘small extent effective’</p>
+<ol class="content-list"><li class="num-item">Covered topic: Effectiveness of solving the problem of population and resources</li><li class="num-item">Be careful of the period of question: Second half of the 20th century (1951 - 2000):</li></ol>
+<p class="prose">The arguments and examples should cover the whole period of question. [DSE 2021 Q.6] Assess the effectiveness of the efforts made by international organizations to tackle the problems of population and resources in the second half of the 20th century.</p></div></div><div class="page" id="essay_p54"><div class="pagenum">Page 54</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: To small extent effective</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> In terms of organizing conferences and organizations</strong></td>
+    <td></td>
+    <td>1) Achievement The UN established international organizations and formulated long-term target and measures to tackle the environmental problem 2) Limitation The effectiveness was limited because developed countries did not comply with the agreement of international conference and treaties. It was difficult to solve the overpopulation and disproportionate allocation of resources 3) Comparison Limitation > Achievement</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> In terms of providing support to the developing countries</strong></td>
+    <td></td>
+    <td>1) Achievement International organizations were established to provide economic assistance to solve the shortage of resources’ problem 2) Limitation The developed countries were not sincere to improve the economic condition of developing countries because they mainly cared about of their interest 3) Comparison Limitation > Achievement</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> In terms of promotion and raising awareness</strong></td>
+    <td></td>
+    <td>1) Achievement Conference was organized regularly to discuss the long-term solutions and enhance the international awareness 2) Limitation The overpopulation problem and disproportionate allocation of resources were still very serious 3) Comparison Limitation > Achievement</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_55"><h3>HKDSE 2021 — European integration achievements/difficulties</h3></div><div class="page" id="essay_p55"><div class="pagenum">Page 55</div><div class="ptext"><p class="prose">1. Introduction The United Nations was determined to solve the problems of population and resources after WWII such as establishing departments and organizing conference to raise the global awareness. However, the problems were still very serious. It was not solved significantly. Therefore, only to small extent I think UN was effective to solve the problems of population and resources. 2. In terms of organizing conferences and organizations Subject A: Achievement In terms of organizing conferences and organizations, Firstly, the UN established international organizations and formulated long-term target and measures to tackle the environmental problem.    //   Firstly, the Food and Agriculture Organization of the United Nations (FAO of UN) 聯合國糧食及農業組織) was established in 1945. It taught the developing countries’ people how to use advanced technology and machine to enhance the productivity. It also provided financial assistance to improve the agricultural techniques and machinery to improve the agricultural technology. It was very successful. For example, n late 1960s, the world’s food production doubled than that in 1950.   //   Secondly, the UN Commission on Population and Development (UNCPD) (聯合國人口與發展委員會) was established in 1946. It aimed to deliver the concept of ‘Family Planning’ to developing countries to control the overpopulation problem. For example, 3 conferences were held in 1954, 1965 and 1974. It was successful. For example, India and Pakistan set up family planning clinics and recommend them to have maximum of 3 children in one family. China also adopted ‘One-child policy’. Average children per family decreased from 6 in 1960s to 3.5 now.    //   Thirdly, the Brundtland Report (布蘭特報告) was published in the United Nations in 1980. It Suggest the North (北部) should aim to 0.7% of national income to the South (南部) by 1985 and 1% by 2000. It provided a clear direction for developed countries to help the developed countries.    // Finally, the International Conference on Population and Development (國際人口與發展會議) was organized in 1994. The Programme of Action Plan (行動綱領) was passed to formulate the future direction of 20 years such as Universal Education and health Service to reduce the death rate of baby and control the population growth. Subject B: Limitation However, the effectiveness was limited because developed countries did not comply with the agreement of international conference and treaties. It was difficult to solve the overpopulation and disproportionate allocation of resources. For example, the UN Development Decade suggested the developed countries to assist the developing countries with 1% of their GDP every year but no one followed. Moreover, the Brundtland Report (1980) suggested [DSE 2021 Q.6] Assess the effectiveness of the efforts made by international organizations to tackle the problems of population and resources in the second half of the 20th century.</p></div></div><div class="page" id="essay_p56"><div class="pagenum">Page 56</div><div class="ptext"><p class="prose">the countries in the North to allocate 0.7% of their national income to the countries in South. However, the US and Britain only allocated 0.24% and 0.11% respectively to developing countries. Comparison In comparison, the UN was only effective to small extent. Although the treaties were signed to alleviate the problems of population and resources and enhanced the global awareness, the countries did not comply with the treaties and suggestions. Therefore, it failed to solve the root cause of poverty of developing countries. The disparity between developed and developing countries was still very serious. According to a survey, the average national income of 70 developing countries in 1990 was lower than 1980. Therefore, the UN was only effective to small extent. 3. In terms of providing support to the developing countries Subject A: Achievement In terms of providing support to the developing countries, international organizations were established to provide economic assistance to solve the shortage of resources’ problem.   //   Firstly, the International Monetary Fund (IMF) (國 際貨幣基金組織) and the World Bank (世界銀行) were established in 1945 to provide economic assistance to developing countries to improve the economic condition. According to an American survey, more than 60% of Asians and 70% of Africans agreed that the IMF and the World Bank brought positive influence to their countries.   //   Secondly, the UN Fund for Population Activities (UNFPA) (聯合國人口基金會) was established in 1969 to provide economic assistance to developing countries to promote the family planning and enhance the awareness of contraception (避孕). It has provided USD 6 billion assistance to developing countries since established.   //   Finally, the International Fund for Agricultural Development (IFAD) (國際農業發展基金) was established in 1977 to provide economic assistance to developing countries for agricultural development and enhance the agricultural technology and improve the economic condition. It has provided assistance to 300 million developing countries’ peasants since established. Subject B: Limitation However, the developed countries were not sincere to improve the economic condition of developing countries because they mainly cared about of their interest. For example, The committee of the IMF such as the US suggested unreasonable conditions in the loan. For example, Jamaica and Tanzania were required to change their socialist policies to gain the loan. Moreover, The application of loan of some communist countries such as Poland and Czechoslovakia were rejected in 1950s. After that, they withdrew from the IMF.   //   Besides, developed countries put their economic interest as first priority. For example, the interest of loan to developing countries was very high. For example, Third World countries had USD 500 billion debts and the annual interest is USD 50 billion.</p></div></div><div class="page" id="essay_p57"><div class="pagenum">Page 57</div><div class="ptext"><p class="prose">Comparison In comparison, the UN was only effective to small extent. Since the developed countries were insincere to improve economic development of developing countries, it is difficult to solve the fundamental poverty of the developing countries. The developing countries relied on more loan to pay the interest, which caused a vicious circle. The resource was still highly concentrated in developed countries. Although the number of people suffering from hunger reduced from 960 million in 1979 to 800 million in mid-1990s, the shortage of food was still very serious. Therefore, the UN was only effective to small extent. 4. In terms of promotion and raising awareness Subject A: Achievement In terms of promotion and raising awareness, conference was organized regularly to discuss the long-term solutions and enhance the international awareness.   //   Firstly, the Food and Agricultural Organization of UN (聯合國糧食及農 業組織) was established in 1945 to organize activities to raise the awareness on tackling the problem of disproportionate allocation of resources. For example, the World Food Conference (世 界糧食會議) was held in 1974 to suggest the developed countries providing more economic and technological support to developing countries. Moreover, the TeleFood (電視食物項目) was organized in 1997 to raise funds for the developing countries. The whole project has raised almost USD 14 million to assist the developing countries to improve the agricultural technology and living standard.    //   Secondly, U.N. Development Decade (聯合國開發十年) was adopted in 1960s. It established special organizations to boost the economic development of developing countries such as the UN conference on the Application of Science and Technology for the Benefits of the Lesser-Developed Countries (聯合國運用科技促進發展顧問委員會) in 1963 and Committee for Development Planning (發展計劃委員會) in 1966.   //   Thirdly, the United Nations Conference on Trade and Development (UNCTAD) (聯合國貿易及發展會議) was established in 1964. It organized conference every 4 years to encourage the countries to pay more attention on the poverty problem in developing countries and enhance the international awareness. For example, the UNCTAD published the Trade and Development Report (貿易與發展報告) and the Least Developed Countries Report (最不發達國家報告). Subject B: Limitation However, the overpopulation problem and disproportionate allocation of resources were still very serious because the people of developing countries still upheld a traditional thought that more children means higher productivity. For example, the United Nations Population Fund (UNPF) forecasts that the world population would exceed 6.7 billion in 2007 and exceed 9 billion in 2050.   //   Moreover, the problem of shortage of food was still very serious. For example, 24 African countries were dependent on the assistance of the UN for food supply. Moreover, the child mortality rate under 5 in developing countries was 105 death per 1000 children in 1990.</p></div></div><div class="page" id="essay_p58"><div class="pagenum">Page 58</div><div class="ptext"><p class="prose">Comparison In comparison, the UN was only effective to small extent. Although regular conferences were organized to alleviate the overpopulation, the global population stably increased over the past years and the growth mainly focused on developing countries. Therefore, it worsened the disproportionate allocation of resources. Therefore, the UN was only effective to small extent.</p></div></div><div class="page" id="essay_p59"><div class="pagenum">Page 59</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides one subject only (一個主項): Factors of hindering the international social and cultural cooperation Type of question: Single Subject Direct Question (單主項直述題) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to discuss the factors that hindered the international</li></ol>
+<p class="prose">social and cultural cooperation (Obstacles)</p>
+<ol class="content-list"><li class="num-item">Student only needs to explain the reasons and does not need to provide stance.</li><li class="num-item">Covered topic: Factors of hindering the international social and cultural</li></ol>
+<p class="prose">cooperation</p>
+<ol class="content-list"><li class="num-item">Reminder:</li></ol>
+<p class="prose">⚫ Period of the question: Second half of the 20th century (1951- 2000) ⚫ Scope of the international social and cultural cooperation - Population and resources, environmental protection and medicine, science and technology [DSE 2023 Q.6] Analyse the obstacles to international social and cultural cooperation in the second half of the 20th century.</p></div></div><div class="page" id="essay_p60"><div class="pagenum">Page 60</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Lack of binding power of the UN and treaties (聯合國及條約缺乏約束力) The United Nations and other organizations did not have a monitoring system and binding power to force them to execute if they did not comply with the terms. Therefore, it weakened the effectiveness.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Lack of specific and clear target and execution plan (缺乏具體目標和執行方法) Although the countries organized conferences to promote the international cooperation, the target set was too vague which did not have specific execution plan. It weakened the effectiveness.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Unwillingness to sacrifice national interest (國家不願犧牲利益) The developed countries were not willing to sacrifice national interest to promote the international cooperation. Without the support the developed countries, it was difficult to have a breakthrough on the cooperation. // The developing countries concerned that if the target was set too high, it would hinder their economic development. They were suspicious that the developed countries use environmental protection as excuse to protect their economic interest.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Insufficient resources of developing countries to improve problems Since the economic development of developing countries was backward, they did not have sufficient resources to promote the economic and medical development. It created a vicious circle (惡性循環) that they had to rely on the assistance of the UN and developed countries. Therefore, it was difficult to improve the economic and medical development.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Ideological difference (意識形態分歧) In the Cold War era, the world was spilt into capitalist and communist bloc, the ideological difference between two camps made their cooperation impossible.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Difficult to change the deep-rooted habits (難以改變根深柢固的習慣) The humans became used to their habit. They would continue to consume the resources on the earth and cause the environmental pollution. Although some people might change their livelihood and reduce the consumption of resources, the effectiveness was very limited.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_61"><h3>HKDSE 2023 — European integration since 1945</h3></div><div class="page" id="essay_p61"><div class="pagenum">Page 61</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">The UN and other countries cooperated to promote the international cooperation on population and resources, environmental protection and medicine, science and technology. However, it faced many obstacles. I will explain one by one below.</p>
+<ol class="content-list"><li class="num-item">Lack of binding power of the UN and treaties (聯合國及條約缺乏約束力)</li></ol>
+<p class="prose">The first obstacle is Lack of binding power of the UN. Although the United Nations organized conferences and made the countries sign treaties to promote international cooperation, it did not have binding power to force the countries to execute if they did not comply with the terms. Therefore, it weakened the effectiveness.   //   For example, in terms of solving the disproportionate allocation of resources, the UN Development Decade suggested the developed countries to assist the developing countries with 1% of their GDP every year but no one followed. Moreover, the Brundtland Report (布蘭特報告) (1980) suggested the North should provide financial aid of 0.7% of national income to the South by 1985 and 1% by 2000. However, the US and Britain only provided 0.24% and 0.11% respectively.    //    For environmental protection, although the International Whaling Commission (國際捕鯨委員會) passed a ban on hunting whales in 1986, Norway and Japan continued to use scientific research as excuse to hunt the whales. Moreover, the US did not fulfil the promise of reducing the emission of Sulfur (硫磺) in late 1980s.    //   For medical cooperation, the WHO was only a monitor and does not have legal-binding power. It only set up the target and cooperated with other parties to provide medical service and support to developing countries.</p>
+<ol class="content-list"><li class="num-item">Lack of specific and clear target and execution plan (缺乏具體目標和執行方法)</li></ol>
+<p class="prose">The second obstacle is Lack of binding power of the UN. Although the countries organized conferences to promote the international cooperation, the target set was too vague which did not have specific execution plan. It weakened the effectiveness. For example, the Rio Declaration (里約宣言) (1992) and the Agenda 21 (二十一世紀議程) promised to promote and achieve the idea of ‘sustainable development’. However, this target is too general. It was criticized that it only encouraged the countries to achieve but did not propose detailed policies for the countries to preserve and environment.   //   Moreover, the target set was too conservative. For example, the developed countries agreed to limit the emission of Greenhouse gases in 2008 – 2012 after signing of the Kyoto Protocol (京都協議) (1997). The target is to reduce to 5.2% below 1990. However, some experts criticized that the target was too conservative. [DSE 2023 Q.6] Analyse the obstacles to international social and cultural cooperation in the second half of the 20th century.</p></div></div><div class="page" id="essay_p62"><div class="pagenum">Page 62</div><div class="ptext"><ol class="content-list"><li class="num-item">Unwillingness to sacrifice national interest (國家不願犧牲利益)</li></ol>
+<p class="prose">The third obstacle is unwillingness to sacrifice national interest. The developed countries were not willing to sacrifice national interest to promote the international cooperation. Without the support the developed countries, it was difficult to have a breakthrough on the cooperation.   //   The developing countries concerned that if the target was set too high, it would hinder their economic development. They were suspicious that the developed countries use environmental protection as excuse to protect their economic interest. For example, China mentioned that ‘the developed countries should take action first to make the developing countries follow.’    // However, developed countries also did not achieve consensus because of economic interest. For example, the US did not sign the Kyoto Protocol (京都協議). A resolution was even passed in 1997 to limit the US government from signing treaty that has unfair treatment with other developing countries.    //   Moreover, in order to maintain the economic advantage and influence, the developed countries were insincere to support the economic development of developing countries. The interest of loan to developing countries was very high. For example, developing countries had USD 500 billion debts and the annual interest was 10% - USD 50 billion in 1980.</p>
+<ol class="content-list"><li class="num-item">Insufficient resources of developing countries to improve problems (發展中國家缺</li></ol>
+<p class="prose">乏資源改善問題) The fourth obstacle is insufficient resources of developing countries to improve problems. Since the economic development of developing countries was backward, they did not have sufficient resources to promote the economic and medical development. It created a vicious circle (惡性循環) that they had to rely on the assistance of the UN and developed countries. Therefore, it was difficult to improve the economic and medical development.    //   The cost of healthcare and medicines was very high. Many developing countries were not able to afford the increasing medical expenditure. For example, healthcare expenditure accounted for only 4% of developing countries’ GDP. However, it accounted for 12.6% for developed countries.    // Overpopulation enhanced the social expenditure and burden of the developing countries. They had to borrow more loan to pay the interest, which caused a vicious circle. The resource was still highly concentrated in developed countries. Although the number of people suffering from hunger reduced from 960 million in 1979 to 800 million in mid-1990s.</p></div></div><div class="page" id="essay_p63"><div class="pagenum">Page 63</div><div class="ptext"><ol class="content-list"><li class="num-item">Ideological difference (意識形態分歧)</li></ol>
+<p class="prose">The fifth obstacle is ideological difference. In the Cold War era, the world was spilt into capitalist and communist bloc, the ideological difference between two camps made their cooperation impossible. It hindered the international cooperation. For example, the US proposed unreasonable conditions in the loan. For example, Jamaica (牙買加) and Tanzania (坦桑尼亞) were required to change their socialist policies to get the loan. Moreover, application of loan of some communist countries such as Poland and Czechoslovakia were rejected in 1950s. After that, they withdrew from the IMF.   //   Moreover, although the US and the USSR cooperated to explore the technological development together in 1970s, the cooperation reduced in 1980s due to return of the Cold War. Moreover, the superpowers strengthened the technological development primarily to consolidate their dominate role. Therefore, competition is more than cooperation, which hindered the technological development.</p>
+<ol class="content-list"><li class="num-item">Difficult to change the deep-rooted habits (難以改變根深柢固的習慣)</li></ol>
+<p class="prose">The sixth obstacle is that it was difficult to change the deep-rooted habits. Although the UN organized many conferences and some of non-government organizations organized activities to enhance the global awareness regularly, the humans became used to their habit. They continued to consume the resources on the earth and cause the environmental pollution. Although some people might change their livelihood and reduce the consumption of resources, the effectiveness was very limited. The problems such as Global Warming (全球暖化), Greenhouse Effect (溫室效應) and hunting of whales are still very serious.    //   Moreover, the resources highly concentrated on developed countries. The people of developed countries were affected by materialism and consumerism. They overpurchased goods and services rather than replenishing or reusing them, which caused the problem of Over-consumption (過度消費). Therefore, it was difficult to solve the disparity between developing and developed countries. According to a survey, the average national income of 70 developing countries in 1990 was lower than 1980.</p></div></div><div class="page" id="essay_p64"><div class="pagenum">Page 64</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>International cooperation: European economic integration</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2012 European Economic Integration – Considerations of British entry of the EEC</strong></td>
+    <td>P. 65</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2017 Challenges of European economic integration</strong></td>
+    <td>P. 69</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2020 Challenges and development of European economic integration</strong></td>
+    <td>P. 84</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2024 Challenges and achievement of European economic integration</strong></td>
+    <td>P. 97</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>International cooperation: Social and cultural cooperation</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2014 International cooperation: Problems of social and cultural cooperation</strong></td>
+    <td>P. 113</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2018 International cooperation: Problems of social and cultural cooperation</strong></td>
+    <td>P. 138</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>DBQ 2022 International cooperation: Effectiveness of social and cultural cooperation</strong></td>
+    <td>P. 136</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p65"><div class="pagenum">Page 65</div><div class="ptext"><p class="prose">SOURCE F The following extract is adapted from a speech delivered in 1988 by Margaret Thatcher, British Prime Minister. To try to suppress nationhood and concentrate power at the center of the European Community would be highly demanding and would jeopardize the objectives we seek to achieve. Working more closely together does not require power to be centralized in Brussels. Indeed, it is ironic that just when those countries such as the Soviet Union are learning that success depends on dispersing power, some in the Community seems to want to move in the opposite direction, Certainly we want to see a more united Europe, but it must preserve the different traditions, parliamentary powers and sense of national pride in one’s own country. SOURCE G The following extract is adapted from a speech delivered in 1989 by Jacques Delors, President of the Commission of the European Economic Community. Our present concern with European integration offers a golden opportunity for the joint exercise of sovereignty while respecting diversity. The twelve members of the European Community do open their doors to other European countries willing to accept the terms of the Single European Act (1987) in full. Our task is to unite old nations with strong traditions and personalities. Nobody is being asked to renounce legitimate patriotism. (a) What was Margaret Thatcher’s worry about the prospect of European integration? Explain your answer with reference to Source F.                      (3 marks) (b) Do you think Jacques Delors would share Margaret Thatcher’s worry, as you identified in (a)? Explain your answer with reference to Source G.        (3 marks) (c) Did development in Europe after 1988 justify Margaret Thatcher’s worry, as you identified in (a)? Explain your answer with relevant historical facts from the period 1988 – 2000.                                                  (5 marks) DSE 2012 Q.4</p></div></div><div class="page" id="essay_p66"><div class="pagenum">Page 66</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>integration? Explain your answer with reference to Source F. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td></td>
+    <td>Margaret Thatcher worried that cultural uniqueness and sovereignty of the member state would be sacrificed by concentrating power at the European Community.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>First clue + explain</th>
+    <th>Firstly, she mentioned that the nations would ‘try to suppress nationhood’ under the concentration of power. It reflects that she worried the countries’ nationalism would be harmed.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Second clue + explain</strong></td>
+    <td>Secondly, she mentioned that it is necessary to preserve ‘traditions, parliamentary powers and sense of national pride’. It reflects that she upheld that the uniqueness of different countries must be protected and respected under integration.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Do you think Jacques Delors would share Margaret Thatcher’s worry, as you identified in (a)? Explain your answer with reference to Source G. (3 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td>Jacques Delors would not share Margaret Thatcher’s worry.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>First clue + explain</strong></td>
+    <td>Firstly, he mentioned that it is a ‘golden chance for joint exercise of sovereignty while respecting diversity’. It reflects that he believes that each country could preserve their own sovereignty and culture in the process of the integration. Therefore, he did not share Margaret Thatcher’s concern.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Second clue + explain</strong></td>
+    <td>Secondly, he mentioned that his work is to ‘unite old nations with strong traditions and personalities.’ It shows that he thinks the members could maintain their unique culture after integration. Therefore, he did not share Margaret Thatcher’s concern.</td>
+  </tr>
+</table></div></div><div class="page" id="essay_p67"><div class="pagenum">Page 67</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>period 1988-2000. (5 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think the development in Europe after 1988 cannot justify Margaret Thatcher’s worry. Firstly, the country has its own choice to decide whether to join the European community or the European Union. For example, Norway organized a referendum to for the entry of the European Union in 1994. Since the majority opposed the entry, Norway did not join the EU. Moreover, the member states were also free to withdraw from the EU, they therefore still had significant sovereignty. Secondly, some of the members could decide not to follow the policies of the EC or the EU. For example, Britain, Sweden and Denmark did not change their currency to the EURO after 1999. Moreover, although the Schengen Agreement (《申根公約》) abolished border checks to promote the free movement of people in 1995, Britain and Ireland did not join the agreement. Finally, many languages are adopted in the EC or the EU. For example, there were 23 languages in the EU when it was established in 1993. It reflects that the languages and culture of each member state were respected.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p68"><div class="pagenum">Page 68</div><div class="figure"><img src="../images/essay_p68_399.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p69"><div class="pagenum">Page 69</div><div class="ptext"><p class="prose">SOURCE G The following is adapted from two speeches made by Charles de Gaulle, President of France (1959-69), in 1963 and 1967 respectively, when Britain’s applications for entry to the European Economic Community (EEC) were rejected. 1963 The entry of Great Britain, and then these European Free Trade Association (EFTA) States, will completely change the whole of the actions, agreements and rules which have already been established between the Six. Then it will be another Common Market that would no longer resemble the one which the Six built. Further, this community would see itself faced with problems of economic relations with other countries, and first with the United States. It is to be foreseen that the cohesion of its members, who would become very numerous and diverse, would not endure for long, and that ultimately it would appear as a colossal Atlantic community under American dependence and direction, and which would quickly have absorbed the community of Europe. 1967 Considering the special relations that link the British with America, with the advantage and also the dependence that result for them; considering the existence of the Commonwealth and their preferential relations with it; considering the special commitment that they still have in various parts of the world and which, basically, distinguishes them from the continentals, we see that our policy of forming a truly European union would undoubtedly concur, in certain cases, with Britain’s policy. But we cannot see how both policies could merge, unless British assumed again, particularly as regards defense, complete command of themselves, or else the continentals would have to renounce forever a European Europe. DSE 2017 Q.4</p></div></div><div class="page" id="essay_p70"><div class="pagenum">Page 70</div><div class="ptext"><p class="prose">SOURCE H The following cartoon was published in Britain in 1966. The figure with a big nose in the middle of the cartoon is Charles de Gaulle, and the one speaking in the palace is Harold Wilson, then Prime Minister of Britain. (a) Identify one justification that was used by Charles de Gaulle in both speeches to reject Britain’s application to join the EEC. Support your answer with two clues from Source G, one from 1963 and one from 1967.                         (3 marks) (b) What was the ‘trifling condition’ mentioned in Source H? Explain your answer with reference to Source H.                                       (3 marks) (c) What factors hindered economic cooperation in Europe from the 1950s to the 1970s? Explain your answer with reference to Sources G and H, and using your own knowledge.                                                    (6 marks)</p></div><div class="figure"><img src="../images/essay_p70_408.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p71"><div class="pagenum">Page 71</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>with two clues from Source G, one from 1963 and one from 1967. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The justification used by Charles de Gaulle is that Britain could not integrate with the EEC and agree with the policy of the EEC.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. 1st Clue + explain</th>
+    <th></th>
+    <th>In the speech of 1963, Charles stated that the British entry ‘will completely change the whole of the actions, agreements and rules which have already been established between the Six’. It reflects that it was difficult for Britain to integrate with the EEC because they were fundamentally different.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2ndClue + explain</strong></td>
+    <td></td>
+    <td>In the speech of 1967, Charles stated that ‘we see that our policy of forming a truly European union would undoubtedly concur, in certain cases, with Britain’s policy’. It shows that Charles de Gaulle rejected because British disagreement would hinder the future development of the EEC.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Q.4 (b) What was the ‘trifling condition’ mentioned in Source H? Explain your answer with reference to Source H. (3 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>answer with reference to Source H. (3 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The ‘trifling condition’ means giving up sovereignty to France.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 1st Clue + explain</strong></td>
+    <td></td>
+    <td>The cartoon describes Charles as ‘King of Britain and France’ and the vehicle behind showed ‘Paris’ and ‘London’. Moreover, it shows that the British national flag was replaced by France. Since the ‘capital’, ‘king’ and ‘national flag’ were the symbol of sovereignty of a country, it shows that France wanted to share the British sovereignty. Therefore, the ‘trifling condition’ means giving up part of sovereignty to France in order to join the EEC.</td>
+  </tr>
+</table></div></div><div class="page" id="essay_p72"><div class="pagenum">Page 72</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your own knowledge. (6 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The first is the hindrance of France. From Source G, France mentions that the EEC ‘faced with problems of economic relations with other countries, and first with the United States’ and worry that EEC would be ‘under American dependence and direction.’ It reflects that France concerned that British entry would bring in the U.S. influence to the EEC and harm the autonomy of the EEC. Therefore, France rejected British entry which hindered the economic cooperation. The second is the disagreement between France and Britain. From Source G, France mentions that ‘our policy of forming a truly European Union would undoubtedly concur with Britain’s policy.’ It reflects that Britain and France had disagreement on economic policies. It was difficult for Britain to integrate with the EEC. Therefore, it hindered economic cooperation. The third is concern of losing sovereignty. From source F, Britain and France shares the same king, the guard replaces French flag to British flag and the removal car labels France’s capital ‘Paris’ and British capital ‘London’. Since king, national flag and capital are the symbols of sovereignty, it shows that the trifling condition to enter the EEC was giving up the sovereignty, which made Britain unacceptable. Therefore, it hindered economic cooperation. From my own knowledge, the Cold War hindered the economic development. Europe was divided into two opposing camps after the outbreak of the Cold War, which hindered the economic cooperation between Western Europe and Eastern Europe. For Western Europe, the Inner Six formed the European Economic Community in 1958 and the Outer Seven formed the European Free Trade Association in 1960. Oppositely, Eastern European countries formed COMECON with the USSR in 1949. There was no cooperation between the two camps. From my own knowledge, opposition of Charles de Gaulle hindered the economic integration. Although Britain applied to join the EEC in 1961 and 1967, it was rejected by French president Charles de Gaulle because he wanted to maintain the French leadership in the EEC and protect the autonomy of the EEC. Therefore, it hindered the expansion of integration. From my own knowledge, the disagreement of economic policies hindered the economic development. For example, some of the member states doubted that the common agricultural policy (CAP) (1962) was only beneficial to the agriculture-focused countries such as France and Italy. Therefore, it was not fair to other members and caused disagreement, which hindered the economic cooperation.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p73"><div class="pagenum">Page 73</div><div class="figure"><img src="../images/essay_p73_421.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p73_422.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p73_423.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p74"><div class="pagenum">Page 74</div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/essay_p74_428.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p74_429.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_75"><h3>HKDSE Sample Paper — International cooperation</h3></div><div class="page" id="essay_p75"><div class="pagenum">Page 75</div><div class="figure"><img src="../images/essay_p75_434.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p76"><div class="pagenum">Page 76</div><div class="figure"><img src="../images/essay_p76_439.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p77"><div class="pagenum">Page 77</div><div class="figure"><img src="../images/essay_p77_444.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p78"><div class="pagenum">Page 78</div><div class="figure"><img src="../images/essay_p78_449.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p79"><div class="pagenum">Page 79</div><div class="figure"><img src="../images/essay_p79_454.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p80"><div class="pagenum">Page 80</div><div class="ptext"><p class="prose">5** Sample #2</p></div><div class="figure"><img src="../images/essay_p80_459.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p80_460.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p81"><div class="pagenum">Page 81</div><div class="figure"><img src="../images/essay_p81_465.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p82"><div class="pagenum">Page 82</div><div class="figure"><img src="../images/essay_p82_470.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p83"><div class="pagenum">Page 83</div><div class="figure"><img src="../images/essay_p83_475.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p84"><div class="pagenum">Page 84</div><div class="ptext"><p class="prose">Economic integration after the Second World War Study Sources E and F SOURCE E The following is adapted from a cartoon published in a French newspaper in 1951 after the treaty for forming the European Coal and Steel Community (ECSC) was signed. The goose represents Robert Schuman, French Foreign Minister at the time. The man sitting on the goose’s back is Konrad Adenauer, Chancellor of West Germany at that time. On each bag at the bottom left is written ‘coal’ or ‘steel’; on each helmet at the right is written ‘SS’, meaning Schutzstaffel, which was an elite military unit and a special police force in Nazi Germany. The caption is ‘The Goose with the Eggs of Steel’. DSE 2020 Q.3</p></div><div class="figure"><img src="../images/essay_p84_480.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p85"><div class="pagenum">Page 85</div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a document prepared by the British Foreign and Commonwealth Office in 1971 for the reference of the British Prime Minister regarding the debate over the European Economic Community (EEC). 1. Entry into the European Community would not of course affect the position of Monarchy. There are five other monarchs among the members and applicants. There is no question of any of these giving up their sovereignty. The Community will be a community of sovereign states. 2. In the Community all major decisions are taken by the Council of Ministers, on which we should be represented. Although the Treaties provide for majority voting on most matters, the member states recognize that it is not in practice possible to force another member state to act contrary to its vital national interests. (a) How did the cartoon in Source E provoke fear towards Germany? Explain your answer with reference to Source E.                                 (3 marks) (b) Is Source F meant to support or oppose Britain’s entry into EEC? Explain your answer with two clues from Source F.                               (4 marks) (c) ‘European economic integration was irresistible in the period 1945-2000.’ Do you agree? Explain your answer with reference to Sources E and F and using your own knowledge.                                                    (8 marks)</p></div></div><div class="page" id="essay_p86"><div class="pagenum">Page 86</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your answer with reference to Source E. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The cartoon provoked the fear of Nazi Germany's aggression that would threaten the security of France.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th></th>
+    <th>The caption of the cartoon is ‘The Goose with the eggs of steel’. The goose representing France ate the ‘Coal’ and ‘Steel’ from France and produced ‘SS’ helmet. It reflects that the cooperation of the ECSC would strengthen German military power, which threatened the security of France. Moreover, the man who represents Germany sit on the goose and attempted to cross the France boarder. It reflects that Germany was controlling France and threatened the France&#x27;s national safety. Therefore, it provoked the fear of Nazi Germany&#x27;s aggression and invasion in the WWII.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Is Source F meant to support or oppose Britain’s entry into EEC? Explain your answer with two clues from Source F. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>your answer with two clues from Source F. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>Source F supports.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 1st Clue + explain</strong></td>
+    <td></td>
+    <td>Firstly, the source mentions that ‘entry into the European Community would not of course affect the position of Monarchy’ and ‘the Community will be a community of sovereign states’. It reflects that joining the EC would not harm the sovereignty and could maintain the dignity and status of monarchy. Therefore, it supported.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. 2nd Clue + explain</strong></td>
+    <td></td>
+    <td>Secondly, the source mentions ‘it is not in practice possible to force another member state to act contrary to its vital national interests’. It reflects that Britain had the power to oppose the policies that would harm the national interest. Therefore, it supported because it would not harm the British national interest.</td>
+  </tr>
+</table></div></div></section>
+    <footer>DSE History Study Kit · Vol 4 IC · Essay Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

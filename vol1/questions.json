@@ -1,0 +1,87 @@
+{
+ "vol": "vol1",
+ "questions": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "WWI causes",
+   "q": "How far do you agree that alliance system was the most important factor leading to the outbreak of the First World War in 1914?",
+   "parts": [],
+   "a": "Alliance system turned a Balkan conflict into a general war ( rigidity of Schlieffen Plan, Dual Alliance / Triple Entente ). However, extreme nationalism and militarism created the hostile atmosphere; imperialist rivalry provided the flashpoint. Miscalculation (belief in a short war) was the immediate trigger. Conclusion: alliance system was a necessary amplifier but not sufficient alone — a multi-causal explanation is required."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "WWI causes",
+   "q": "Study Source A (a 1914 cartoon on alliance entanglement). How useful is Source A to historians studying the causes of WWI?",
+   "parts": [
+    "(a) What message does the cartoon convey?",
+    "(b) How far can the cartoon be trusted as evidence?"
+   ],
+   "a": "(a) Shows Europe trapped by alliance commitments — a 'chain' dragging nations into war. (b) Usefulness: reveals contemporary perception of alliances; limitation: propaganda / satire, oversimplifies cause-and-effect, pro-Entente bias. Cross-check with treaties (e.g. Dual Alliance 1879) and the Schlieffen Plan."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Crises",
+   "q": "'The Balkan crises (1908-1914) made war inevitable.' Discuss.",
+   "parts": [],
+   "a": "Bosnian Crisis (1908), two Balkan Wars (1912-13) and Sarajevo (1914) heightened tension between Austria-Hungary and Russia/Serbia. Yet war was not 'inevitable' — diplomacy had resolved earlier crises (Moroccan). Sarajevo was the spark; underlying factors (nationalism, alliance rigidity) made a local war likely to escalate. Agree war became highly probable but not predetermined."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Peacekeeping",
+   "q": "Compare Sources B and C on pre-war peace efforts. To what extent do they agree?",
+   "parts": [
+    "(a) Identify one similarity.",
+    "(b) Identify one difference."
+   ],
+   "a": "Similarity: both note great-power reluctance to fight. Difference: B credits Hague Conferences, C stresses their failure. Useful to show limited effectiveness of peacekeeping before 1914."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Impact",
+   "q": "To what extent was the First World War a turning point in European history?",
+   "parts": [],
+   "a": "Yes: collapse of 4 empires (German, Austro-Hungarian, Russian, Ottoman), rise of US/USSR, League of Nations, social change (women's role). No: underlying power rivalry continued; colonialism persisted; 1914 settlements sowed WW2. Judgement: a major but incomplete turning point."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Miscalculation",
+   "q": "How important was 'miscalculation of European powers' compared with long-term factors in causing WWI?",
+   "parts": [],
+   "a": "Miscalculation (belief war would be short, underestimating mobilisation schedules, blank-cheque) converted tension into actual war in July 1914. But without long-term factors (nationalism, alliance, arms race, imperialism) there would be no combustible material. Miscalculation = trigger; long-term = cause. Both essential."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Nationalism",
+   "q": "Source D is a Serbian nationalist pamphlet (1914). What is its perspective and purpose?",
+   "parts": [
+    "(a) Whose view does it represent?",
+    "(b) Why was it produced?"
+   ],
+   "a": "(a) Slavic / South-Slav nationalist view. (b) To rally support for unifying S. Slavs under Serbia and oppose Austro-Hungarian rule; explains the climate that produced the Sarajevo assassination."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Arms race",
+   "q": "'The naval arms race between Britain and Germany was the main cause of WWI.' Comment.",
+   "parts": [],
+   "a": "The Anglo-German naval race (Dreadnought) worsened Anglo-German relations and pushed Britain toward the Entente. But it was one of several factors; the land arms race / conscription on the continent was equally important. Overstates a single cause."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Alliance",
+   "q": "Using Sources E and F, assess whether alliances were defensive or aggressive.",
+   "parts": [
+    "(a) What does E claim?",
+    "(b) What does F claim?"
+   ],
+   "a": "E (German) presents alliances as defensive; F (French/Russian) as encirclement. Both reflect self-justification — shows alliances were perceived as threatening by the other side, raising insecurity."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Sarajevo",
+   "q": "Why did the assassination at Sarajevo lead to a European war rather than a local Balkan conflict?",
+   "parts": [],
+   "a": "Because of alliance commitments (A-H backed by Germany; Serbia by Russia/France), the Schlieffen Plan timetable, and miscalculation (A-H's 'blank cheque', Russia's partial mobilisation). Local crisis escalated through the rigid alliance system within 5 weeks."
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 1 · First World War — Supplementary: Essay Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 1 · First World War — Supplementary: Essay Bank</h1>
+  <p class="subtitle">Model Essays · Marking Scheme Analysis · Source: Johnnyma History (English)</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>Essay Bank</h4><ul class="toc"><li><a href="#sec_essay_3">ESSAY Bank — First World War</a><ul><li><a href="#sub_essay_4">ESSAY #1 — Factors of WWI (Relative Importance)</a></li><li><a href="#sub_essay_10">ESSAY #2 — Germany vs Britain in causing WWI</a></li><li><a href="#sub_essay_15">ESSAY #3 — Paris Peace Settlements &amp; New International Order</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_essay_3"><h2 class="bigtopic">ESSAY Bank — First World War</h2><div class="subtopic" id="sub_essay_4"><h3>ESSAY #1 — Factors of WWI (Relative Importance)</h3></div><div class="page" id="essay_p4"><div class="pagenum">Page 4</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: Assess the importance of (Factor A) relative to other factors ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: Extreme nationalism (極端民族主義) ◼ Result: First World War (第一次大戰) Type of question: First Type Relative Importance Question – Single Factor Comparison Question (第一種相對重要性題目 – 單因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to explain</li><li>How extreme nationalism (極端民族主義) (Factor A) caused the outbreak</li></ul>
+<p class="prose">of the First World War. (第一次大戰)</p>
+<ul class="content-list"><li>List out other factors of the First World War (Factor B, C, D), explain the</li></ul>
+<p class="prose">importance of other factors and compare the relative importance with Extreme nationalism (Factor A)</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of extreme nationalism (Factor A) and B)</li></ol>
+<p class="prose">Importance of other factors + comparison should be almost balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: Agree / Disagree</li><li>Agree: Extreme nationalism is the most important factor: Extreme</li></ul>
+<p class="prose">nationalism &gt; Other factors</p>
+<ul class="content-list"><li>Disagree: Extreme nationalism is NOT the most important factor: Other</li></ul>
+<p class="prose">factors &gt; Extreme nationalism</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of the First World War.</li></ul>
+<p class="prose">Assess the importance of extreme nationalism relative to other factors in leading to the First World War.</p></div></div><div class="page" id="essay_p5"><div class="pagenum">Page 5</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: Extreme nationalism is the most important factor in leading to WWI</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> French Revanchism resulted in the formation of two opposing camps and the outbreak of WWI</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> The conflicts on Balkans between Pan-Germanism and Pan-Slavism resulted in the Sarajevo Assassination and break out of WWI</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Pan-Germanism and British Hegemonism split Europe into two opposing camps and enlarged the war scale and caused WWI</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Other Factors & Comparison</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) Importance of arms race & Compare: Extreme nationalism is more important than arms race</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor C) Importance of alliance system & Compare: Extreme nationalism is more important than alliance system</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor D) Importance of colonial competition & Compare: Extreme nationalism is more important than colonial competition</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p6"><div class="pagenum">Page 6</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">WWI broke out in 1914. Apart from extreme nationalism, there are other three factors that result in the First World War, which are alliance system, arms race and imperialism. In my opinion, extreme nationalism is the most important factor since it is more important than the other three factors.</p>
+<h4 class="sec-header">A. Importance of extreme nationalism (極端民族主義) (How it led to</h4>
+<p class="prose">the outbreak of WWI?)</p>
+<ol class="content-list"><li class="num-item">French Revanchism</li></ol>
+<p class="prose">Firstly, French Revanchism resulted in the formation of two opposing camps and the outbreak of WWI. Prussia led the German Confederation (德意志邦聯) to defeat France in 1871 and proclaimed their union as the German Empire. A harsh Treaty of Frankfurt (法蘭克福條約) was signed. For example, Alsace and some part of Lorraine were ceded to Germany and indemnity of 5 billion francs was paid. Germany even stationed army in France till 1873, which hugely humiliated the French and created a Revanchism against Germany.   //   As a newly established empire, Germany was not able to afford another war in short run. Therefore, Bismarck created alliance System to isolate France diplomatically such as the League of the Three Emperors (三帝同盟) in 1873 and the Triple Alliance (三國同盟) in 1882 to avoid France from takeing revenge.   // However, France successfully broke the diplomatic isolation such as forming the Franco-Russian Alliance with Russia in 1894 and the Triple Entente in 1907 with Britain and Russia due to change of diplomatic policies of Germany after 1890s, which formally created two opposing camps and led to the outbreak of WWI.   //   The nations supported the allies in the conflicts. The relation of two opposing camps was further intensified and scale of war enlarged, which caused the outbreak of WWI.</p>
+<ol class="content-list"><li class="num-item">Pan-Germanism and Pan-Slavism</li></ol>
+<p class="prose">Secondly, the conflicts on Balkans between Pan-Germanism and Pan-Slavism resulted in The Sarajevo Assassination and break out of WWI The power of Austria-Hungary declined in mid 1800s. Supported by the Pan-Germanism, Austria-Hungary expanded the sphere of influence to Balkans to strengthen the power of empire. //  Moreover, Serbia was independent after 1878 and was affected by the Pan-Slavism to implement the Greater Serbia Movement (大塞爾維亞運動). Therefore, she aimed to expand Assess the importance of extreme nationalism relative to other factors in leading to the First World War.</p></div></div><div class="page" id="essay_p7"><div class="pagenum">Page 7</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>However, in comparison, extreme nationalism is more important than arms race.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>比較點 1</strong></td>
+    <td>rstly, in terms of causality, extreme nationalism resulted in arms race.</td>
+  </tr>
+</table>
+<p class="prose">influence to Balkans to establish a strong Slavic Empire (斯拉夫帝國) under the leadership of Russia, which led a serious conflicts and hostile relations with Austria-Hungary. // The aggressive foreign expansion policy of Austria-Hungary was mutually exclusive with ‘Greater Serbia’ Movement. Therefore, it caused conflicts in Balkans. For example, Austria-Hungary annexed Bosnia and Herzegovina in 1908. It made Serbia discontent. Austria-Hungary also supported the independence of Albania in order to stop Serbia from expanding or assessing to Adriatic Sea, which further intensified their hostility.   //   The above conflicts triggered the anti-Austria emotion and finally caused The Sarajevo Assassination and caused the outbreak of WWI.</p>
+<ol class="content-list"><li class="num-item">Germany’s Pan-Germanism and Britain’s Hegemonism</li></ol>
+<p class="prose">Finally, Germany’s Pan-Germanism and Britain’s Hegemonism further split Europe into two opposing camps and enlarged the scale of war and resulted in WWI. British hegemonism focused on maintaining the absolute advantage of British naval force and colonial interest.  //  However, Germany adopted World Policy (世界政策) after 1890 to expand colonies and naval power, which threatened British Hegemonism. For example, Germany passed 5 Fleet Acts in 1898 – 1912 to expand the naval power.  //  Britain saw the challenges of Germany. Therefore, she ended the Splendid isolationist policy and formed the Triple Alliance with France and Russia in 1907 to counter the aggression of Germany. It split Europe into two opposing camps and paved the way for WWI.</p>
+<h5 class="sub-header">B. Other factors (其他因素) and comparison</h5>
+<ol class="content-list"><li class="num-item">(Factor B) Arms Race</li></ol>
+<p class="prose">Apart from extreme nationalism, arms race also caused the outbreak of WWI.   // Importance of Arms Race (Factor B) The powers were aggressive to expand its military force and equipment. For example, Germany passed 5 Fleet Acts from 1898 to 1912 to significantly expand the naval power. She aimed to build a navy that had 2/3 size of the British navy. Moreover, Germany’s dreadnoughts increased from 5 in 1910 to 22 in 1914. British dreadnoughts increased from 10 in 1910 to 34 in 1914. 扣題 The above military expansion intensified the hostility of powers and worsened their relations. Moreover, it made the powers more intended to solve the conflicts in force, which resulted in the First World War. 比較點1 Firstly, in terms of causality, extreme nationalism resulted in arms race. The military expansion could strengthen the power of a country and enhance the national prestige. For example, Britain participated in naval competition with Germany in order to maintain the naval supremacy and hegemonism.</p></div></div><div class="page" id="essay_p8"><div class="pagenum">Page 8</div><div class="ptext"><p class="prose">比較點2 Secondly, in terms of extent of impact, extreme nationalism directly resulted in the outbreak of WWI but arms race is only an indirect factor. Arms race only worsened the powers relations and would not result in a war directly without outbreak of conflicts. However, nationalism directly resulted in the conflicts between Austria-Hungary and Serbia, which caused the Sarajevo Assassination and WWI in 1914.</p>
+<ol class="content-list"><li class="num-item">(Factor C) Alliance System</li></ol>
+<p class="prose">Alliance system also caused the outbreak of WWI.   //   Importance of Alliance System (Factor C) The powers formed alliance system since 1873 to combat against the enemies such as Triple alliance (1882) and Triple Entente (1907). 扣題 The alliance system led to formation of two opposing camps. It made the powers intended not to compromise in a conflict. For example, France did not compromise in the Second Moroccan Crisis in 1911 with full support of Britain. It finally forced Germany to back down and worsened their relations, which paved the way to WWI. Moreover, alliance system enlarged the war scale because it would drag other allies into war. However, in comparison, extreme nationalism is more important than alliance system. 比較點1 Firstly, in terms of causality, extreme nationalism resulted in alliance system. After 1871 Franco-Prussian War, France determined to take revenge on Germany driven by French Revanchism. It made Bismarck create the alliance system to isolate France and prevent her from taking revenge. Therefore, extreme nationalism caused the formation of alliance system. 比較點2 Secondly, in terms of extent of impact, extreme nationalism directly caused the outbreak of WWI but alliance system is only an indirect factor. Although alliance system intensified the hostility among two opposing camps, it would not cause the outbreak of WWI without crisis. However, nationalism directly resulted in the conflicts between Austria-Hungary and Serbia. It caused the Sarajevo assassination, which is the root cause of WWI.</p></div></div><div class="page" id="essay_p9"><div class="pagenum">Page 9</div><div class="ptext"><ol class="content-list"><li class="num-item">(Factor D) Colonial Competition</li></ol>
+<p class="prose">Colonial Competition also caused the outbreak of WWI.   //   Importance of Colonial Competition (Factor D) The intense colonial rivalries caused pre-war crisis and worsened the relations of the powers and intensified hostility. For example, two Moroccan Crisis did not only intensify the relations of Germany and France, but also the relations of two opposing camps when the allies intervened in the crisis, which paved the way for WWI. However, in comparison, extreme nationalism is more important than colonial competition. 比較點1 Firstly, in terms of causality, extreme nationalism caused the colonial competition. Driven by the extreme nationalism, the European powers expanded the colonies to strengthen the power. Therefore, extreme nationalism is the main drive of colonial competition. 比較點2 Secondly, in terms of extent of impact, extreme nationalism directly caused the expansion of Austria-Hungary and Serbia in Balkans. It directly caused the Sarajevo Assassination and outbreak of WWI. Oppositely, colonial competition was not important because most of them were solved before 1914. For example, Fashoda Incident (1898) was solved in Entente Cordiale in 1904. The Second Moroccan Crisis was also solved in 1911. Therefore, extreme nationalism is more important.</p>
+<ol class="content-list"><li class="num-item">Conclusion</li></ol>
+<p class="prose">Apart from extreme nationalism, there are other three factors that result in the First World War, which are alliance system, arms race and imperialism. In my opinion, extreme nationalism is the most important factor since it is more important than the other three factors.</p></div></div><div class="subtopic" id="sub_essay_10"><h3>ESSAY #2 — Germany vs Britain in causing WWI</h3></div><div class="page" id="essay_p10"><div class="pagenum">Page 10</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: More important (更重要) ⚫ The question provides two factors (兩個因素) ◼ Factor A: Germany ◼ Factor B: Britain Type of question: Second Type Relative Importance Question – Two factors comparison (第二種相對重要性題目 - 雙因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the impact of Germany (Factor A) and Britain (Factor B) on</li></ul>
+<p class="prose">causing the First World War (How did Germany and Britain cause the outbreak of the First World War?)</p>
+<ul class="content-list"><li>Compare the relative importance of Germany (Factor A) and Britain (Factor</li></ul>
+<h5 class="sub-header">B) on causing the First World War.</h5>
+<ul class="content-list"><li class="num-item">The content of two factors should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree with the statement</li><li>Agree: Germany (Factor A) &gt; Britain (Factor B)</li><li>Disagree: Britain (Factor B) &gt; Germany (Factor A)</li><li>There is no hindered stance</li><li class="num-item">Covered topic: Role and importance of Britain and Germany</li></ul>
+<p class="prose">‘Germany was more important than Britain in causing the First World War.’ Do you agree? Explain your view. (Amended from DSE 2017 ESSAY Q.4)</p></div></div><div class="page" id="essay_p11"><div class="pagenum">Page 11</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: I agree with the question</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Extreme Nationalism</strong></td>
+    <td></td>
+    <td>1) Importance of Germany 2) Importance of Britain 3) Compare: Germany is more important than Britain</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Alliance system</strong></td>
+    <td></td>
+    <td>1) Importance of Germany 2) Importance of Britain 3) Compare: Germany is more important than Britain</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Arms Race</strong></td>
+    <td></td>
+    <td>1) Importance of Germany 2) Importance of Britain 3) Compare: Germany is more important than Britain</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Colonial Competition</strong></td>
+    <td></td>
+    <td>1) Importance of Germany 2) Importance of Britain 3) Compare: Germany is more important than Britain</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p12"><div class="pagenum">Page 12</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">The conflicts of European countries caused the outbreak of WWI in 1914. I agree that ‘Germany was more important than Britain in in causing the First World War.’ I will discuss the importance of Germany and Britain in leading to WWI by different factors of WWI and assess why Germany is more important than Britain.</p>
+<ol class="content-list"><li class="num-item">入題點1: Extreme nationalism</li></ol>
+<p class="prose">Factor A (Germany) In terms of extreme nationalism, Germany is more important than Britain. Germany implemented World Policy (世界政策) in 1900s to expand the colonies and strengthen the naval power. It intensified the arms race and colonial competition and the mistrust of the countries, which paved the way for WWI. Moreover, driven by the Pan-Germanism, Germany fully supported the expansion of Austria-Hungary in Balkans. For example, it supported the annexation of Bosnia in 1908 and provided ‘Blank Cheque‘ to Austria-Hungary after the outbreak of the Sarajevo Assassination. It finally caused the outbreak of WWI.   //   Moreover, Germany declared war on France and Russia in order to support Austria-Hungary. Factor B (Britain) Oppositely, British Hegemonism (霸權主義) also caused the outbreak of WWI. British hegemonism focused on maintaining the absolute advantage of British naval force and colonial interest. After Germany adopted World Policy (世界政策) to challenge Britain, Britain saw the threat and challenges of Germany, which made her end the Splendid isolationist policy (光 榮孤立政策) and form the Triple Entente (三國協約) in 1907 to counter the aggression of Germany. It further intensified the hostility of two opposing camps and paved the way for WWI. Finally, Britain declared war on Germany, which enlarged the war scale. Comparison In comparison, Germany is more important than Britain. 比較點1 Firstly, the Pan-Germanism made Britain form the Triple Entente. Britain abolished the Splendid Isolationist policy and formed the Triple Entente because of German threat. It also made Britain participate in the war. Therefore, Germany is more important. 比較點2 Moreover, Germany directly caused the outbreak of WWI. The Pan-Germanism supported the expansion of Austria-Hungary in Balkans which caused the conflicts with Serbia and paved the way to the Sarajevo Assassination. Germany even provided ‘Blank Cheque’ to Austria-Hungary which turned a local conflict to a world war. Oppositely, British Hegemonism is not the major cause of WWI. Britain only declared war on Germany after she invaded Belgium. Therefore, Britain was less important. ‘Germany was more important than Britain in causing the First World War.’ Do you agree? Explain your view. (Amended from 2017 ESSAY Q.4)</p></div></div><div class="page" id="essay_p13"><div class="pagenum">Page 13</div><div class="ptext"><ol class="content-list"><li class="num-item">入題點2: Alliance system</li></ol>
+<p class="prose">Factor A (Germany) In terms of alliance system, Germany is more important than Britain. Germany was the founder of alliance system. Germany established the alliance system to prevent France from taking revenge such as forming the League of the Three Emperors (三帝同盟) in 1873 and the Triple Alliance (三國同盟) in 1882. It paved the way for the formation of two opposing camps. Moreover, policy of World Policy threatened interest of Russia and Britain, which caused the formation of the Triple Entente (三國協約). It reflects that Germany caused the establishment of two opposing camps. It paved the way for WWI and enlarged the war scale. //  Moreover, Germany declared war on France and Russia in order to support Austria-Hungary. Factor B (Britain) Oppositely, German colonial and military expansion threatened Britain. Britain saw the threat of Germany and ended the Splendid isolationist policy. For example, she signed the Entente Cordiale (摯誠協定) with France in 1904 and formed the Triple Entente in 1907 to counter German aggression. It caused the formation of two opposing camps and intensified their hostility. For example, Britain fully supported France in two Moroccan Crises, which paved the way for WWI. Comparison In comparison, Germany is more important than Britain. 比較點1 Firstly, Germany is the founder of alliance system. The formation of alliance system originated from the League of the Three Emperors (三帝同盟) formed by Germany in 1873. Oppositely, Britain only participated in alliance in the 1900s. Therefore, Germany is more important. 比較點2 Secondly, Germany caused the formation of the Triple Entente. Russia joined the Triple Entente because Germany supported the expansion of Austria-Hungary in Balkans. It threatened the interest of Russia. Germany also threated the hegemony of Britain, which made Britain end the Splendid isolationist policy. It reflects that German aggression caused the formation of two opposing camps. Therefore, Germany is more important.</p>
+<ol class="content-list"><li class="num-item">入題點3: Arms race</li></ol>
+<p class="prose">Factor A (Germany) In terms of arms race, Germany is more important than Britain. Germany significantly expanded the military power and challenged the naval British supremacy. For example, Germany passed 5 Fleet Acts from 1898 to 1912 to significantly expand the naval power. It aimed to build a navy that had 2/3 size of the British navy. Moreover, Germany competed with Britain in developing Dreadnought (無畏艦). Germany totally built 22 Dreadnought. It shows that Germany intensified the arms race and tension of powers. It sped up the arms race and paved the way for WWI.</p></div></div><div class="page" id="essay_p14"><div class="pagenum">Page 14</div><div class="ptext"><p class="prose">Factor B (Britain) Oppositely, Britain also participated in arms race with other powers to protect the interest and security of the colonial empire. For example, Britain competed with Germany in building Dreadnought in 1900s and had 34 Dreadnought in total in 1914, which was 12 more than Germany. The naval race of Britain and Germany intensified their hostility. It made them more intended to solve the crisis in force, which paved the way for WWI. Comparison In comparison, Germany is more important than Britain. Germany initiated the naval race with Britain. World Policy threatened British naval supremacy and colonies. It made Britain expand the naval power to respond to the challenges of Germany, which intensified their naval race. It shows that Germany trigger the naval race. Therefore, Germany is more important.</p>
+<ol class="content-list"><li class="num-item">入題點4: Colonial competition</li></ol>
+<p class="prose">Factor A (Germany) In terms of colonial competition, Germany is more important than Britain. Germany decided to expand colonies since the 1890s. For example, Germany invaded Shandong in 1897, Caroline Islands in 1898 and joined Eight-Nation Alliances in 1900. Moreover, Germany competed with France for the control of Morocco, which triggered Two Moroccan Crises in 1905 and 1911. The colonial aggression of Germany caused the formation of the Triple Entente and intensified the relations of two camps, which paved the way for WWI. Factor B (Britain) Oppositely, Britain also expanded the colonies, which intensified the hostility with other powers. For example, Britain adopted 2C Plan to link the Cape of Good Hope (好望角) and Cairo (開羅) to expand the colonial influence in Africa. Britain and France also competed for the control of Fashoda (法紹達) and caused the Fashoda Crisis in 1898. Britain was the largest colonial empire. The colonial expansion intensified the European colonial competition and paved the way for WWI. Comparison In comparison, Germany is more important than Britain. Although Britain was the largest colonial empire, the British colonial conflicts with other powers were solved. For example, signing of the Entente Cordiale in 1904 solved the long-lasting colonial conflicts with France. Therefore, it is not very significant.   //   Oppositely, the First Moroccan Crisis intensified the tension among Britain, France and Germany, which sped up the formation of the Triple Entente. Therefore, Germany is more important.</p></div></div><div class="subtopic" id="sub_essay_15"><h3>ESSAY #3 — Paris Peace Settlements &amp; New International Order</h3></div><div class="page" id="essay_p15"><div class="pagenum">Page 15</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: International order before 1919 ◼ Subject B: International order after 1919 Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: International order before 1919</li><li>Subject B: International order after 1919 (If the international order after</li></ul>
+<p class="prose">1919 was different with the international order before 1919, Paris Peace Settlements (1919-23) established a new international order)</p>
+<ol class="content-list"><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student is not required to provide a stance because the question only</li></ol>
+<p class="prose">require candidate to explain how the Paris Peace Settlements (1919-23) established a new international order. (There is hindered stance: Paris Peace Settlements (1919-23) established a new international order)</p>
+<ol class="content-list"><li class="num-item">Covered topic: Impact of Paris Peace Settlements (1919-23)</li><li class="num-item">Student should also pay attention to below</li></ol>
+<p class="prose">⚫ Student must discuss the international order before and after 1919 at the same time to justify Paris Peace Settlements (1919-23) established a new international order. (International order after 1919 was different with the international order after 1919.) ⚫ International order: international rule set out by the powers to settle with international affairs and conflicts. [DSE practice paper Q.4] Examine how the Paris Peace Settlements (1919-23) established a new international order.</p></div></div><div class="page" id="essay_p16"><div class="pagenum">Page 16</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td></td>
+    <td>1) International order “before” Paris Peace Settlement: International affairs were dominated by five powers 2) International order “after” Paris Peace Settlement 3) Small comparison: “Before” and “After” is different</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td></td>
+    <td>1) International order “before” Paris Peace Settlement 2) International order “after” Paris Peace Settlement 3) Small comparison: “Before” and “After” is different</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect</strong></td>
+    <td></td>
+    <td>1) International order “before” Paris Peace Settlement 2) International order “after” Paris Peace Settlement 3) Small comparison: “Before” and “After” is different</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect</strong></td>
+    <td></td>
+    <td>1) International order “before” Paris Peace Settlement 2) International order “after” Paris Peace Settlement 3) Small comparison: “Before” and “After” is different</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect</strong></td>
+    <td></td>
+    <td>1) International order “before” Paris Peace Settlement 2) International order “after” Paris Peace Settlement 3) Small comparison: “Before” and “After” is different</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p17"><div class="pagenum">Page 17</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">“International order” means an international rule set out by the powers to settle with international affairs and conflicts. I think Paris Peace Settlement established new international orders in political, economic, diplomatic and military aspects. I would explain one by one below.</p>
+<ol class="content-list"><li class="num-item">Political aspect: Britain and France’s domination of international affairs</li></ol>
+<p class="prose">Politically, Paris Peace settlements established a new international order of Britain and France’s domination of international affairs. Before WWI, the power of five powers – Britain, France, Russia, Germany and Austria-Hungary were balanced. Moreover, they formed two opposing camps – Triple Entente and Triple Alliance. No single country could dominate the international affairs. For example, Britain and France successfully forced Germany to make concession in Two Moroccan Crisis but Germany and Austria-Hungary also successfully forced Russia to back down in Bosnian Crisis in 1908. After WWI However, Paris Peace Conference established a new international order. “Treaty of Versailles” (《凡爾賽條約》) weakened the power of Germany. Germany lost 13% land, 12% population, bear 6,600 million reparation and was only allowed to keep 100,000 army. It significantly weakened Germany’s economic and military power. Moreover, Austria and Hungary were split in “Treaty of St. Germain” (《聖澤門條約》). New countries such as Czechoslovakia and Poland were established. These countries were weak. U.S. adopted isolationist policy after WWI such as not joining LN in 1919. Therefore, the international affairs were dominated by France and Britain. For example, “Locarno Pact” (《羅加諾公約》) was initiated by Britain and France with Germany, Belgium and Italy in 1925. It successfully set the rule to settle the conflicts by arbitration (仲裁) and recognized the post-war borders. Moreover, After Germany invaded Sudetenland, Britain and France organized “Munich Conference” to resolve the crisis. Therefore, Paris Peace Settlement established a new international order of Britain and France’s domination of international affairs. [DSE practice paper Q.4] Examine how the Paris Peace Settlements (1919-23) established a new international order.</p></div></div><div class="page" id="essay_p18"><div class="pagenum">Page 18</div><div class="ptext"><ol class="content-list"><li class="num-item">Political aspect: Redraw the European map by national self-determination principal</li></ol>
+<p class="prose">Politically, Paris Peace settlements established a new international to redraw the European map by national self-determination principal. Before WWI, the different races were ruled by a strong nation. For example, Austria-Hungary was formed by different ethnic groups such as Germans (日耳曼人), Hungarians (匈牙利人), Czechoslovakia’s (捷克人), Poles (波蘭人) and other ethnic groups in Balkans such as Romanians (羅馬尼亞人), Slovaks (斯洛伐克人) and Serbs (塞爾維亞人). After WWI However, Paris Peace Conference established a new international order. European map was redrawn by national self-determination principal according to the suggestion of 14 points. Austria and Hungary were split in “Treaty of St. Germain” (《聖澤門 條約》). New countries such as Czechoslovakia, Poland and Yugoslavia were established. The nations were able to become independent based on principal of national self-determination. This international order even continued after WWII. The members of UN agreed that national self-determination is basic human right during discussion of International Bill of Human Rights (國際人權公約). Therefore, Paris Peace Settlement established a new international order of national self-determination.</p>
+<ol class="content-list"><li class="num-item">Economic aspect: U.S.-led economic system</li></ol>
+<p class="prose">Economically, Paris Peace settlement established a U.S.-led economic system. Before WWI, economic growth of Britain and France was very rapid due to the industrialization and trade with colonies. The economic system was controlled by Britain and France. Pound sterling (英鎊) and Franc (法郎) were mostly used international currency. After WWI However, Paris Peace Conference established a new international order. WWI caused serious economic destruction to Britain and France. For example, British government debt increased from 0.65 billion in 1914 to 7.8 billion in 1920. Power of defeated countries was weakened. Oppositely, U.S. accumulated a lot of wealth and gold during WWI and became the largest creditor (債權國) in the world. U.S. therefore was able to provide economic assistance to the defeated countries such as “Dawes Plan” (1924) and “Young Plan” (1929). Moreover, Great Depression caused serious destruction to the world. It reflects that the economic system was dominated by U.S.</p></div></div><div class="page" id="essay_p19"><div class="pagenum">Page 19</div><div class="ptext"><ol class="content-list"><li class="num-item">Military aspect: World-wide balance military structure</li></ol>
+<p class="prose">In military aspect, Paris peace settlement established a new international order of a world-wide balance military structure. Before WWI, the military power of European countries was higher than other countries. It also enabled them to expand the colonial sphere of influence by strong military power. After WWI However, Paris Peace Conference established a new international order. The military structure changed to a world-wide balance structure. “Treaty of Versailles” (《凡爾賽 條約》) weakened the military power of Germany. Germany was only allowed to keep 100,000 army, 15,000 naval forces and forbidden to own submarines and aeroplanes. “Treaty of St. Germain” (《聖澤門條約》) disintegrated Austria-Hungary. The military power of new established countries such as Czechoslovakia, Austria and Poland were weak. Oppositely, U.S. accumulated a lot of wealth and gold during WWI, which strengthened its military power. Japan also became a victories country in Paris peace settlement and was recognized as a power. For example, U.S., Britain, Japan, France and Italy signed “Five Powers Pact” to fix the capital ship’s ratio in 5:5:3:1.75:1.75 in “Washington Naval Conference” (1921-22). It reflects that Japan and U.S. were recognized as military power after Paris Peace settlement, which shaped to a world-wide balance military structure</p>
+<ol class="content-list"><li class="num-item">Diplomatic aspect: International institution of resolving international conflicts</li></ol>
+<p class="prose">Diplomatically, Paris Peace settlement established a new international order of an international institution of resolving international conflicts. Before WWI, there was no recognized international institution to resolve the conflict. Powers would organize conference to resolve the crisis. For example, “Algeciras Conference” was organized in 1906 to solve the conflict of Germany and France after The First Moroccan Crisis. After WWI However, Paris Peace Conference established a new international order. The League of Nations established in 1920, which aimed to maintain world peace and solve the conflicts of countries. It was also successful in 1920s. For example, it imposed economic sanction to Yugoslavia to force her from stopping annexation in Albania and solved the boundary conflict between Greece (希臘) and Bulgaria (保加利亞). Moreover, International Labor Organization (國 際勞工組織) was set up to improve the working condition. The Permanent Court of International Justice (常設國際法庭) was also established to solve the conflicts among nations.</p></div></div></section>
+    <footer>DSE History Study Kit · Vol 1 First World War · Essay Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

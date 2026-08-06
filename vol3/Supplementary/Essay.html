@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 3 · Cold War — Supplementary: Essay Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 3 · Cold War — Supplementary: Essay Bank</h1>
+  <p class="subtitle">Model Essays · Marking Scheme Analysis · Source: Johnnyma History (English)</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>Essay Bank</h4><ul class="toc"><li><a href="#sec_essay_4">ESSAY Bank — Cold War</a><ul><li><a href="#sub_essay_4">HKDSE Sample Paper — Cold War origins</a></li><li><a href="#sub_essay_8">HKDSE Practice Paper — Cold War characteristics</a></li><li><a href="#sub_essay_12">DSE 2012 — Cold War development</a></li><li><a href="#sub_essay_18">DSE 2013 — Impact of Cold War on Europe/Asia</a></li><li><a href="#sub_essay_24">DSE 2014 — Cold War development</a></li><li><a href="#sub_essay_30">DSE 2015 — End of Cold War</a></li><li><a href="#sub_essay_36">DSE 2016 — Cold War as a turning point</a></li><li><a href="#sub_essay_42">DSE 2017 — Factors of Cold War development/end</a></li><li><a href="#sub_essay_48">DSE 2018 — Cold War impact on USSR/USA</a></li><li><a href="#sub_essay_60">DSE 2019 — Cold War development phases</a></li><li><a href="#sub_essay_66">DSE 2020 — Cold War vs post-Cold War world</a></li><li><a href="#sub_essay_72">DSE 2021 — Cold War origins and development</a></li><li><a href="#sub_essay_84">DSE 2022 — Cold War development and end</a></li><li><a href="#sub_essay_90">DSE 2023 — Cold War factors and impact</a></li><li><a href="#sub_essay_102">DSE 2024 — Cold War development and end</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_essay_4"><h2 class="bigtopic">ESSAY Bank — Cold War</h2><div class="subtopic" id="sub_essay_4"><h3>HKDSE Sample Paper — Cold War origins</h3></div><div class="page" id="essay_p4"><div class="pagenum">Page 4</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>HKDSE PRACTICE PAPER Assess the significance of Gorbachev relative to other factors which brought about the end of the Cold War.</th>
+    <th>P. 5</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2013 The Cold War brought more benefits than harms to Europe.’ Comment on the validity of this statement with reference to Europe’s development in the period 1946 – 91.</strong></td>
+    <td>P. 11</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2014 A Characteristic of the Cold War (1946-91) was US response to USSR challenges rather than USSR esponse to US challenges.’ Do you agree? Justify your view.</strong></td>
+    <td>P. 17</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2016 Trace and explain the relationship between US and the USSR during the period 1943 - 91.</strong></td>
+    <td>P. 30</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2017 n what ways did the USSR affect the development of the Cold War in the period 1946 - 91?</strong></td>
+    <td>P. 42</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2018 How ‘cold’ was the Cold War? Explain your view.</strong></td>
+    <td>P. 54</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2019 To what extent was the end of Cold War due to Mikhail Gorbachev’s liberalization policy? Explain your view.</strong></td>
+    <td>P. 68</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2020 Assess the relative importance of ideological difference and national interest with respect to the development of the Cold War in the period 1946 – 91.</strong></td>
+    <td>P. 88</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2021 Examine the impact of the North Atlantic Treaty Organization and the European Community on the historical development of Europe in the second half of the 20th century.</strong></td>
+    <td>P. 99</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2022 Examine the roles played by the USA in the development of the Cold War in the period 1946-91.</strong></td>
+    <td>P. 104</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2024 To what extent did the development of the Cold War affected by the ‘fear of nuclear war’ in the period 1962 – 85? Explain your view.</strong></td>
+    <td>P. 121</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2025 The development of the Cold War was dominated by the roles played by the USSR in the period 1979 - 90.’ To what extent do you agree with this statement? Explain your answer.</strong></td>
+    <td>P. 132</td>
+  </tr>
+</table></div></div><div class="page" id="essay_p5"><div class="pagenum">Page 5</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: Significance of (Factor A) relative to other factors ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: Gorbachev (戈巴卓夫) ◼ Result: End of the Cold War (冷戰結束) Type of question: First Type Relative Importance Question – Single Factor Comparison Question (第一種相對重要性題目 – 單因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to explain</li><li>How Gorbachev (戈巴卓夫) (Factor A) caused the end of the Cold War</li><li>List out other factors of end of the Cold War (Factor B, C, D), explain the</li></ul>
+<p class="prose">importance of other factors and compare the relative importance with Gorbachev (Factor A)</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of Gorbachev (Factor A) and B) Importance of other</li></ol>
+<p class="prose">factors + comparison should be almost balanced (50:50 / 60:40)</p>
+<ul class="content-list"><li class="num-item">Stance: Agree / Disagree</li><li>Agree: Gorbachev is the most important factor: Gorbachev &gt; Other factors</li><li>Disagree: Gorbachev is NOT the most important factor: Other factors &gt;</li></ul>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Relative importance of the causes of end of the Cold War</li></ul>
+<p class="prose">[DSE PRACTICE PAPER Q.6] Assess the significance of Gorbachev relative to other factors which brought about the end of the cold war.</p></div></div><div class="page" id="essay_p6"><div class="pagenum">Page 6</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: Gorbachev is the most important factor in leading to end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Importance of Gorbachev (Factor A)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Economic aspect) ‘Perestroika’ (新思維) (liberal economic reform) implemented by Gorbachev caused serious economic problem and paved the way to the end of the Cold War</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Political aspect) Glasnost (開放) (liberal political reform) implemented by Gorbachev caused the dissolution of the USSR and end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Political aspect) Gorbachev’s Sinatra Doctrine relaxed the control over the Eastern Europe, which sped up the collapse of Warsaw Pact and caused the end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Diplomatic aspect) Diplomatically, Gorbachev actively improved relations with the US and signed many treaties for disarmament, which alleviated the intense arms race before 1985 and improved relations. It paved the way to the end of the Cold War.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Other Factors & Comparison</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) Explain the importance of the U.S. foreign policy & Compare relative importance: Gorbachev is more important than the U.S. foreign policy</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor C) Explain the importance of collapse of the Warsaw Pact & Compare relative importance: Gorbachev is more important than the collapse of Warsaw Pact</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor D) Explain the importance of economic hardship of the USSR & Compare relative importance: Gorbachev is more important than economic hardship of the USSR</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p7"><div class="pagenum">Page 7</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>A) Importance of Gorbachev (How it led to end of Cold War?)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) (Economic) Failure of Gorbachev’s economic reforms resulted in the end of cold wa</strong></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>caused serious economic problem and paved the way to the end of the Cold War. Gorbachev implemented liberal economic policies to improve the economy. For example, he abolished the collective farming to enhance productivity. Moreover, he allowed foreigners to invest in USSR in form of a joint venture. In 1987 to accelerate economic development. // However, the economic reform was not only successful but resulted in more serious economic problem. Since the government cancelled control over production of consumer goods, the supplies of these goods therefore were short of supplies. For example, GNP dropped by 17% in 1991 and the inflation rate reached 145% in 1991. // (扣題) The people of USSR were very dissatisfied with the economic hardship and rule of Gorbachev. It therefore accelerated the movement of Republic’s independence and caused the dissolution of the USSR and end of the Cold War.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3) (Political) Gorbachev’s liberal political reforms resulted in the end of cold war</strong></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_8"><h3>HKDSE Practice Paper — Cold War characteristics</h3></div><div class="page" id="essay_p8"><div class="pagenum">Page 8</div><div class="ptext"><ol class="content-list"><li class="num-item">(Political) Gorbachev’s Sinatra Doctrine paved the way for end of Cold War</li></ol>
+<p class="prose">Politically, Gorbachev’s Sinatra Doctrine relaxed the control over the Eastern Europe, which sped up the collapse of Warsaw Pact and caused the end of the Cold War. Before Gorbachev’s taking office, the previous USSR leaders took sterner actions against the democratic movement. However, Gorbachev changed the Brezhnev Doctrine (布里茲尼夫主義) and promoted Sinatra Doctrine (法蘭克辛那主義). He did not suppress the democratic movement in Eastern Europe and tried to improve relation with them by granting them more political power and allowing them to choose their own form of government. For example, Gorbachev visited Poland in 1988 and lifted the ban on Solidarity, which sped up the democratic development in Poland. The liberal policies adopted by Gorbachev resulted in a series of revolutions in the late 1980s to overturn the rule of communist government and the collapse of the Warsaw Pact.  //   (扣題) Sinatra Doctrine finally resulted in the collapse of Warsaw Pact. It indirectly encouraged the republics to get rid of the control of the USSR and sped up the dissolution of the USSR.</p>
+<ol class="content-list"><li class="num-item">(Diplomatic) Gorbachev’s diplomatic policy paved the way for end of Cold War</li></ol>
+<p class="prose">Diplomatically, Gorbachev actively improved relations with the US and signed many treaties for disarmament, which alleviated the intense arms race before 1985 and improved relations. It paved the way to the end of the Cold War. For example, the USSR signed the Intermediate-range Nuclear Forces (中程導彈裁減條約) with the US in 1988 to limit the development of nuclear weapons. As a friendly response, the US stopped the development of Star War. Moreover, NATO and Warsaw Pact signed the Treaty on Conventional Armed Forces in Europe (歐洲常規武裝力量條約) in 1990 to limit the key categories of conventional military equipment in Europe.     //    (扣題) The friendly diplomacy adopted by Gorbachev improved the relation with the US. It further paved the way for the end of the Cold War. For example, they declared the end of the Cold War in Malta Summit (馬爾他首腦會議) (1989).</p></div></div><div class="page" id="essay_p9"><div class="pagenum">Page 9</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>B) Other Factors &amp; Comparison</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) Factor B: U.S. foreign policy There are other factors causing end of the Cold War. However, Gorbachev is more important. Factor B: USA foreign policy Apart from the impact of Gorbachev, the U.S. hostile policy intensified the USSR economic problem and caused the end of the Cold War. Reagan (列根) became president in 1981 and started to adopt more hostile policies against the USSR and greatly increased military expenditure, which further intensified their hostility. The US even started ‘Star War’ in 1983. As a response, the USSR also invested more resources in arms and space development, which further enhanced the USSR’s economic burden. For example, the expenditure of national defense accounted for 25% of USSR’s national finance. The people were not satisfied with the communist government and finally led to the dissolution of the USSR. Comparison In comparison, Gorbachev’s contribution is more important. 入題點 1 Firstly, the impact of Gorbachev is more direct. Although the US adopted hostile policies against the USSR in the 1980s caused the economic decline, the USSR still recorded positive growth in the 1980s. // However, failure of Gorbachev’s economic reforms directly caused the economic collapse of the USSR. For example, GNP dropped by 17% in 1991 and the inflation rate increased to 145% in 1991. Therefore, the failure of Gorbachev’s economic reforms was more direct in causing the end of the Cold War. Moreover, Gorbachev implemented liberal reforms and relaxed the control on Eastern Europe, which caused the dissolution of the USSR. Therefore, it is more direct. 入題點 2 Secondly, Gorbachev caused the spread of Western ideas. Gorbachev implemented liberal reforms and improved the communication and relations with the West, which caused the spread of Western ideas. Therefore, Gorbachev is more important.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>7) Comparing to collapse of Warsaw Pact, Gorbachev’s contribution is more important Factor C: Collapse of Warsaw Pact Apart from the impact of Gorbachev, collapse of Warsaw Pact also caused the end of the Cold War. Since Eastern Europe were discontented with the communist rule and the Gorbachev implemented Sinatra Doctrine (法蘭克辛那主義), they organized uprisings in the late 1980s to overturn the Communist rule, such as Poland, Czech and Hungary, which led to the collapse of Warsaw Pact. // Collapse of Warsaw Pact weakened the power of communist bloc and encouraged the Soviet Republics to fight for independence, which paved the way to the dissolution of USSR and end of the Cold War. Comparison In comparison, Gorbachev is more important. 入題點 1 Firstly, Gorbachev caused the collapse of Warsaw Pact. Like mentioned above, Gorbachev promoted the Sinatra Doctrine and caused the collapse of Warsaw Pact. He did not suppress the democratic movement in Eastern Europe. Instead, he granted more political power and</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p10"><div class="pagenum">Page 10</div><div class="ptext"><p class="prose">allowed them to choose their own form of government. Therefore, it caused the collapse of Warsaw Pact. 入題點2 Secondly, impact of Gorbachev is more direct. Although the collapse of the Warsaw Pact sped up the dissolution of the USSR, Gorbachev’s liberal political reforms and failed economic reforms were more direct in causing the dissolution of the USSR. Therefore, the impact is more direct.</p>
+<ol class="content-list"><li class="num-item">Factor D: Economic hardship of USSR</li></ol>
+<p class="prose">Factor D: Economic hardship of USSR Apart from the impact of Gorbachev, the economic hardship of the USSR also caused the end of the Cold War. Arms race, Soviet–Afghan War and drastic drop of oil price in 1980s caused economic destruction to the USSR. For example, the growth of the USSR GNP decreased from 3.7% in 1981 – 1985 to 2.5% in 1986 – 1990. The GNP of the USSR was only half of the US in 1990. The economic problems of the USSR made the Soviet people dissatisfied with the communism and rule of Gorbachev. It therefore sped up the dissolution of the USSR and caused the end of the Cold War. Comparison In comparison, Gorbachev’s contribution is more important. 入題點1 Firstly, impact of Gorbachev is more direct. Although USSR’s economy declined in 1980s, USSR still recorded positive growth in 1980s.   //   However, failure of Gorbachev’s economic reforms directly caused the economic collapse of USSR. For example, GNP dropped by 17% in 1991 and inflation rate increased to 145% in 1991. Therefore, failure of Gorbachev’s economic reforms was more direct in causing the end of Cold War. 入題點2 Secondly, the impact of Gorbachev is more widespread. The economic problems of USSR only focused on economic aspect. However, impact of Gorbachev is more widespread. Gorbachev’s reforms and policies affected the economic, political, diplomatic and military development of USSR, which caused the dissolution of USSR. Therefore, the impact is more widespread and important.</p></div></div><div class="page" id="essay_p11"><div class="pagenum">Page 11</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: More than (更多) ⚫ The question provides two subjects (兩個主項) ◼ Subject A: Benefits of the Cold War to Europe ◼ Subject B: Harms of the Cold War to Europe Type of question: Double Subjects Comparison Question (雙主項比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the benefits of the Cold War to Europe (Subject A) and harms of the</li></ul>
+<p class="prose">Cold War to Europe (Subject B)</p>
+<ul class="content-list"><li>Compare the benefits of the Cold War to Europe (Subject A) and harms of</li></ul>
+<p class="prose">the Cold War to Europe (Subject B)</p>
+<ul class="content-list"><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree with the statement</li><li>Agree: Benefits of the Cold War to Europe (Subject A) &gt; Harms of the Cold</li></ul>
+<p class="prose">War to Europe (Subject B)</p>
+<ul class="content-list"><li>Disagree: Harms of the Cold War to Europe (Subject B) &gt; Benefits of the</li></ul>
+<p class="prose">Cold War to Europe (Subject A)</p>
+<ul class="content-list"><li>In normal situation, student should agree with this statement in this question</li><li class="num-item">Covered topic: Impact of the Cold War to Europe</li><li class="num-item">Special wordings of the question: Be careful that the question asks the impact to</li></ul>
+<p class="prose">‘Europe’, not the impact to the ‘world’. Therefore, students should not discuss the impact to other countries except Europe. [DSE 2013 Q.6] ‘The Cold War brought more benefits than harms to Europe.’ Comment on the validity of this statement with reference to Europe’s development in the period 1946-91.</p></div></div><div class="subtopic" id="sub_essay_12"><h3>DSE 2012 — Cold War development</h3></div><div class="page" id="essay_p12"><div class="pagenum">Page 12</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: Agree</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>A) Benefit is more than harm</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Economic aspect</strong></td>
+    <td>1) Subject A: Benefits of the Cold War to Europe The Cold War made the US and the USSR provide economic aid to Europe for economic reconstruction. 2) Subject B: Harms of the Cold War to Europe The Cold War hindered the development of European economic integration 3) Comparison Benefits of the Cold War > Harms of the Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Political aspect</strong></td>
+    <td>1) Subject A: Benefits of the Cold War to Europe The Cold War consolidated the internal relationship of Western and Eastern Europe, avoided outbreak of war and provided stable political environment to Europe 2) Subject B: Harms of the Cold War to Europe The Cold War spilt Europe into two opposing camp and caused conflicts of two camps, which threatened the political stability and peace in Europe 3) Comparison Benefits of Cold War > Harms of Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect</strong></td>
+    <td>1) Subject A: Benefits of the Cold War to Europe The Cold War promoted the military development in Europe 2) Subject B: Harms of the Cold War to Europe The hostile atmosphere during the Cold War intensified the arms race in Europe 3) Comparison Benefits of the Cold War > Harms of the Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>‘ B) Harm is more than benefit</strong></td>
+    <td>‘</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Cultural aspect</strong></td>
+    <td>1) Subject A: Benefits of the Cold War to Europe The Cold War promoted the European cultural development 2) Subject B: Harms of the Cold War to Europe The Cold War hinder the cultural interaction between Western and Eastern Europe 3) Comparison Harms of the Cold War > Benefits of the Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p13"><div class="pagenum">Page 13</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I agree with the statement because I think Cold War brought more benefits than harms to Europe in</h4>
+<p class="prose">economic, political and military aspect. Oppositely, Cold War only brought more harms than benefits to Europe in cultural aspect. I would explain my point in following 4 aspects.</p>
+<ol class="content-list"><li class="num-item">Economic aspect</li></ol>
+<p class="prose">Subject A: Benefits Economically, the Cold War brought more benefits and harms to Europe. For benefits, the Cold War made the US and USSR provide economic aid to Europe for economic reconstruction. In order to counter the ideological expansion of another camp, both the US and USSR provided economic aid to European countries to expand their influence. For example, the Marshall Plan was introduced by US in 1947 to provide USD 13 billion economic assistance to Western Europe. It was successful in rebuilding their economy. Oppositely, USSR introduced the Molotov Plan in 1948 to provide economic aid to Eastern Europe. Moreover, the Cold War encouraged the US and USSR to establish economic organizations, which paved the way for European economic integration. For example, the US established the Organization for European Economic Cooperation (OEEC) in 1948 and the USSR established the COMECON in 1949 with Eastern Europe. The economic organizations encouraged the European countries to stimulate production and trade. For example, the industrial production of OEEC’s members in 1952 exceeded 40% of production before WWII. It also encouraged the European countries to initiated more economic cooperations such as forming the European Coal and Steel Community (1952) and European Economic Community (1958), which further improved their economic development. Subject B: Harms However, the Cold War also brought harms to Europe. The long-term mistrust and conflicts intensified the relationship between the two opposing camps. Therefore, the Cold War hindered the economic integration of Eastern and Western Europe due to ideological differences. The Eastern European countries were only able to join the European Union after the end of the Cold War.</p>
+<h4 class="sec-header">C. Comparison In comparison, the Cold War successfully solved their post-war economic problems.</h4>
+<p class="prose">Europe successfully revived and became one of the economic powers again. The Cold War also encouraged European economic integration in long run. Although the Cold War hindered the development of economic integration, the Eastern European countries were able to join the EU after the end of Cold War. Therefore, this negative impact is not very important. It shows that Cold War brought more benefits than harms to Europe in long run. [DSE 2013 Q.6] ‘The Cold War brought more benefits than harms to Europe.’ Comment on the validity of this statement with reference to Europe’s development in the period 1946-91. (1919-39)</p></div></div><div class="page" id="essay_p14"><div class="pagenum">Page 14</div><div class="ptext"><ol class="content-list"><li class="num-item">Political aspect</li></ol>
+<p class="prose">Subject A: Benefits Politically, Cold War brought more benefits and harms to Europe. For benefits, the Cold War consolidated the internal relationship of Western and Eastern Europe, avoided outbreak of war and provided a stable political environment to Europe. In order to consolidate the military alliance, the US established the NATO with Western Europe in 1949 and the USSR formed the Warsaw Pact with Eastern Europe in 1955. Although there were small conflicts, it did not cause the outbreak of another large-scale war. It even improved the relation of the members in the military camp. For example, relations between France and West Germany were significantly improved. Therefore, it improved the relations of European countries and provided a more stable environment to Europe to develop. Subject B: Harms However, the Cold War also brought harms to Europe in political aspect. The Cold War split Europe into two opposing camps and caused conflicts of two camps such as the Greek Civil War (1947) and Berlin Blockade Crisis (1948 - 49). The US and the Western countries even adopted a counter-blockage to the USSR, which intensified the relationship between the two camps and threatened the peace and stability of Europe.</p>
+<h4 class="sec-header">C. Comparison In comparison, the Cold War created a stable and peaceful Europe for</h4>
+<p class="prose">European countries to focus on economic reconstruction. Although the Cold War caused some conflicts in Europe, it did not result in a large-scale war and they were solved quickly. Oppositely, the Cold War solved the deep-rooted hatred of European countries such as France and Germany. It established a more peaceful Europe in long run. Therefore, the Cold War brought more political benefits than harms to Europe.</p></div></div><div class="page" id="essay_p15"><div class="pagenum">Page 15</div><div class="ptext"><ol class="content-list"><li class="num-item">Military aspect</li></ol>
+<p class="prose">Subject A: Benefits Militarily, the Cold War brought more benefits and harms to Europe. For benefits, the Cold War promoted military development in Europe. In order to prevent the threat from the opposite camp, European countries invested significantly to expand the military power. For example, the USSR developed atomic bomb in 1949, first Hydrogen Bomb (氫氣彈) in 1953 and Inter-Continental Ballistic Missiles (ICBM, 洲際彈導飛彈) in 19657. Western Europe also expanded their military power to counter the threat of the USSR. For example, Britain and France successfully developed nuclear weapons in 1952 and 1960 respectively. Subject B: Harms However, the Cold War also brought harm to Europe in the military aspect. The intense hostility during the Cold War intensified the arms race in Europe. For example, Britain and France sped up the development of nuclear weapons after the Berlin Blockade Crisis (1948-49) and USSR’s first launch of nuclear weapons in 1949. Arms Race intensified the relations of European countries and threatened European peace.</p>
+<h4 class="sec-header">C. Comparison In comparison, although the Cold War brought a new round of arms</h4>
+<p class="prose">race to Europe, it successfully stimulated European military development. Moreover, the arms race was under control and did not cause large-scale war in Europe. It reflects that it did not significantly threaten the peace but could speed up the military development in the long run. Therefore, the Cold War brought more military benefits than harms to Europe. Transitional paragraph Although Cold War brought more benefits to Europe in economic, political and military aspect, it caused more harms to Europe in cultural aspect.</p></div></div><div class="page" id="essay_p16"><div class="pagenum">Page 16</div><div class="ptext"><ol class="content-list"><li class="num-item">Cultural aspect</li></ol>
+<p class="prose">Subject A: Benefits Culturally, the Cold War brought more benefits and harms to Europe. For benefits, the Cold War promoted European cultural creation and development. Many films were created using the background of the Cold War in Europe. For example, ‘Dr. Strangelove’</p>
+<ol class="content-list"><li class="num-item">described the fear of human nuclear weapons. Series of ‘007’ described the life and duties</li></ol>
+<p class="prose">of spying operations. Moreover, two opposing camps attacked each other during the Cold War, which promoted the development of political cartoons and radio. Subject B: Harms However, the Cold War hindered the cultural interaction between Western and Eastern Europe. The relations between two opposing camps intensified after the Berlin Blockade. The USSR even built a Berlin Wall to block the communication of people in West and East Germany in 1961. Moreover, under the autocratic rule of the USSR, Eastern European countries were not allowed to interact with Western Europe, which hindered the cultural integration of Europe. This situation lasted until the rule of Gorbachev.</p>
+<h4 class="sec-header">C. Comparison In comparison, although the Cold War encouraged the cultural development of</h4>
+<p class="prose">Europe, it hindered the cultural integration of Eastern and Western Europe for 45 years, which significantly harmed European cultural development in the long run. Therefore, the Cold War brought more cultural harms than benefits to Europe.</p>
+<ol class="content-list"><li class="num-item">Conclusion</li></ol>
+<p class="prose">Since the Cold War brought more benefits than harms to Europe economically, politically and militarily and only brought more harms than benefits to Europe culturally, I agree with the statement.</p></div></div><div class="page" id="essay_p17"><div class="pagenum">Page 17</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ Key words of the question: Rather than (而非) Type of question: One-sided Direct Question (一面倒直述題) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires students to explore whether below is valid</li></ol>
+<p class="prose">⚫ Subject A: US Response to USSR challenges (100%) ⚫ Subject B: USSR did not response to US challenges in Cold War period (0%)</p>
+<ol class="content-list"><li class="num-item">Stance: Student could agree / disagree with the statement</li></ol>
+<p class="prose">⚫ Agree (One-sided): Agree US Response to USSR challenges (Subject A) and USSR did not respond to US challenges (Subject B) (0%) ⚫ Disagree (Two-sided / Mutual): Agree US Response to USSR challenges (Subject A) and USSR also responded to US challenges (Subject B): Both of US and USSR also responded to their challenges</p>
+<ul class="content-list"><li>In normal situation, student should disagree with this question because USSR also</li></ul>
+<p class="prose">responded to challenges of US. Therefore, the question is not one-sided</p>
+<ol class="content-list"><li class="num-item">Discussion of two subjects should balance (50:50 / 60:40)</li><li class="num-item">Covered topic: Challenges and threat of Cold War (Development)</li></ol>
+<p class="prose">[DSE 2014 Q.5] ‘A Characteristic of the Cold War (1946-91) was US response to USSR challenges rather than USSR response to US challenges.’ Do you agree? Justify your answer.</p></div></div><div class="subtopic" id="sub_essay_18"><h3>DSE 2013 — Impact of Cold War on Europe/Asia</h3></div><div class="page" id="essay_p18"><div class="pagenum">Page 18</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: NOT agree with the statement</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> US Response to USSR challenges: Military aspect</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td> US Response to USSR challenges: Diplomatic aspect</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> US Response to USSR challenges: Military and technological aspect</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) USSR response to US challenges</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> USSR Response to US challenges: Economic aspect</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> USSR Response to US challenges: Diplomatic aspect</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> USSR Response to US challenges: Military and technological aspect</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>C) Mutual response to challenges</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Mutual response to challenges: Political aspect → Spying operations</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p19"><div class="pagenum">Page 19</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>A) US Response to USSR challenges (美國對蘇聯的挑戰作出回應)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) US Response to USSR challenges: Military aspect</strong></td>
+    <td>e nst d e of 0 – rth ar , the</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>intervened in different regional and proxy wars to expand the sphere of influence, which triggered the concern of the US. Firstly, the USSR aimed to expand the influence over the glob and caused the outbreak of the Cold War. For example, the USSR supported Greek Communist Party (希臘共產黨) to form a Democratic Army of Greece (希臘民主軍) to start a civil war agai the Greek government. It caused the adoption of Truman Doctrine. The US provided financial an military assistance to Greece and Turkey to resist the aggression of Communism to respond to th threat of the USSR. // Moreover, the USSR supported the CCP to overturn the rule of the CNP, which caused the outbreak of the Chinese Civil War (1946 – 49). In response to the threat the USSR, the US provided assistance to the CNP. // Besides, the USSR supported North Korea’s invasion of the South Korea in 1950, which caused the outbreak of the Korean War (195 53). Therefore, the US and UN army sent troops to help South Korea to resist the invasion of No Korea to respond to the threat of the USSR. // Finally, the outbreak of the Soviet-Afghan W threatened the oil interest of the US. In response to threat of the USSR, the US delivered Carter Doctrine to counterbalance the expansion of the USSR on Persian Gulf. For example, the US provided military and financial assistance to Mujahideen to combat against the USSR. Therefore above proxy wars show the US response to USSR challenges.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p20"><div class="pagenum">Page 20</div><div class="ptext"><p class="prose">USSR.    //   Secondly, the USSR established nuclear missile bases in Cuba in 1962. Since Cuba was close to the US, it threatened the national interest of the US. Therefore, the US requested the USSR to remove them. US also declared national mobilization and executed naval blockade to Cuba. It shows that the US responded to the challenge of the USSR&#x27;s diplomatic confrontations.</p>
+<ol class="content-list"><li class="num-item">US Response to USSR challenges: Military and technological aspect</li></ol>
+<p class="prose">Militarily and technologically, the US also responded to the threat of the USSR. The USSR spent enormous investments on military development. For example, successfully developed ICBM (Inter-Continental Ballistic Missiles, 洲際彈導飛彈). The R-7 Semyorka (R-7 彈道飛彈) could attack every country in the globe. In response to USSR’s military threat, US developed ICBM and Warheads successfully in 1958.   //   Moreover, the USSR spent enormous investment in space development. In response to the threat of the USSR, the US immediately responded to the launch. U.S. President Eisenhower passed the National Defense Education Act (國防教育法案) to spend USD 1 billion to implement educational reform to cultivate more technological talent. Finally, the US successfully launched the Explorer 1, the first Artificial Satellite, in 1958.   //   Finally, to counter the threat of the USSR after the Soviet-Afghan War, the US adopted hostile policies against the USSR in the 1980s. For example, the US initiated a new round of arms race and implemented the Star Wars in 1983 to consolidate the military advantage.</p></div></div><div class="page" id="essay_p21"><div class="pagenum">Page 21</div><div class="ptext"><h5 class="sub-header">B) USSR Response to US challenges (蘇聯對美國挑戰作出回應)</h5>
+<ol class="content-list"><li class="num-item">USSR Response to US challenges: Economic aspect</li></ol>
+<p class="prose">As mentioned above, the US responded to the challenges of the USSR. However, USSR also responded to challenges of the US. Economically, the US implemented the Marshall Plan in 1947 to provide USD 13 billion financial assistance to Western Europe. It sped up the economic recovery of Western Europe and expand the economic influence of the US. The USSR was concerned that Eastern Europe would be attracted by the Marshall plan. In order to counterbalance the economic expansion of the US, the USSR implemented the Molotov Plan in 1947 to provide economic assistance to Eastern Europe.    //   Moreover, the US formed the OEEC (歐洲經濟合作組織) with Western Europe in 1948 to allocate the economic assistance of Marshall Plan and promote the economic cooperation. As response, the USSR also established the COMECON (經濟互助委員會) with Eastern European countries in 1949 to tighten the economic cooperation and allocate the economic assistance to Eastern Europe.</p>
+<ol class="content-list"><li class="num-item">USSR Response to US challenges: Diplomatic aspect</li></ol>
+<p class="prose">Diplomatically, the USSR also responded to challenges of the US. Firstly, a US spy plane was shot down by the USSR which disclosed the spying operations of the US. It made the USSR very discontent. Khrushchev required the US to apologize but the US president Eisenhower refused. The Soviet-US relations deteriorated drastically after the incident. Khrushchev even withdrew from the Paris East–West summit organized in Paris.   //   Moreover, the US established nuclear missile bases in Turkey and Italy in 1959 which threatened the national safety of the USSR. US also organized the Bay of Pigs Invasion (豬玀灣事件) to overturn the communist rule of Cuba but it failed. In response to the threat of the US, the USSR established nuclear missile bases in Cuba in 1962, which triggered the Cuban Missile Crisis.</p>
+<ol class="content-list"><li class="num-item">USSR Response to US challenges: Military and technological aspect</li></ol>
+<p class="prose">Militarily and technologically, the USSR also responded to challenges of the US. Since the US developed nuclear weapons in WWII, the USSR spent enormous investment in military development to keep pace with the U.S. military power. For example, the USSR developed Atomic Bomb (原子 彈) successfully in 1949.   //   Moreover, the USSR successfully developed ICBM (洲際彈導飛 彈). The R-7 Semyorka (R-7 彈道飛彈) could attack every country in the globe.    //   Besides, the USSR also spent enormous investment in space development to keep pace with the US after the US established NASA in 1958.</p></div></div><div class="page" id="essay_p22"><div class="pagenum">Page 22</div><div class="ptext"><h5 class="sub-header">C) Mutual response to challenges (雙方互相對挑戰作出回應)</h5>
+<ol class="content-list"><li class="num-item">Mutual response to challenges: Political aspect</li></ol>
+<p class="prose">In political aspect, both of the US and USSR responded to each other’s spying operation. The US established the CIA (中央情報局) in 1947 to collect the confidential information of USSR. For example, CIA successfully stole the design of MIG15 (米格-15 戰鬥機) developed by USSR in 1949. Oppositely, the USSR also established the Communist Information Bureau (共黨情報局) in 1947 and KGB (蘇聯國家安全委員會) in 1954 to execute spying operation to US For example, a Soviet spy participated in the Manhattan Project (曼哈頓計劃) of the USA and disclosed the information to the USSR.    //    Moreover, both of the US and USSR response to each other’s attack of political propaganda. For example, the US attacked the idea of Communism via the platform of the Voice of America (美國之音) and the USSR attacked the capitalist idea via the Radio Moscow (莫斯科電台).</p>
+<ol class="content-list"><li class="num-item">Conclusion</li></ol>
+<p class="prose">To conclude, I do not agree with the statement because the response was mutual.</p></div></div><div class="page" id="essay_p23"><div class="pagenum">Page 23</div><div class="ptext"><p class="prose">2014 5** Sample #1: 12/15</p></div><div class="figure"><img src="../images/essay_p23_181.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p23_182.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_24"><h3>DSE 2014 — Cold War development</h3></div><div class="page" id="essay_p24"><div class="pagenum">Page 24</div><div class="figure"><img src="../images/essay_p24_187.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p25"><div class="pagenum">Page 25</div><div class="figure"><img src="../images/essay_p25_192.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p26"><div class="pagenum">Page 26</div><div class="ptext"><p class="prose">2014 5** Sample #2: 11/15</p></div><div class="figure"><img src="../images/essay_p26_197.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p26_198.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p27"><div class="pagenum">Page 27</div><div class="figure"><img src="../images/essay_p27_203.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p28"><div class="pagenum">Page 28</div><div class="figure"><img src="../images/essay_p28_208.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p29"><div class="pagenum">Page 29</div><div class="figure"><img src="../images/essay_p29_213.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p29_214.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_30"><h3>DSE 2015 — End of Cold War</h3></div><div class="page" id="essay_p30"><div class="pagenum">Page 30</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">Keywords of the question: Trace and explain (追溯並解釋) Type of question: Trace and Explain Question (追溯並解釋題目) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to separate different stages and</li></ol>
+<p class="prose">⚫ Trace the development of the Cold War (追溯冷戰發展): Indicate the features (特徵) of development of the Cold War and list out examples to support the development ⚫ Explain the development of the Cold War (解釋冷戰發展): Explain the reasons of different stages of development of the Cold War</p>
+<ol class="content-list"><li class="num-item">Discussion of two subjects (Trace and explain) should be balanced (50:50 / 60:40)</li><li class="num-item">Student is not required to provide stance</li><li class="num-item">The period / stage student outline must have historical significance (歷史意義). It means</li></ol>
+<p class="prose">that each stage should have their own specific feature (獨特特徵), which is different with other stages. On another side, student could outline the stages by turning points (轉捩點) ⚫ 1943 – 45: Period of WWII → Friendly relations of the US and USSR ⚫ 1946 – 62: Outbreak of the Cold War → Relations of the US and USSR deteriorated significantly ⚫ 1962 – 79: The Cuban Missile Crisis made them improved relations and discussed disarmament → Improvement of relations of the US and USSR ⚫ 1979 – 85: The USSR invaded Afghanistan in 1979 → Relations of the US and USSR deteriorated significantly ⚫ 1985 – 91: Gorbachev’s policies improved the relations of the US and USSR → Improvement of relations of the US and USSR</p>
+<ol class="content-list"><li class="num-item">Covered topic: Development of the Cold War (冷戰發展)</li><li class="num-item">Special wordings of the question: Be careful of the period: 1943 – 1991, not 1946 - 1991</li></ol>
+<p class="prose">[DSE 2016 Q.5] Trace and explain the relationship between US and the USSR during the period 1943-91.</p></div></div><div class="page" id="essay_p31"><div class="pagenum">Page 31</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1943 – 45 Period of friendly relations (關係友好期)</strong></td>
+    <td></td>
+    <td>A) Tracing (追溯) 1) Feature: The US and USSR had a friendly relation because they were ally and combated against Germany in WWII 2) Trace the development & provide examples to support Explaining (解釋) Explain why their relations were friendly</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1946 – 62 Period of hostile relations (關係惡劣期)</strong></td>
+    <td></td>
+    <td>A) Tracing (追溯) 1) Feature: The US and USSR had confrontations in different aspects, which intensified their hostility and worsened their relations. 2) Trace the development & provide examples to support Explaining (解釋) Explain why their relations were hostile</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1962 - 79 Period of improved relations (關係改善期)</strong></td>
+    <td></td>
+    <td>A) Tracing (追溯) 1) Feature: The US and USSR improved their relations after the USSR made concession in the Cuban Missile Crisis (1962). 2) Trace the development & provide examples to support Explaining (解釋) Explain why their relations were improved</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1979 - 85 Period of hostile relations (關係惡劣期)</strong></td>
+    <td></td>
+    <td>A) Tracing (追溯) 1) Feature: Relations of the US and USSR turned hostile because the USSR invaded Afghanistan in 1979 2) Trace the development & provide examples to support Explaining (解釋) Explain why their relations turned to hostile</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1985 - 91 Period of friendly relations (關係友好期)</strong></td>
+    <td></td>
+    <td>A) Tracing (追溯) 1) Feature: The US and USSR improved their relations after 1985 because Gorbachev was willing to improve relations with the US. It also paved the way for end of the Cold War. 2) Trace the development & provide examples to support Explaining (解釋) Explain why their relations turned to friendly</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p32"><div class="pagenum">Page 32</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1st period: 1943 – 45: Period of friendly relations</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Featu</strong></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>order. For example, they organized the Moscow Conference in 1943 and decided to form the United Nations. They also organized the Yalta Conference and the Potsdam Conference in 1945 to discuss the treatment to Germany and finally reached the consensus to divide Germany into 4 zones which were occupied by the US, France, Britain and the USSR.</strong></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2nd period: 1946 – 62: Period of hostile relations</strong></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Featu</strong></td>
+  </tr>
+</table>
+<p class="prose">1. Introduction</p>
+<h4 class="sec-header">I think the relation of US and USSR could be divided into 1943 – 45, 1946 – 62, 1962 – 79, 1979 – 85</h4>
+<p class="prose">and 1985 – 91. I would trace and explain the relation of US and USSR based on these 5 stages. against Nazism during the Second World War so they had friendly relations from 1943 to 1945. Tracing and Explaining Since the US and USSR were allies to combat against Nazi Germany during the WWII, they had a friendly relations. For example, the USSR combatted against the German attack in 1941 and started to counter attack in 1943. At the same time, the US landed on the Normandy in 1944 with other Allies to counter attack Germany. Finally, they defeated the Axis powers in 1945. Moreover, they organized war-time and post-war conferences to establish the post-war international Nations. They also organized the Yalta Conference and the Potsdam Conference in 1945 to discuss the treatment to Germany and finally reached the consensus to divide Germany into 4 zones which were occupied by the US, France, Britain and the USSR. confrontations in different aspects, which intensified their hostility and worsened their relations. Tracing → Development In terms of military confrontation, Summarize they combatted against each other in proxy wars, which worsened their relationship. Examples For example, the US intervened in Greek Civil War in 1947 and provided economic and military assistance to Greece. Both sides also intervened in Chinese Civil War (1946 – 49) and Korean War (1950 – 53).     //    In terms of military confrontation, Summarize both sides established opposing military camps, which intensified their hostility. Examples For example, the US established the NATO in 1949 with Western European countries while the [DSE 2016 Q.5] Trace and explain the relationship between US and the USSR during the period 1943-91. [HKCEE 2008 Q.7] Trace and explain the Soviet -American relations during the Cold War.</p></div></div><div class="page" id="essay_p33"><div class="pagenum">Page 33</div><div class="ptext"><p class="prose">USSR established the Warsaw Pact with Eastern European countries in 1955.   //   In terms of economic confrontation, Summarize Both of the US and USSR provided financial assistance to Western Europe and Eastern Europe to expand their economic influence, which intensified their mistrust. Examples For example, the US introduced the Marshall Plan in 1947 to provide $13 Billion to assist Western Europe. It triggered the concern of USSR and made USSR introduce the Molotov Plan in 1948 to combat against the Marshall Plan.   //   In terms of technological confrontation, Summarize both sides had very intense space race in 1950s, which intensified their hostility. Examples For example, USSR successfully launched the Sputnik 1 (史坦尼克一號), the first artificial satellite in 1957. Then US increased the technological expenditure and launched their first artificial satellite (Explorer 1) in 1958.    //    In terms of diplomatic confrontation, Summarize Serious diplomatic crises broke out in this period. It worsened their relations and almost caused outbreak of war Examples such as the Berlin Blockade Crisis (1948 – 49) and Cuban Missile Crisis (1962). Explaining Their relations turned to hostile because of the following reasons. Firstly, both of them had ideological conflicts. The US believed in capitalism while the USSR believed in communism. Since their ideology were mutually exclusive, they determined to expand their influence and ideology to the world and eliminate another one to secure the safety. It sped up the formation of two opposing camps and worsened their relations.   //   Secondly, the war-time and post-war mistrust also intensified their relation. For example, the USSR was dissatisfied that the US was not willing to share the secret of atomic bomb. Moreover, the Western countries were concerned about the expansion of USSR in Eastern Europe after the WWII. It greatly worsened their relations.    //   Thirdly, the USSR aggressively expanded the influence to Eastern Europe and Asia after WWII, which triggered the concern of the US and Western Europe. The Iron Curtain Speech (1946) shows the concern of the West on the Soviet expansion. Moreover, Truman Doctrine proposed to support all countries under the communist threat in 1946. It marked the beginning of Cold War and worsened their relations.</p></div></div><div class="page" id="essay_p34"><div class="pagenum">Page 34</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3rd period: 1962 – 79: Period of improved relations</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">Feature The third period is improved relations in 1962 – 79. The US and the USSR improved their relations after the USSR made concession in Cuban Missile Crisis (1962). Tracing → Development In military aspect, Summarize both of the US and USSR signed disarmament treaties to relieve their tension on arms race and improve their relationship. Examples For example, the USSR and US signed the Nuclear Test Ban Treaty (核子禁試條約) in 1963 to stop further testing of nuclear weapons. Both of them also signed the Nuclear Non-Proliferation Treaty (不擴散核式武器 條約) in 1968 and SALT One in 1972 to relieve the arms race.   //   In diplomatic aspect, Summarize they also enhanced the communication and cooperation to improve their relations. Examples For example, the hot line was set up in 1963 for both leaders to contact each other directly. Nixon visited the USSR in 1972. They also explored the space together and signed the Helsinki Agreement in 1975. It reflects that they enhanced the communication and improved relations in this period. Explaining Their relations turned to friendly because of the following reasons. Firstly, Sino-Soviet spilt caused relaxation of the Cold War. Relations of China and the USSR turned hostile in mid 1950s. The USSR worried that she would be isolated if China improved relations with US. Therefore, The USSR was willing to improve relations with the US in 1960s.   //   Secondly, both of the US and USSR worried about the outbreak of nuclear war. Since Cuban Missile Crisis nearly dragged the US and USSR into nuclear war, they realized the danger of nuclear weapons after the crisis, which paved the way to the disarmament and improvement of relations after 1962.    //   Finally, the change of leaders improved their relations. For example, Nixon became the US president in 1969 and adopted ‘Nixon Doctrine’ to improve relations with USSR. Moreover, Nixon adopted ‘Vietnamization policy’ to withdraw army from Vietnam in early 1970s. It further improved relations with USSR.</p></div></div><div class="page" id="essay_p35"><div class="pagenum">Page 35</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4th period: 1979 – 85: Period of hostile relations</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">Feature The fourth period is hostile relations in 1979 – 85. Relation of the US and USSR turned hostile because the USSR invaded in Afghanistan in 1979. Tracing → Development In military aspect, Summarize both sides abolished the disarmament treaties and restarted the arms race, which worsened their relations. Examples For example, the US abolished the ‘limit of nuclear arms agreement in SALT Two’ (戰略武器限制談判第二期). Moreover, Reagan increased the military expenditure significantly after he became president in 1981. He also introduced ‘Strategic Defense Initiative’ in 1983. As a response, the USSR increased the military expenditure too, which intensified the arms race and worsened their relations.    //    In diplomatic aspect, Summarize small diplomatic crises broke out in this period which worsened their relations. Examples For example, the US boycotted the Moscow Olympics in 1980. As a response, the USSR also boycotted the Los Angeles Olympics in 1984. It reflects that they had a hostile relations. Explaining Their relations turned to hostile because of the following reasons. USSR invaded Afghanistan in1979. It greatly harmed the interest of the US in middle East. Therefore, the US president Carter proposed ‘Carter Doctrine’ to counter the expansion of the USSR in middle East. It worsened their relations.   //   Moreover, the new round of arms race in early 1980s also intensified their military confrontation. It made it more difficult to resolve the conflicts peacefully and worsened their relations.</p></div></div><div class="subtopic" id="sub_essay_36"><h3>DSE 2016 — Cold War as a turning point</h3></div><div class="page" id="essay_p36"><div class="pagenum">Page 36</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>5th period: 1985 – 91: Period of friendly relations</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">Feature The fifth period is friendly relation period in 1985 – 91. The US and the USSR improved their relations after 1985 because Gorbachev was willing to improve relations with the US. It also paved the way to end of the Cold War as well. Tracing → Development In military aspect, Summarize they signed disarmament treaties to relieve the arms race. Examples For example, they signed the ‘Intermediate-range Nuclear Forces (INF) Treaty’ in 1988 to limit the nuclear armament. The USSR also withdrew the troops from Afghanistan in 1989. It greatly improved their relations.   //   In diplomatic aspect, Summarize the leaders visited to each other to improve the communication relations. Examples For example, Reagan visited Moscow in 1989. They also organized Malta Summit (馬爾他首腦會議) in 1989. The US declared the end of the Cold War in the meeting. It marked the end of the Cold War and improved their relations. Explaining Their relations turned to friendly because of the following reasons. Firstly, Gorbachev’s liberal reforms alleviated the ideological conflict with the US and improved relations. Gorbachev became the Soviet president in 1985. He adopted more liberal reforms after 1985. For example, the USSR allowed foreigners to invest in USSR in form of Joint Venture (合營企業). Moreover, a new constitution was passed in 1988 to implement election in local and presidential level. Constitution was amended in 1990 to adopt multi-parties rule.    //   Moreover, the economic hardship made the USSR unable to afford the enormous military expenses and arms race with US. Therefore, the USSR withdrew from Afghanistan in 1989 and was willing to discuss disarmament and improve relations with the US.   //   Finally, the rapid change and democratization of Eastern Europe (東歐劇變及民主化) relieved the ideological conflicts of two camps. It paved the way to end of the Cold War and improved relations of the US and USSR.</p></div></div><div class="page" id="essay_p37"><div class="pagenum">Page 37</div><div class="ptext"><p class="prose">2016 5** Sample: Q5: 13/15</p></div><div class="figure"><img src="../images/essay_p37_247.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p37_248.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p38"><div class="pagenum">Page 38</div><div class="figure"><img src="../images/essay_p38_253.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p39"><div class="pagenum">Page 39</div><div class="figure"><img src="../images/essay_p39_258.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p40"><div class="pagenum">Page 40</div><div class="figure"><img src="../images/essay_p40_263.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p41"><div class="pagenum">Page 41</div><div class="figure"><img src="../images/essay_p41_268.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p41_269.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_42"><h3>DSE 2017 — Factors of Cold War development/end</h3></div><div class="page" id="essay_p42"><div class="pagenum">Page 42</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Type of question: Single Subject Direct Question (單主項直述題) II. Requirement of question (題目要求) 1) The question requires student to explain how did the USSR affect the development of the Cold War (Outbreak of Cold War / Hostile confrontation of Cold War / Détente / Restart of Cold War / End of Cold War) in political, economic, military and diplomatic aspects 2) Student is not required to provide stance 3) The arguments should cover the whole period of time (1946 – 1991) III. Outline (大綱)</th>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Introduction</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1946 – 62 Period of hostile confrontation (冷戰敵對衝突時 期)</td>
+    <td></td>
+    <td>1) Military aspect<br>⚫ The USSR intervened in regional conflict and provided military support to the communist countries to countercheck the expansion of capitalist states, which intensified the relation of two opposing camps in 1946 - 1962<br>⚫ The USSR formed the Warsaw Pact with other Eastern countries in 1955 to combat against the NATO<br>⚫ The USSR initiated intense arms and space race to counter the military threat of capitalist bloc and consolidate the military advantage</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p43"><div class="pagenum">Page 43</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) Economic aspect The USSR implemented economic policies to expand influence in Eastern Europe against the expansion of the US 3) Diplomatic aspect The USSR initiated diplomatic confrontations with the US and worsened the relationship of two camps</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1962 - 79 Period of relaxation of Cold War (冷戰緩和時期)</strong></td>
+    <td></td>
+    <td>4) Military aspect The USSR reached disarmament agreement with the US and Western Europe to avoid nuclear war. The disarmament improved their relationship 5) Diplomatic aspect The USSR strengthened the communication and improved relations with capitalist bloc to improve relationship</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1979 - 85 Restart of Cold War period (冷戰再起時期)</strong></td>
+    <td></td>
+    <td>6) Military aspect The USSR invaded Afghanistan in 1979 which caused the outbreak of Soviet-Afghan War (阿富汗戰爭). Since Soviet-Afghan War threatened the oil interest of the US in Persian Gulf (波斯灣), the US implemented Carter Doctrine (卡特主義) to protect the interest, which intensified the hostility and caused the return of the Cold War in 1979 7) Diplomatic aspect USSR took revenge on the boycott of US of Moscow Olympics (1980) by boycotting the Los Angeles Olympics in 1984, which further worsened the relation of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1985 - 91 Relaxation and end of Cold War (冷戰緩和及結 束)</strong></td>
+    <td></td>
+    <td>8) Military aspect Gorbachev reached disarmament agreement with the US to improve relations and caused the relaxation of the Cold War 9) Diplomatic aspect Gorbachev improved relations with the West and caused the relaxation of the Cold War 10) Political and economic aspect Gorbachev adopted liberal political and economic reforms to alleviate the ideological conflicts with the West and caused the relaxation and end of the Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p44"><div class="pagenum">Page 44</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1st Stage (1946-62): Period of hostile confrontation</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) 1st Stage (1946 - 62): Period of hostile confrontation: military aspect The first period (1946-62) is the hostile confrontation period, the USSR affected the development of the Cold War in military, economic and diplomatic aspect. Militarily, the USSR promoted the communist revolution and provided military support to the communist countries to counter the expansion of capitalist states, which intensified the relation of two opposing camps in 1946-1962. For example, during the Chinese Civil War, the USSR supported the CCP to combat against the CNP and the US, which intensified their relation. USSR also sent troops to support North Korea to counter attack South Korea and the US in the Korean War in 1950 to 1953, which further worsened the relation of two camps. // Moreover, the USSR formed the Warsaw Pact with other Eastern countries in 1955 to combat against the NATO, which worsened the relationships of two camps and spilt Europe into two opposing camps. // Finally, the USSR initiated intense arms and space race to counterbalance the military threat of capitalist bloc and consolidate the military advantage. For example, the USSR developed first Hydrogen Bomb (氫氣彈) in 1953 and Inter-Continental Ballistic Missiles (洲際彈導飛彈) in 1957. Moreover, the USSR invested a lot in technological development. For example, it successfully launched Sputnik 1 (史坦尼克一號), the first artificial satellite, in 1957. The intense arms and space race intensified the hostility of two camps and worsened relations.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3) 1st Stage (1946-62): Period of hostile confrontation: Economic aspect Economically, the USSR implemented economic assistance to expand economic influence in Eastern Europe against the expansion of the US because the USSR concerned that the Marshall Plan would weaken USSR’s influence in Eastern Europe. It spilt Europe into two opposing camps and intensified the hostility. For example, the USSR implemented the Molotov Plan (莫洛托 夫計劃) in 1947 to provide economic assistance to Eastern Europe and established the COMECON (經濟互助委員會) to promote the economic cooperation with Eastern Europe to counter the expansion of the US and caused hostile confrontation in this period.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p45"><div class="pagenum">Page 45</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>4) 1st Stage (1946-62): Period of hostile confrontation: Diplomatic aspect Diplomatically, the USSR initiated diplomatic crises against the US and worsened the relations of two camps. For example, Stalin blocked the land routes linking Berlin to Western countries and only kept 3 air corridors, which caused the Berlin Blockade (柏林封鎖事件). After the crisis, Germany divided into East Germany and West Germany after the crisis, which intensified the hostility. // Moreover, the USSR established nuclear missile bases in Cuba in 1962, which threatened the national safety of the US and caused the Cuban Missile Crisis. It shows that the USSR intensified the hostility of two camps and caused the hostile confrontations in military, economic and diplomatic aspects in this period.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2nd Stage (1962 - 1979): Period of relaxation of Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>5) 2nd Stage (1962-1979): Period of relaxation of Cold War: Military aspect The second period is the relaxation period from 1962 to 1979 in this period, the USSR affected the development of the Cold War by military and diplomatic aspects. Militarily, the USSR discussed disarmament with the US and the West to avoid nuclear war. The disarmament improved their relationship. For example, the USSR signed the Nuclear Test Ban Treaty (核子禁試條約) in 1963 with the US and Britain to stop the excessive release of nuclear fallout into planet. Moreover, the USSR signed the Anti-Ballistic Missile Treaty with the US in 1972 to limit the development of nuclear weapons.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) 2nd Stage (1962-1979): Period of relaxation of Cold War: Diplomatic aspect Diplomatically, the USSR strengthened the communication and improved relations with capitalist bloc to improve relationship. For example, the USSR set up hot line in Moscow to improve the communication with the US in 1963. The leaders of both the USSR and US also visited to each other in early 1970s. For example, the USSR visited the US in 1973. Moreover, the USSR joined the Conference on Security and Cooperation of Europe (CESC) (歐洲安全合作會議) with Western countries in 1972.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3rd Stage (1979 - 1985): Restart of Cold War period</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p46"><div class="pagenum">Page 46</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>4th Stage (1985 - 1991): Relaxation and end of Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">intensified the hostility and caused the return of the Cold War in 1979. USA even cancelled the nuclear arms agreement in SALT Two.   //   Diplomatically, the USSR boycotted the Los Angeles Olympics in 1984, which further worsened the relation of two camps. Therefore, the USSR caused the return of the Cold War and worsened relations with the US.</p>
+<ol class="content-list"><li class="num-item">4th Stage (1985 - 91): Relaxation and end of Cold War: Military and diplomatic aspect</li></ol>
+<p class="prose">The fourth period is relaxation and end of cold war period from 1985 to 1991. In this period, the USSR affected development of the Cold War by military, economic and political aspect. Militarily, Gorbachev discussed disarmament with the US to improve relations and caused the relaxation of the Cold War. Apart from withdrawing from Afghanistan in 1989, USSR also signed the Intermediate-range Nuclear Forces with the US in 1988 to limit the nuclear weapons. It therefore ended the intense arms race and paved the way for end of the Cold War.   // Moreover, diplomatically, Gorbachev improved relations with the West and caused the relaxation of the Cold War. For example, the U.S. president Reagan visited Moscow in 1988 and was invited to deliver a speech in the Moscow State University (莫斯科國立大學). Moreover, the US and USSR organized the Malta Summit (馬爾他首腦會議) in December 1989. Both of the US and the USSR declared the end of the Cold War in the Summit. It shows that the USSR caused the relaxation of the Cold War.</p>
+<ol class="content-list"><li class="num-item">4th Stage (1985 - 91): Relaxation and end of Cold War: Economic and political aspect</li></ol>
+<p class="prose">Moreover, Gorbachev adopted liberal political and economic reforms to alleviate the ideological conflicts with the West and caused the relaxation and end of the Cold War. In economic aspect, Gorbachev implemented more liberal economic policies to rebuild the economy. However, the above economic reform led to serious economic problems. For example, GNP dropped by 17% in 1991 and inflation rate reached 145% in 1991. The economic hardships led to the collapse of the USSR and end of the Cold War. In political aspect, Gorbachev implemented liberal political reforms. For example, the USSR allowed the freedom of speech and passed a new constitution in 1988. However, it encouraged the republics of the USSR to fight for independence which paved the collapse of the USSR and end of the Cold War.</p></div></div><div class="page" id="essay_p47"><div class="pagenum">Page 47</div><div class="ptext"><p class="prose">2017 5** Sample: Q5: 12/15</p></div><div class="figure"><img src="../images/essay_p47_302.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p47_303.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_48"><h3>DSE 2018 — Cold War impact on USSR/USA</h3></div><div class="page" id="essay_p48"><div class="pagenum">Page 48</div><div class="figure"><img src="../images/essay_p48_308.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p49"><div class="pagenum">Page 49</div><div class="figure"><img src="../images/essay_p49_313.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p50"><div class="pagenum">Page 50</div><div class="figure"><img src="../images/essay_p50_318.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p51"><div class="pagenum">Page 51</div><div class="figure"><img src="../images/essay_p51_323.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p52"><div class="pagenum">Page 52</div><div class="figure"><img src="../images/essay_p52_328.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p53"><div class="pagenum">Page 53</div><div class="figure"><img src="../images/essay_p53_333.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p54"><div class="pagenum">Page 54</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: How? (有多) → To what extent ⚫ The question provides a result only: How ‘cold’ was the Cold War? (The question does not provide a factor → There is no cause-and-effect relationship) Type of question: Second Type Extent Question – Extent Question without cause-and-effect relationship (第二種程度問題 – 沒有因果關係的程度題) II. Requirement of question (題目要求)</p>
+<ol class="content-list"><li class="num-item">The question requires student to discuss two-sided arguments, which is</li></ol>
+<p class="prose">⚫ ‘Hot War’ in the Cold War period ⚫ ‘Cold War’ in the Cold War period</p>
+<ol class="content-list"><li class="num-item">If student only discussed one of them (Cold War / Hot War), marks will be</li></ol>
+<p class="prose">deducted significantly</p>
+<ol class="content-list"><li class="num-item">The stance must be answered in ‘extent’ (程度)</li></ol>
+<p class="prose">⚫ To large extent the Cold War was cold: Cold War &gt; Hot War ⚫ To small extent the Cold War was cold: Hot War &gt; Cold War</p>
+<ul class="content-list"><li>Since the confrontations of the USSR and US were mainly ‘Cold War’, it is</li></ul>
+<p class="prose">suggested to say ‘To large extent the Cold War was cold’.</p>
+<ol class="content-list"><li class="num-item">Covered topic:: Development of the Cold War (冷戰發展)</li><li class="num-item">Special wordings of the question</li></ol>
+<p class="prose">⚫ The Cold War: There were different conflicts of two opposing camps but no direct war broke out ⚫ The Hot War: Two opposing camps had direct or regional war [HKDSE 2018 Q.5] How ‘cold’ was the Cold War? Explain your view.</p></div></div><div class="page" id="essay_p55"><div class="pagenum">Page 55</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: To large extent I think that Cold War is ‘cold’.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Economic) Economic confrontation broke out → Not a direct war of two camps</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td> (Military) Opposing military camps were established → Not a direct war of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> (Military) Arms and space race was intense → Not a direct war of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> (Political) Spying operations were launched → Not a direct war of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> (Diplomatic) Although the US and the USSR had diplomatic confrontations, they did not turn to hot war → Not a direct war of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Small Extent: Hot War</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Intervention of regional wars / proxy wars</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>C) Conclusion + Comparison (Cold War > Hot War)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Comparison + conclusion</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p56"><div class="pagenum">Page 56</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I think that ‘Cold War’ means there were different conflicts of two opposing camps but no</h4>
+<p class="prose">direct war broke out. ‘Hot War’ means that two opposing camps had direct or regional war. According to this definition, although both camps had regional wars during the Cold War period, both camps only had indirect conflicts in most of time such as economic confrontation, opposing military camps and spying operations. Moreover, both camps had tried to improve relation. Therefore, to large extent Cold War was “Cold”.</p>
+<h5 class="sub-header">A) Aspect of ‘Large extent’ (大程度): Cold War (冷戰)</h5>
+<ol class="content-list"><li class="num-item">(Economic) Economic confrontation</li></ol>
+<h4 class="sec-header">I would explain how the Cold War was ‘cold’ in different aspects first. Firstly, economically, two</h4>
+<p class="prose">camps had indirect economic confrontation but it did not cause a direct war. Therefore, it was the Cold War.    //    In order to keep another ideology’s expansion in check, both the US and USSR provided economic aid to European countries to expand their influence. For example, the Marshall Plan was introduced by the US in 1947 to provide USD 13 billion economic assistance to Western Europe. Oppositely, the USSR introduced the Molotov Plan in 1948 to provide economic aid to Eastern Europe to counter the Marshall Plan, which caused economic confrontation of two camps and deteriorated their relations.    //    Moreover, the US and USSR established economic organizations to strengthen economic cooperation and counter the opposite camp. For example, the US established the Organization for European Economic Cooperation (OEEC) in 1948 and the USSR established the COMECON in 1949. The purpose of establishing economic organizations is to attack another camp by economic confrontation.   //   Although both camps had economic confrontation, it did not result in direct war between the two camps. Therefore, it was a Cold War.</p>
+<ol class="content-list"><li class="num-item">(Military) Opposing military camps</li></ol>
+<p class="prose">Militarily, two opposing military camps were established but it did not have direct war. Therefore, it was ‘cold’.   //   Both camps established military camps to strengthen the military power and counter the threat of another camp. For example, US established the NATO (北約) with Western Europe in 1949 and USSR established the Warsaw Pact (華沙公約) with Eastern Europe in 1955 to counter the military threat of the US.   //    Although the establishment of two opposing military camps intensified their relations, there was no direct war between two camps. Therefore, it was a Cold War. [HKDSE 2018 Q.5] How ‘cold’ was the Cold War? Explain your view.</p></div></div><div class="page" id="essay_p57"><div class="pagenum">Page 57</div><div class="ptext"><ol class="content-list"><li class="num-item">(Military) Arms and space race</li></ol>
+<p class="prose">Military and technologically, both camps had intense arms and space race during the Cold War to threaten each other but did not cause any direct war.   //   Two opposing camps carried out intense arms and space race to prevent the military threat from another camp, which intensified their relations. For example, the US developed the first Hydrogen Bomb (氫 氣彈) in 1952. Oppositely, the USSR developed first Hydrogen Bomb (氫氣彈) in 1953 and Inter-Continental Ballistic Missiles (洲際彈導飛彈) in 1957. In order to counter the military threat of the USSR, Britain and France also successfully developed nuclear weapons in 1952 and 1960 respectively. The US also initiated a new round of arms race such as implementing ‘Star War’ in 1983 as a response to the threat of the USSR after the Soviet–Afghan War.   //   Moreover, the US and USSR launched intense space race. For example, the USSR successfully launched Sputnik 1 (史坦尼克一號), the first artificial satellite, in 1957. The US then launched many space projects as a response. Project Apollo (阿波羅計劃) was introduced in early 1960s and Apollo 11 achieved the goal of landing the first humans on the Moon.   //   Although both camps had intense arms and space race, it did not cause direct war between two opposing camps. Therefore, it was Cold War. 5. (Political) Spying operations Politically, two opposing camps launched spying operations to get the confidential information from another camp, but they did not have direct war. Therefore, it was a Cold War.   //   Both the US and USSR launched spying operations to get the confidential information. For example, established CIA (中央情報局) in 1947. It successfully stole and disclosed the secret report of Khrushchev in 20th Congress of the Communist Party of the Soviet Union (蘇共二十大的秘密報告). Oppositely, the USSR also established Communist Information Bureau (共黨情報局) in 1947 and KGB (蘇聯國家安全委員會) in 1954 to execute spying operation to US For example, a Soviet spy from the USSR participated in the Manhattan Project of the US and disclosed the confidential information to the USSR.   //   However, the spying operations did not cause direct war. For example, even if the spying plane U-2 was discovered and shot down in 1960, it did not cause a war between the US and USSR. Therefore, it was a Cold War.</p></div></div><div class="page" id="essay_p58"><div class="pagenum">Page 58</div><div class="ptext"><ol class="content-list"><li class="num-item">(Diplomatic) Diplomatic confrontations</li></ol>
+<p class="prose">Diplomatically, although the US and the USSR had diplomatic confrontations, they did not turn to hot war. Firstly, the West proposed to combine their occupied zones in Germany, which trigger discontent of the USSR and caused the Berlin Blockade in 1948 – 1949. The West adopted counter-blockage against the USSR. Although it intensified hostility of two camps, it did not turn to a hot war.   //   Besides, a US spy plane was shot down by the USSR, which caused the U-2 Incident in 1960. It significantly deteriorated US-Soviet relations. Khrushchev even withdrew from the Paris East–West summit. However, it did not turn to a hot war.   //   Finally, the USSR established missile bases in Cuba to counter the US because she had missile bases in Italy and Turkey and organized the Bay of Pigs Invasion (豬玀灣事件) to overturn the communist rule of Cuba. It caused the Cuban Missile Crisis in 1962. Although it nearly caused a war between the US and the USSR, they decided to make concession to dismantle the missile bases. Therefore, it is a Cold War.</p></div></div><div class="page" id="essay_p59"><div class="pagenum">Page 59</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>B) Aspect of ‘Small extent’ (小程度): Hot War (熱戰)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>8) Regional War / Proxy war The above 5 points can prove that Cold War was ‘cold’ because both sides only had indirect conflicts but no direct war. However, regional wars broke out during Cold War as well. Therefore, to small extent there were hot war in Cold War period. // The USSR promoted the communist revolution and caused the outbreak of the Cold War. For example, the USSR supported Greek Communist Party (希臘共產黨) to form a Democratic Army of Greece (希臘民主軍) to start a civil war against the Greek government. It caused the adoption of Truman Doctrine. The US provided financial and military assistance to Greece and Turkey to resist the aggression of Communism to respond to the threat of the USSR. // Moreover, the USSR supported the CCP to overturn the rule of the CNP (中國國民黨), which caused the outbreak of the Chinese Civil War (1946 – 49). In response to the threat of the USSR, the US provided assistance to the Chinese Nationalist Party. // Besides, the USSR supported North Korea’s invasion of South Korea in 1950, which caused the outbreak of the Korean War (1950 – 53). Therefore, the US and UN army sent troops to help South Korea to resist the invasion of North Korea to respond to the threat of the USSR. // Moreover, North Vietnam invaded South Vietnam under the support of China and USSR in 1960. The US sent troops to support South Vietnam, which caused the outbreak of the Vietnam War. // Finally, outbreak of the Soviet-Afghan War (阿富汗戰爭) threatened the oil interest of the US In response to threat of the USSR, the US determined to counter the expansion of the USSR on Persian Gulf. For example, the US provided military and financial assistance to Mujahideen to combat against the USSR. // It reflects those regional wars broke out occasionally in the Cold War. The US and USSR also participated in the proxy wars to combat against each other. Therefore, it is a Hot War.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>C) Conclusion + Comparison (Cold War > Hot War)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>9) Comparison + Conclusion To conclude, in terms of duration (時間性), although there were a few regional wars broken out during Cold War, they only accounted for very short period in the Cold War. For example, Chinese Civil War and the Korean War lasted for 4 years only. Oppositely, the major confrontations of US and USSR were indirect confrontations in the whole Cold War period in economic, political, diplomatic and military aspects. The duration of indirect confrontations was much longer than hot war. // Moreover, in terms of scope (範圍性), Cold War includes the confrontations and competition in economic, diplomatic, political and arms race. It shows that the confrontations of Cold War are more significant than hot war in width. Therefore, to large extent Cold War is “cold” from 1946 - 1991.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_60"><h3>DSE 2019 — Cold War development phases</h3></div><div class="page" id="essay_p60"><div class="pagenum">Page 60</div><div class="ptext"><p class="prose">2018 5** Sample #1: Q5: 23/25 OR 21/25</p></div><div class="figure"><img src="../images/essay_p60_369.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p60_370.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p61"><div class="pagenum">Page 61</div><div class="figure"><img src="../images/essay_p61_375.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p62"><div class="pagenum">Page 62</div><div class="figure"><img src="../images/essay_p62_380.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p63"><div class="pagenum">Page 63</div><div class="figure"><img src="../images/essay_p63_385.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p63_386.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p64"><div class="pagenum">Page 64</div><div class="ptext"><p class="prose">2018 5** Sample #2: Q5: 21/25</p></div><div class="figure"><img src="../images/essay_p64_391.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p64_392.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p65"><div class="pagenum">Page 65</div><div class="figure"><img src="../images/essay_p65_397.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_66"><h3>DSE 2020 — Cold War vs post-Cold War world</h3></div><div class="page" id="essay_p66"><div class="pagenum">Page 66</div><div class="figure"><img src="../images/essay_p66_402.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p67"><div class="pagenum">Page 67</div><div class="figure"><img src="../images/essay_p67_407.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p68"><div class="pagenum">Page 68</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: To what extent (在什麼程度上) ⚫ The question provides a factor and result (Cause-and-effect relationship) ◼ Factor: Mikhail Gorbachev’s liberalization policy (戈巴卓夫的自由化政 策) ◼ Result: End of the Cold War (冷戰結束) Type of question: First Type Extent Question – Extent Question with cause-and-effect relationship (第一種程度問題 – 有因果關係的程度題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Explain how Mikhail Gorbachev’s liberalization policy (Factor A) caused</li></ul>
+<p class="prose">the end of the Cold War?</p>
+<ul class="content-list"><li>List out other factors of end of Cold War (Factor B, C, D), explain the</li></ul>
+<p class="prose">importance of other factors and compare the relative importance with Mikhail Gorbachev’s liberalization policy (Factor A)</p>
+<ol class="content-list"><li class="num-item">The content of A) importance of Mikhail Gorbachev’s liberalization policy (Factor</li></ol>
+<h4 class="sec-header">A) and B) Importance of other factors + comparison should be balanced (50:50 /</h4>
+<ul class="content-list"><li class="num-item">Stance: To large / small extent</li><li>To large extent: Mikhail Gorbachev’s liberalization policy is the most</li></ul>
+<p class="prose">important factor: Mikhail Gorbachev’s liberalization policy &gt; Other factors</p>
+<ul class="content-list"><li>To small extent: Mikhail Gorbachev’s liberalization policy is NOT the most</li></ul>
+<p class="prose">important factor: Other factors &gt; Mikhail Gorbachev’s liberalization policy</p>
+<ul class="content-list"><li>There is no hindered stance</li><li class="num-item">Covered topic: Relative importance of the causes of end of the Cold War</li></ul>
+<p class="prose">[DSE 2019 Q.5] To what extent was the end of Cold War due to Mikhail Gorbachev’s liberalization policy? Explain your view.</p></div></div><div class="page" id="essay_p69"><div class="pagenum">Page 69</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: To large extent Gorbachev’s liberalization policy caused end of Cold War</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Importance of Gorbachev’s liberalization policy (Factor A)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Economic aspect) ‘Perestroika’ (新思維) (liberal economic reform) implemented by Gorbachev caused serious economic problem and paved the way to the end of the Cold War</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Political aspect) Glasnost (開放) (liberal political reform) implemented by Gorbachev caused the dissolution of the USSR and end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Political aspect) Gorbachev’s Sinatra Doctrine relaxed the control over the Eastern Europe, which sped up the collapse of Warsaw Pact and caused the end of the Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Diplomatic aspect) Diplomatically, Gorbachev actively improved relations with the US and signed many treaties for disarmament, which alleviated the intense arms race before 1985 and improved relations. It paved the way to the end of the Cold War.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Other Factors & Comparison</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor B) Explain the importance of the U.S. foreign policy & Compare relative importance: Gorbachev is more important than the U.S. foreign policy</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor C) Explain the importance of collapse of the Warsaw Pact & Compare relative importance: Gorbachev is more important than the collapse of Warsaw Pact</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> (Factor D) Explain the importance of economic hardship of the USSR & Compare relative importance: Gorbachev is more important than economic hardship of the USSR</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p70"><div class="pagenum">Page 70</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>A) Importance of Gorbachev (How it led to end of Cold War?)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) E ca im co fo ec Si go in di m th</strong></td>
+    <td>(Economic) Failure of Gorbachev’s economic reforms resulted in the end of cold wa</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>used serious economic problem and paved the way to the end of the Cold War. Gorbachev plemented liberal economic policies to improve the economy. For example, he abolished the llective farming to enhance productivity. Moreover, he allowed foreigners to invest in USSR in rm of a joint venture. In 1987 to accelerate economic development. // However, the onomic reform was not only successful but resulted in more serious economic problem. nce the government cancelled control over production of consumer goods, the supplies of these ods therefore were short of supplies. For example, GNP dropped by 17% in 1991 and the flation rate reached 145% in 1991. // (扣題) The people of USSR were very ssatisfied with the economic hardship and rule of Gorbachev. It therefore accelerated the</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ovement of Republic’s independence and caused the dissolution of the USSR and end of e Cold War.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>(Political) Gorbachev’s liberal political reforms resulted in the end of cold war</td>
+  </tr>
+</table></div></div><div class="page" id="essay_p71"><div class="pagenum">Page 71</div><div class="ptext"><ol class="content-list"><li class="num-item">(Political) Gorbachev’s Sinatra Doctrine paved the way for end of Cold War</li></ol>
+<p class="prose">Politically, Gorbachev’s Sinatra Doctrine relaxed the control over the Eastern Europe, which sped up the collapse of Warsaw Pact and caused the end of the Cold War. Before Gorbachev’s taking office, the previous USSR leaders took sterner actions against the democratic movement. However, Gorbachev changed the Brezhnev Doctrine (布里茲尼夫主義) and promoted Sinatra Doctrine (法蘭克辛那主義). He did not suppress the democratic movement in Eastern Europe and tried to improve relation with them by granting them more political power and allowing them to choose their own form of government. For example, Gorbachev visited Poland in 1988 and lifted the ban on Solidarity, which sped up the democratic development in Poland. The liberal policies adopted by Gorbachev resulted in a series of revolutions in the late 1980s to overturn the rule of communist government and the collapse of the Warsaw Pact.  //   (扣題) Sinatra Doctrine finally resulted in the collapse of Warsaw Pact. It indirectly encouraged the republics to get rid of the control of the USSR and sped up the dissolution of the USSR.</p>
+<ol class="content-list"><li class="num-item">(Diplomatic) Gorbachev’s diplomatic policy paved the way for end of Cold War</li></ol>
+<p class="prose">Diplomatically, Gorbachev actively improved relations with the US and signed many treaties for disarmament, which alleviated the intense arms race before 1985 and improved relations. It paved the way to the end of the Cold War. For example, the USSR signed the Intermediate-range Nuclear Forces (中程導彈裁減條約) with the US in 1988 to limit the development of nuclear weapons. As a friendly response, the US stopped the development of Star War. Moreover, NATO and Warsaw Pact signed the Treaty on Conventional Armed Forces in Europe (歐洲常規武裝力量條約) in 1990 to limit the key categories of conventional military equipment in Europe.     //    (扣題) The friendly diplomacy adopted by Gorbachev improved the relation with the US. It further paved the way for the end of the Cold War. For example, they declared the end of the Cold War in the Malta Summit (馬爾他首腦會議) (1989).</p></div></div><div class="subtopic" id="sub_essay_72"><h3>DSE 2021 — Cold War origins and development</h3></div><div class="page" id="essay_p72"><div class="pagenum">Page 72</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>B) Other Factors &amp; Comparison</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) Factor B: U.S. foreign policy There are other factors causing end of the Cold War. However, Gorbachev is more important. Factor B: USA foreign policy Apart from the impact of Gorbachev, the U.S. hostile policy intensified the USSR economic problem and caused the end of the Cold War. Reagan (列根) became president in 1981 and started to adopt more hostile policies against the USSR and greatly increased military expenditure, which further intensified their hostility. The US even started ‘Star War’ in 1983. As a response, the USSR also invested more resources in arms and space development, which further enhanced the USSR’s economic burden. For example, the expenditure of national defense accounted for 25% of USSR’s national finance. The people were not satisfied with the communist government and finally led to the dissolution of the USSR. Comparison In comparison, Gorbachev’s contribution is more important. 入題點 1 Firstly, the impact of Gorbachev is more direct. Although the US adopted hostile policies against the USSR in the 1980s caused the economic decline, the USSR still recorded positive growth in the 1980s. // However, failure of Gorbachev’s economic reforms directly caused the economic collapse of the USSR. For example, GNP dropped by 17% in 1991 and the inflation rate increased to 145% in 1991. Therefore, the failure of Gorbachev’s economic reforms was more direct in causing the end of the Cold War. Moreover, Gorbachev implemented liberal reforms and relaxed the control on Eastern Europe, which caused the dissolution of the USSR. Therefore, it is more direct. 入題點 2 Secondly, Gorbachev caused the spread of Western ideas. Gorbachev implemented liberal reforms and improved the communication and relations with the West, which caused the spread of Western ideas. Therefore, Gorbachev is more important.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>7) Comparing to collapse of Warsaw Pact, Gorbachev’s contribution is more important Factor C: Collapse of Warsaw Pact Apart from the impact of Gorbachev, collapse of Warsaw Pact also caused the end of the Cold War. Since Eastern Europe were discontented with the communist rule and the Gorbachev implemented Sinatra Doctrine (法蘭克辛那主義), they organized uprisings in the late 1980s to overturn the Communist rule, such as Poland, Czech and Hungary, which led to the collapse of Warsaw Pact. // Collapse of Warsaw Pact weakened the power of communist bloc and encouraged the Republics of the USSR (加盟共和國) to fight for independence, which paved the way to the dissolution of USSR and end of the Cold War. Comparison In comparison, Gorbachev is more important. 入題點 1 Firstly, Gorbachev caused the collapse of Warsaw Pact. Like mentioned above, Gorbachev promoted the Sinatra Doctrine (法蘭克辛那主義) and caused the collapse of Warsaw Pact. He did not suppress the democratic movement in Eastern Europe. Instead, he granted</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p73"><div class="pagenum">Page 73</div><div class="ptext"><p class="prose">more political power and allowed them to choose their own form of government. Therefore, it caused the collapse of Warsaw Pact. 入題點2 Secondly, impact of Gorbachev is more direct. Although the collapse of the Warsaw Pact sped up the dissolution of the USSR, Gorbachev’s liberal political reforms and failed economic reforms were more direct in causing the dissolution of the USSR. Therefore, the impact is more direct.</p>
+<ol class="content-list"><li class="num-item">Factor D: Economic hardship of USSR</li></ol>
+<p class="prose">Factor D: Economic hardship of USSR Apart from the impact of Gorbachev, the economic hardship of the USSR also caused the end of the Cold War. Arms race, Soviet–Afghan War and drastic drop of oil price in 1980s caused economic destruction to the USSR. For example, the growth of the USSR GNP decreased from 3.7% in 1981 – 1985 to 2.5% in 1986 – 1990. The GNP of the USSR was only half of the US in 1990. The economic problems of the USSR made the Soviet people dissatisfied with the communism and rule of Gorbachev. It therefore sped up the dissolution of the USSR and caused the end of the Cold War. Comparison In comparison, Gorbachev’s contribution is more important. 入題點1 Firstly, impact of Gorbachev is more direct. Although USSR’s economy declined in 1980s, USSR still recorded positive growth in 1980s.   //   However, failure of Gorbachev’s economic reforms directly caused the economic collapse of USSR. For example, GNP dropped by 17% in 1991 and inflation rate increased to 145% in 1991. Therefore, failure of Gorbachev’s economic reforms was more direct in causing the end of Cold War. 入題點2 Secondly, the impact of Gorbachev is more widespread. The economic problems of USSR only focused on economic aspect. However, impact of Gorbachev is more widespread. Gorbachev’s reforms and policies affected the economic, political, diplomatic and military development of USSR, which caused the dissolution of USSR. Therefore, the impact is more widespread and important.</p></div></div><div class="page" id="essay_p74"><div class="pagenum">Page 74</div><div class="ptext"><p class="prose">5** Sample #1: 23/25</p></div><div class="figure"><img src="../images/essay_p74_436.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p74_437.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p75"><div class="pagenum">Page 75</div><div class="figure"><img src="../images/essay_p75_442.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p76"><div class="pagenum">Page 76</div><div class="figure"><img src="../images/essay_p76_447.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p77"><div class="pagenum">Page 77</div><div class="figure"><img src="../images/essay_p77_452.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p78"><div class="pagenum">Page 78</div><div class="figure"><img src="../images/essay_p78_457.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p79"><div class="pagenum">Page 79</div><div class="figure"><img src="../images/essay_p79_462.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p80"><div class="pagenum">Page 80</div><div class="figure"><img src="../images/essay_p80_467.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p81"><div class="pagenum">Page 81</div><div class="ptext"><p class="prose">5** Sample #2: 22/25</p></div><div class="figure"><img src="../images/essay_p81_472.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p81_473.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p82"><div class="pagenum">Page 82</div><div class="figure"><img src="../images/essay_p82_478.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p83"><div class="pagenum">Page 83</div><div class="figure"><img src="../images/essay_p83_483.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_essay_84"><h3>DSE 2022 — Cold War development and end</h3></div><div class="page" id="essay_p84"><div class="pagenum">Page 84</div><div class="figure"><img src="../images/essay_p84_488.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p85"><div class="pagenum">Page 85</div><div class="figure"><img src="../images/essay_p85_493.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p86"><div class="pagenum">Page 86</div><div class="figure"><img src="../images/essay_p86_498.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p87"><div class="pagenum">Page 87</div><div class="figure"><img src="../images/essay_p87_503.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p88"><div class="pagenum">Page 88</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ Keywords of the question: Relative importance (相對重要性) ⚫ The question provides two factors (兩個因素) ◼ Factor A: Ideological difference ◼ Factor B: National interest Type of question: Second Type Relative Importance Question – Two factors comparison (第二種相對重要性題目 - 雙因素比較題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to</li><li>Discuss the ideological difference (Factor A) and national interest (Factor</li></ul>
+<ul class="content-list"><li>Compare the ideological difference (Factor A) and national interest (Factor</li></ul>
+<ul class="content-list"><li class="num-item">The content of two factors should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student could agree / disagree with the statement</li><li>Agree: Ideological difference (Factor A) &gt; National interest (Factor B)</li><li>Disagree: National interest (Factor B) &gt; Ideological difference (Factor A)</li><li>There is no hindered stance</li><li class="num-item">Covered topic: Factors of development of the Cold War</li></ul>
+<p class="prose">[DSE 2020 Q.5] Assess the relative importance of ideological difference and national interest with respect to the development of the Cold War in the period 1946 – 91.</p></div></div><div class="page" id="essay_p89"><div class="pagenum">Page 89</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction: National interest is more important than ideological difference</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1st period (1946-62)</strong></td>
+    <td>1) Subject A: Ideological difference</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 2nd period (1962-79)</strong></td>
+    <td>1) Subject A: Ideological difference</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 3rd period (1979-85)</strong></td>
+    <td>1) Subject A: Ideological difference</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 4th period (1985-91)</strong></td>
+    <td>1) Subject A: Ideological difference</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3) Comparison</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="subtopic" id="sub_essay_90"><h3>DSE 2023 — Cold War factors and impact</h3></div><div class="page" id="essay_p90"><div class="pagenum">Page 90</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<p class="prose">Cold War broke out in 1946 – 91. In terms of affecting the Cold War development, I think that national interest is more important than ideological difference. I would divide by 4 periods to discuss how ideological difference and national interest affected the Cold War development and compare why national interest is more important.</p>
+<ol class="content-list"><li class="num-item">入題點1: 1st period (1946 – 62)</li></ol>
+<p class="prose">Subject A: Ideological difference The 1st period of Cold War is hostile confrontation period (1946 – 62). The US and USSR had different confrontations due to Ideological difference. It caused the outbreak of the Cold War and worsened their relation.   //    WWII caused the rise of the US and USSR. However, they had significant ideological difference. Both of them were determined to expand their ideology and eliminate another ideology, which caused the outbreak of Cold War. For example, politically, the US believed in democratic and multi-parties system but USSR believed in one-party dictatorship. Economically, the US adopted capitalism and advocated free economy while the USSR adopted communism and advocated planned economy. Therefore, it caused the outbreak of Cold War and many conflicts such as the Chinese Civil War (中國內戰) (1946 – 49) and Korean War (韓戰) (1950 – 53). Moreover, the US formed the NATO in 1949 with other Western countries. The USSR formed the Warsaw Pact with Eastern Europe in 1955 to counter the NATO, which caused the formation of two opposing camps and worsened their relation. Subject B: National interest Secondly, national interest also affected the Cold War development.    //   Firstly, in order to expand the economic influence, the US and USSR implemented economic cooperation with Europe to boost the economic development, which caused serious conflicts. For example, the US implemented the Marshall Plan to provide $13 billion economic assistance to Western Europe to strengthen the influence and keep the communist expansion in check. After that, the USSR implemented the Molotov Plan to counter balance the capitalist bloc.   //   Secondly, in order to strengthen the technological advantage, the US and USSR started arms and space race. For example, the USSR successfully launched the Sputnik 1 (史坦尼克一號), the first artificial satellite, in 1957. After that, the US increased the technological expenditure and launched their first artificial satellite, Explorer 1 in 1958. [DSE 2020 Q.5] Assess the relative importance of ideological difference and national interest with respect to the development of the Cold War in the period 1946 – 91.</p></div></div><div class="page" id="essay_p91"><div class="pagenum">Page 91</div><div class="ptext"><h4 class="sec-header">C. Comparison In comparison, national interest is more important. Firstly, the ideological</h4>
+<p class="prose">difference has been alleviated since 1953. Both of the US and USSR supported concept of peaceful coexistence. However, it could not stop their conflict such as arms and space race. It reflects that the conflicts were mainly caused by national interest because both of them wanted to strengthen their leadership position.   //   Moreover, the most serious conflict in this period is the Cuban Missile Crisis (1962). It broke out because the US worried that the national security would be threatened by the USSR. Therefore, national interest is more important.</p>
+<ol class="content-list"><li class="num-item">入題點2: 2nd period (1962 – 79)</li></ol>
+<p class="prose">Subject A: Ideological difference The 2nd period of Cold War is relaxation of the Cold War period (1962 - 79). USA and USSR improved relation because the ideological difference alleviated.   //    Before 1962, the US and USSR already proposed the idea of peaceful coexistence, which promoted to maintain friendly relationship even if they had ideological difference. Therefore, the US and USSR further improved relationship after 1962 to strengthen the cooperation and communication. For example, a hot line was set up in 1963 for both presidents to contact each other directly. Nixon visited the USSR in 1970s. The USSR and US also explored the space together and signed Helsinki Agreement in 1975. Subject B: National interest Secondly, national interest also improved their relationship of USA and USSR.    //    Firstly, the US and USSR started the disarmament conference after 1962 because they wanted to reduce the military expenditure and concerned the outbreak of nuclear war after Cuban Missile Crisis (1962). For example, they signed the Nuclear Test Ban Treaty (核子 禁試條約) in 1963 to stop further testing of nuclear weapons. They also signed the Nuclear Non-Proliferation Treaty (不擴散核式武器條約) in 1968. It could therefore alleviate the arms race and caused the relaxation of the Cold War.    //    Secondly, the large military expenditure and causalities of Vietnam War escalated the anti-war sentiment. The US therefore implemented Vietnamization policy (越南化政策) to withdraw military from Vietnam to protect the interest of USA. It further improved the relations of USA and USSR.</p>
+<h4 class="sec-header">C. Comparison In comparison, national interest is more important. Firstly, the root cause of</h4>
+<p class="prose">relaxation of the Cold War is the concern of outbreak of nuclear war after Cuban Missile Crisis</p>
+<ol class="content-list"><li class="num-item">, which would harm the national interest and safety of the US and USSR.    //    Moreover,</li></ol>
+<p class="prose">the US withdrew from Vietnam in order to protect the national interest of the US and reduce the military expenditure. Therefore, their priority of consideration is national interest rather than ideological difference.</p></div></div><div class="page" id="essay_p92"><div class="pagenum">Page 92</div><div class="ptext"><ol class="content-list"><li class="num-item">入題點3: 3rd Period (1979 – 85)</li></ol>
+<p class="prose">Subject A: Ideological difference The 3rd period of the Cold War is return of the Cold War period (1979 - 85). The ideological difference between the US and USSR worsened their relation and caused the return of the Cold War.   //   The US and USSR still had serious ideological difference, which worsened their relation. For example, the USSR suppressed the democratic movement of the Solidarity in Poland in early 1980s by force. It was condemned by the capitalist bloc. Moreover, both of them boycotted the Olympics in 1980 and 1984 respectively due to ideological difference and conflicts. It therefore worsened their relation and caused the return of the Cold War. Subject B: National interest Secondly, national interest also caused the return of Cold War. //    Firstly, USSR invaded Afghanistan (阿富汗) in 1979, which threatened the interest of the US in Middle East. Therefore, the US determined to combat against the expansion of USSR in middle east. It caused the return of Cold War.    //    Secondly, in order to strengthen the military advantage and leading position, both of the US and USSR initiated a new round of arms race in 1980s. For example, the US abolished the agreement of limiting the nuclear weapons in the SALT Two and relaunched the Programme of Rockwell B-1 Lancer (B-1 槍騎兵戰略轟炸機計劃) in 1981. Moreover, the US introduced the Strategic Defense Initiative (星戰計劃) in 1983 to combat against the nuclear threat of the USSR and protect the national safety.</p>
+<h4 class="sec-header">C. Comparison In comparison, national interest is more important. Firstly, the root cause of</h4>
+<p class="prose">return of the Cold War is the USSR’s invasion in Afghanistan. The US strongly opposed because it would harm her national interest.    //    Moreover, they restarted the arms race in order to protect the national safety rather than ideological conflict. Therefore, national interest is more important.</p></div></div><div class="page" id="essay_p93"><div class="pagenum">Page 93</div><div class="ptext"><ol class="content-list"><li class="num-item">入題點4: 4th period (1985 – 91)</li></ol>
+<p class="prose">Subject A: Ideological difference The 4th period of the Cold War is relaxation and end of the Cold War period (1985 – 91). Both of the US and USSR relieved the ideological conflict and improved relation.   //   The USSR implemented liberal political and economic reforms, which narrowed the ideological conflict and improved relation. For example, the USSR allowed foreigners to invest in USSR in form of joint venture.    //    Moreover, a new constitution was passed in 1988 to implement election in local and presidential level. Constitution was amended in 1990 to adopt multi-parties rule.   //   Besides, the USSR improved relations with the Eastern Europe and did not suppress the democratic movement by force. It finally caused the collapse of the Warsaw Pact and end of the Cold War. Subject B: National interest Secondly, national interest also caused the relaxation and end of the Cold War.    //    Firstly, economic development of USSR has declined since 1980s, which made the USSR improve relations with the US and discuss disarmament to reduce the financial burden. For example, the USSR signed the Intermediate-range Nuclear Forces (INF) Treaty in 1988 to limit the nuclear armament. The USSR also withdrew the troops from Afghanistan in 1989. It greatly improved their relationship.   //   Moreover, they also improved the communication and cooperation. For example, Reagan visited Moscow in 1989. They also organized the Malta Summit (馬爾他首腦會議) in 1989. The US declared the end of the Cold War after the conference. It reflects that national interest improved their relations.</p>
+<h4 class="sec-header">C. Comparison In comparison, national interest is more important. Firstly, the root cause of the</h4>
+<p class="prose">USSR’s liberal economic reforms is to solve the economic hardship. Moreover, the USSR improved relations with the US and discussed disarmament because she had to put more resources to promote the economic development. Therefore, the relaxation and end of the Cold War was mainly caused by national interest rather than alleviation of ideological difference. Therefore, national interest is more important.</p></div></div><div class="page" id="essay_p94"><div class="pagenum">Page 94</div><div class="ptext"><p class="prose">5** Sample #1: 22/ 25</p></div><div class="figure"><img src="../images/essay_p94_532.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p94_533.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p94_534.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p95"><div class="pagenum">Page 95</div><div class="figure"><img src="../images/essay_p95_539.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p95_540.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p96"><div class="pagenum">Page 96</div><div class="figure"><img src="../images/essay_p96_545.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p96_546.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p97"><div class="pagenum">Page 97</div><div class="figure"><img src="../images/essay_p97_551.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p98"><div class="pagenum">Page 98</div><div class="figure"><img src="../images/essay_p98_556.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p98_557.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p99"><div class="pagenum">Page 99</div><div class="ptext"><h5 class="sub-header">I. Type of question (題型)</h5>
+<p class="prose">⚫ The question does not have specific questioning keywords. It only provides a direct statement. Therefore, it is a direct question (直述題). ⚫ The question provides two subjects (兩個主項): ◼ Subject A: Impact of the North Atlantic Treaty Organization on development of Europe ◼ Subject B: Impact of the European Community on development of Europe Type of question: Two Subjects Direct Question (雙主項直述題) II. Requirement of question (題目要求)</p>
+<ul class="content-list"><li class="num-item">The question requires student to discuss both</li><li>Subject A: Impact of the North Atlantic Treaty Organization on</li></ul>
+<p class="prose">development of Europe</p>
+<ul class="content-list"><li>Subject B: Impact of the European Community on development of Europe</li><li class="num-item">The content of two subjects should be balanced (50:50 / 60:40)</li><li class="num-item">Stance: Student is NOT required to provide the stance</li><li class="num-item">Covered topic: Cold War (NATO) &amp; European economic integration (European</li></ul>
+<p class="prose">Community)</p>
+<ol class="content-list"><li class="num-item">Special wordings of the question:</li></ol>
+<p class="prose">⚫ Be careful of the period of question: Second half of the 20th century (1951 -</p>
+<ol class="content-list"><li class="num-item">: The arguments and examples should cover the whole period of question.</li></ol>
+<p class="prose">⚫ Impact: Both of positive and negative impacts should be discussed. [DSE 2021 Q.5] Examine the impact of the North Atlantic Treaty Organization and the European Community on the historical development of Europe in the second half of the 20th century.</p></div></div><div class="page" id="essay_p100"><div class="pagenum">Page 100</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>III. Outline (大綱)</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Introduction:</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Military aspect<br>⚫ The NATO spilt Europe into two opposing military camps and threatened the world peace<br>⚫ Formation of the NATO also maintained the balance of power and peace</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political aspect<br>⚫ Formation of the NATO improved relations of Western Europe and maintained peace<br>⚫ after end of the Cold War in 1991, some of former the Soviet Republics and Eastern European countries joined the NATO, which promoted the peace</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect Formation of the NATO reduced the military spending of European countries, which boosted their economic recovery and development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Diplomatic aspect Formation of the NATO enlarged the gap of military strength between US and Western Europe. They relied on the protection of US which made them lose the diplomatic and military independence</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Impact of the European Community (歐洲共同體)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Economic aspect Formation of the European Community promoted the European economic development</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Political aspect<br>⚫ The European Community improved the relations of Western Europe and promoted European peace<br>⚫ The European Community promoted more complete cooperation in other aspects to further promote integration<br>⚫ The European Community caused political struggles. Some member states were not satisfied with the policies of Economic Community and Economic Union</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> Diplomatic aspect The European Community enhanced the international status of European countries</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p101"><div class="pagenum">Page 101</div><div class="ptext"><ol class="content-list"><li class="num-item">Introduction</li></ol>
+<h4 class="sec-header">I would explain the impact of the NATO and European Community on development of Europe in the</h4>
+<p class="prose">second half of the 20th century separately in below ESSAY.</p>
+<h5 class="sub-header">A) NATO (北大西洋公約組織)</h5>
+<ol class="content-list"><li class="num-item">NATO: Military aspect</li></ol>
+<h4 class="sec-header">I would explain the impact of the NATO first. Militarily, formation of the NATO spilt Europe</h4>
+<p class="prose">into two opposing military camps and threatened the world peace. Berlin Blockade reflects the aggression of the USSR in Europe. Therefore, the US formed the NATO with other Western European countries in 1949 to counter the military threat of USSR and communist bloc in 1949. The USSR faced the increasing military threat from the NATO. The USSR applied to join NATO in 1954 but rejected. Therefore, the USSR formed the Warsaw Pact in 1955 to countercheck the NATO. It therefore spilt Europe into two opposing military camps and intensified the hostility, which threatened the world peace.   //   However, the formation of the NATO also maintained the balance of power and peace. Since the formation of the NATO only aimed to protect the national safety of member states. For example, the treaty stated that members would provide military support to the member state which was subject to armed attack. Therefore, it was defensive.   // Moreover, although formation of the Warsaw Pact spilt Europe into two opposing camps, it could maintain the balance of power and European peace because the power of the NATO and the Warsaw Pact was balanced. Therefore, it could maintain the European peace.</p>
+<ol class="content-list"><li class="num-item">NATO: Political aspect</li></ol>
+<p class="prose">Politically, formation of the NATO improved relations of Western Europe and maintained peace. Franco-German relations was hostile before WWII. Although Germany was spilt into 4 occupied zones after WWII, the European countries concerned the restoration of Nazism and military expansion of Germany. However, since Germany joined the NATO in 1955 as ally with Western European countries, it greatly relieved their hostility and mistrust, improved their relations and maintained peace.    //    Moreover, after end of the Cold War in 1991, some of former USSR Republics and Eastern European countries joined the NATO, which promoted the peace. For example, the NATO signed the Partnership for Peace (和平夥伴關係方案) with other states in Europe and the former USSR in 1994. Hungary, Poland, and the Czech Republic also joined the NATO in 1999. [DSE 2021 Q.5] Examine the impact of the North Atlantic Treaty Organization and the European Community on the historical development of Europe in the second half of the 20th century.</p></div></div><div class="subtopic" id="sub_essay_102"><h3>DSE 2024 — Cold War development and end</h3></div><div class="page" id="essay_p102"><div class="pagenum">Page 102</div><div class="ptext"><ol class="content-list"><li class="num-item">NATO: Economic aspect</li></ol>
+<p class="prose">Economically, formation of the NATO reduced the military spending of European countries, which boosted their economic recovery and development. The US is one of founding members of the NATO. Formation of the NATO means that European countries were protected by ‘Nuclear Umbrella’ (核保護傘) and military assistance of the US. For example, 400,000 US troops were stationed in Europe in 1962. Since the US is the most powerful country, it could guarantee the national safety of Europe and made them reduce the military spending. For example, the military spending of most of the NATO member states is less than 2% of GDP. Therefore, they could invest more resources on the economic recovery and development.</p>
+<ol class="content-list"><li class="num-item">NATO: Diplomatic aspect</li></ol>
+<p class="prose">Diplomatically, formation of the NATO enlarged the gap of military strength between the US and Western Europe. They relied on the protection of the US which made them lose the diplomatic and military independence. After the formation of the NATO, Western Europe greatly reduced the military spending and enlarged the gap of military strength between US and Western Europe. Therefore, some of European countries concerned that they would lose the diplomatic and military autonomy. For example, Charles de Gaulle (戴高樂) proposed the ‘Gaullism’ (戴高樂主義) in 1960s to enhance the national independence and reduce the reliance towards the US. Therefore, France developed nuclear weapons in 1960 and withdrew from the NATO (北約) in 1966.   // Moreover, the NATO member states had to send troops for military execution, which might weaken their military independence. For example, the NATO member states sent troops to intervene in Bosnian War (波斯尼亞戰爭) in 1992 to support the US.</p>
+<h5 class="sub-header">B) European Community (歐洲共同體)</h5>
+<ol class="content-list"><li class="num-item">European Community: Economic aspect</li></ol>
+<p class="prose">After explaining the impact of the NATO, I would discuss the impact of European Community on Europe below. Economically, the formation of European Community promoted the European economic development. European Community proposed to reduce and even abolish the internal tariff of member states, which promoted the trade and economic development. Moreover, the economic scale of the European Community enlarged after more countries joined. For example, Britain, Denmark and Ireland joined in 1973. Spain and Portugal joined in 1986. It further enlarged the economic cooperation. For example, the GDP of Britain increased by 3 times in 1992 compared to 1950. France and Germany even increased by 4 times. Moreover, European Union became one of the largest economic entities. Per capita income (人均收入) of European Union was higher than US. Britain, France, Germany and Italy also became the members of G8 (八大工業國). It shows that the establishment of the European Community promoted the economic development.   //   Moreover, the European Community introduced policies to promote the development of different industries. For</p></div></div><div class="page" id="essay_p103"><div class="pagenum">Page 103</div><div class="ptext"><p class="prose">example, the Common Agricultural Policy promoted the agricultural development of the member states.</p>
+<ol class="content-list"><li class="num-item">European Community: Political aspect</li></ol>
+<p class="prose">Politically, the European Community improved the relations of Western Europe and promoted European peace. The European Community was formed by European Economic Community (歐洲 經濟共同體), EURATOM and European Coal and Steel Community (ECSC). One of the aims of the ECSC is to improve relations of Germany and France. For example, Robert Schuman (舒曼), French Foreign Minister declared the aim of the ECSC is to ‘make war not only unthinkable but materially impossible’. It greatly improved the Franco-German relations and made wars avoidable. Therefore, it was effective in maintaining European peace.   //   Moreover, European Community promoted more complete cooperation in other aspects to further promote integration (進一步統合). For example, the Social Chapter (社會約章) was implemented in 1993 to improve the working conditions of workers. Moreover, the Schengen Agreement (申根公約) became effective in 1995 to abolish border checks and promote the free movement of people. Besides, the EURO was introduced in 1999 to replace the currency of 11 member states to promote the monetary integration.    // However, the European Community caused political struggles. Some member states were not satisfied with the policies of the Economic Community and Economic Union. For example, Denmark and Britain disagreed to strengthen the power of European Parliament in the Single European Act (單一歐洲法案). Moreover, Britain, Sweden and Denmark disagreed with the introduction of the EURO (歐元) in 1999.</p>
+<ol class="content-list"><li class="num-item">European Community: Diplomatic aspect</li></ol>
+<p class="prose">Finally, diplomatically, the European Community enhanced the international status of European countries. The US and USSR became the two superpowers after WWII, the international status and influence of European countries greatly declined. However, the rapid economic growth and economic power enhanced international status and influence of Europe. Moreover, the Common Foreign and Security Policy (歐盟共同外交與安全政策) was established in 1993 to implement common diplomatic policies, which made Europe more united and further enhanced their international status. For example, the EC admitted the independence of Slovenia (斯洛文尼亞) after the Ten day war (十日戰爭) in 1991. The EC also intervened to reach an armistice with both sides to resolve the problems of the Yugoslav Civil War.</p></div></div><div class="page" id="essay_p104"><div class="pagenum">Page 104</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Type of question: Single Subject Direct Question (單主項直述題) II. Requirement of question (題目要求) 1) The question requires student to explain the roles played by the US in Cold War. Since the question covers the whole Cold War period, it is suggested to divide by different periods to discuss such as hostile confrontation of the Cold War (1946 - 62), relaxation of the Cold War (1962 - 79), return of the Cold War (1979 - 85) and relaxation and end of the Cold War (1985 - 91). 2) Student is not required to provide stance. 3) The arguments should cover the whole period of time (1946 – 1991). 4) Student should summarize the role in the form of ‘er’ / ‘or’ (XX 者). III. Outline (大綱)</th>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> Introduction</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td> 1946 – 62 Hostile confrontation period (敵對衝突時期)</td>
+    <td></td>
+    <td>1) Military aspect: Intervenor of regional wars (地區性戰爭介入者)<br>⚫ The US intervened in regional conflict and provided military support to the capitalist countries to countercheck the expansion of communism, which intensified the hostility of two opposing camps in 1946-1962 2) Military aspect: Initiator of military confrontations (軍事衝突挑起者)<br>⚫ The US formed the NATO in 1949 with the West to counterbalance the military threat of the USSR<br>⚫ The US had very intense arms and space race with the USSR to consolidate the military advantage, which made their relations more hostile</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p105"><div class="pagenum">Page 105</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3) Economic aspect: Economic expansionist (經濟擴張者) The US introduced the Marshall Plan to provide USD 13 billion assistance to Western Europe to expand the economic influence to counter the communist expansion in Western Europe.</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1962 - 79 Relaxation of the Cold War (冷戰緩和時期)</strong></td>
+    <td></td>
+    <td>4) Military aspect: Disarmament promoter (裁軍推動者) The US discussed disarmament agreement with the USSR to avoid nuclear war. The disarmament improved their relations 5) Diplomatic aspect: Peace-keeper (維和努力者) The US strengthened the communication and improved relations with communist bloc to improve relationship. It relaxed the tension and promoted the world peace.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1979 - 85 Return of the Cold War (冷戰再起期)</strong></td>
+    <td></td>
+    <td>6) Military aspect: Initiator of military confrontations (軍事衝突激化者)<br>⚫ The US proposed the Carter Doctrine (卡特主義) after the outbreak of the Soviet-Afghan War (阿富汗戰爭) because it threatened the oil interest of the US in Persian Gulf (波斯灣) → The US provided military and financial assistance to Mujahideen (聖戰者) to combat against the USSR<br>⚫ The US restarted arms race with the USSR 7) Diplomatic aspect: Initiator of diplomatic crises (外交衝突挑起者) The US boycotted the Moscow Olympics in 1980. Japan, West Germany, China, Philippines and Canada joined the boycott. It further worsened the relation of two camps</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong> 1985 - 91 Relaxation and end of the Cold War (冷戰緩和及結 束)</strong></td>
+    <td></td>
+    <td>8) Military aspect: Disarmament promoter (裁軍推動者) The US discussed disarmament with USSR to improve relations and caused the relaxation of the Cold War 9) Diplomatic aspect: Peace-keeper (維和努力者) The US strengthened the communication and improved relations with communist bloc to improve relationship. It relaxed the tension and promoted the world peace. 10) Diplomatic and cultural aspect: Promoter of the end of the Cold War The US diplomatic policies caused the dissolution of the USSR and end of Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p106"><div class="pagenum">Page 106</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1st Stage (1946-62): Hostile confrontation period</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2) Military aspect: Intervenor of regional wars (地區性戰爭介入者) I would talk about the hostile confrontation period (1946-62) first. In military aspect, the US was intervenor of regional wars. The US intervened in regional conflict and provided military support to the capitalist countries to countercheck the expansion of communism, which intensified the hostility of two opposing camps in 1946-1962. For example, the US introduced Truman Doctrine in 1947 to provide USD 400 million assistance to Greece and Turkey to combat against the expansion of communis. Moreover, the USSR supported Communist Party of China (CCP) to combat overturn the rule of Chinese Nationalist Party (CNP) which caused the Chinese Civil War (1946 - 1949). Therefore, the US provided assistance to CNP to combat against CCP, which intensified the hostility. Besides, North Korea invaded South Korea in 1950, which caused the outbreak of Korean War. Therefore, the US sent troops to help South Korea to combat against communist bloc, which further worsened the relation of two camps. It shows that the US would provide support to the countries in regional war. Therefore, US was an intervenor of regional wars.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3) Military aspect: Initiator of military confrontations (軍事衝突挑起者) In military aspect, US was an initiator of military confrontations. // Firstly, the US formed the NATO in 1949 with the West to counterbalance the military threat of USSR. It made USSR formed Warsaw Pact in 1955. It intensified the hostility and spilt Europe into two opposing military camps // Finally, US had very intense arms and space race with USSR to consolidate the military advantage, which made their relations more hostile. For example, the US developed the first Hydrogen Bomb (氫氣彈) in 1952 and ICBM (洲際彈導飛彈) in 1958. Moreover, the US passed the National Defense Education Act (國防教育法案) and established the NASA (美國 國家航空暨太空總署) in 1958 to start a space race with the USSR. Finally, the US successfully launched Explorer 1, the first artificial satellite in 1958. The intense arms and space race intensified the hostility of two camps and worsened relations. Therefore, US was an initiator of military confrontations</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p107"><div class="pagenum">Page 107</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>4) Economic aspect: Economic expansionist (經濟擴張者) In economic aspect, the US was an economic expansionist. In order to strengthen the economic power of the Western European countries and promote the supremacy of capitalism, the US implemented the Marshall Plan in 1947 to provide USD 13 billion to Western European countries. Since the USSR concerned that the Marshall Plan would weaken the USSR’s influence in Eastern Europe, she implemented the Molotov Plan to provide economic assistance to Eastern Europe. It spilt Europe into two opposing camps and intensified the hostility. // Besides, the US formed the OEEC (歐洲經濟合作組織) in 1948 to allocate the Marshall Plan and consolidate the cooperation of capitalist bloc to combat against the USSR. It also made the USSR formed the COMECON to counter. It shows that the US expanded the economic influence in Western Europe to counter the communist expansion. Therefore, the US was an economic expansionist.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2nd Stage (1962-1979): Relaxation of Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>6) Military aspect: Disarmament promoter (裁軍推動者) The second period is the relaxation of the Cold War in 1962 to 1979. In military aspect, the US was a disarmament promoter. The US discussed disarmament agreement with USSR to avoid nuclear war. The disarmament improved their relations. For example, the US signed Nuclear Test Ban Treaty (核子禁試條約) in 1963 with USSR and Britain to stop the excessive release of nuclear fallout into planet. Moreover, USSR signed Nuclear Non-Proliferation Treaty (不擴散核式武器條約) with the US in 1968 to stop the spread of nuclear weapons. Besides, the US president Nixon visited the USSR in 1972 and organized SALT One and signed Anti-Ballistic Missile Treaty. It shows that the US relieved the arms race with the USSR and improved the relations. Therefore, US was a disarmament promoter.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>7) Diplomatic aspect: Peace-keeper (維和努力者) In diplomatic aspect, the US was a peace-keeper. The US strengthened the communication and improved relations with communist bloc to improve relationship. // Firstly, the US improved relations with the USSR. For example, the US set up hot line in Washington with USSR to improve the communication in 1963. The presidents of both the USSR and US also visited to each other in early 1970s. Moreover, the USSR joined the Conference on Security and Cooperation of Europe (CESC) with Western countries in 1972. // Moreover, the US improved relations with China. For example, US improved relation with China by Ping-pong diplomacy (乒乓外交) in 1971. US also agreed to resume the membership of China (PRC) in U.N. in 1971. Moreover, US President Nixon visited China in 1972. It shows that the US friendly diplomatic policy improved the relations with the USSR to relax the tension and promote peace. Therefore, the US was a peace-keeper.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p108"><div class="pagenum">Page 108</div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3rd Stage (1979-1985): Return of Cold War</strong></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>8) Diplomatic and military aspect The third period is return of the Cold War period from 1979 to 1985. In military aspect, the US was an initiator of military confrontations. The US implemented Carter Doctrine (卡特主義) after the outbreak of Soviet-Afghan War (阿富汗戰爭) because it threatened the oil interest of the US in Persian Gulf (波斯灣). Carter Doctrine aimed to protect the interest of the US, which intensified the hostility and caused the return of the Cold War in 1979. For example, the US provided military and financial assistance to Mujahideen (聖戰者) to combat against USSR. // Besides, the US restarted arms race with the USSR. For example, the US cancelled the nuclear arms agreement in SALT Two (戰略武器限制談判第二期). Besides, the US spending of national defense increased from $178 billion in 1981 to $367 billion in 1986. The intense arms race deteriorated the relations with USSR. // In diplomatic aspect, the US was an initiator of diplomatic crises. The US boycotted the Moscow Olympics in 1980. Japan, West Germany, China, Philippines and Canada joined the boycott. It further worsened the relation of two camps. Therefore, the USSR caused the restart of Cold War and worsened their relationship.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>4th Stage (1985 - 91): Relaxation and end of Cold War</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>9) Military aspect: Disarmament promoter (裁軍推動者) The fourth period is relaxation and end of cold war period from 1985 to 1991. In military aspect, US was a disarmament promoter. The US discussed disarmament with USSR to improve relations and caused the relaxation of the Cold War. For example, the US signed the Intermediate-range Nuclear Forces with the US in 1988 to limit the nuclear weapons. Besides, the NATO and the Warsaw Pact signed the ‘Treaty on Conventional Armed Forces in Europe’ (歐洲常規武裝力量條約) in 1990 to establish limits on key categories of military equipment in Europe. It therefore ended the intense arms race and paved the way for end of the Cold War. Therefore, the US was a disarmament promoter.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>9) Military aspect: Disarmament promoter (裁軍推動者) The fourth period is relaxation and end of cold war period from 1985 to 1991. In military aspect, US was a disarmament promoter. The US discussed disarmament with USSR to improve relations and caused the relaxation of the Cold War. For example, the US signed the Intermediate-range Nuclear Forces with the US in 1988 to limit the nuclear weapons. Besides, the NATO and the Warsaw Pact signed the ‘Treaty on Conventional Armed Forces in Europe’ (歐洲常規武裝力量條約) in 1990 to establish limits on key categories of military equipment in Europe. It therefore ended the intense arms race and paved the way for end of the Cold War. Therefore, the US was a disarmament promoter.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="essay_p109"><div class="pagenum">Page 109</div><div class="ptext"><ol class="content-list"><li class="num-item">Diplomatic aspect: Peace-keeper (維和努力者)</li></ol>
+<p class="prose">In diplomatic aspect, the US was a peace-keeper. The US improved relations with USSR and caused the relaxation of Cold War. For example, the US president Reagan visited Moscow in 1988 and was invited to deliver a speech in the Moscow State University. Moreover, the US and USSR organized the Malta Summit in December 1989. Both of the US and USSR declared the end of the Cold War in the Summit. It shows that the US relieved the arms race and improved relations with the USSR, which caused the relaxation of the Cold War and promoted peace after 1985. Therefore, the US was a peace-keeper.</p>
+<ol class="content-list"><li class="num-item">Economic and political aspect: Promoter of the end of the Cold War (促進冷戰結束者)</li></ol>
+<p class="prose">Moreover, US was a promoter of the end of the Cold War because its diplomatic policies caused the dissolution of USSR and end of the Cold War. In diplomatic aspect, the U.S. hostile diplomatic policies intensified the economic burden of the USSR and caused the end of the Cold War. The US president Reagan adopted more hostile diplomacy against the USSR and increased the military spending after 1981. Moreover, the US implemented the Star Wars (星戰計劃) in 1983.    //   As a response, the USSR also invested more resources in arms and space race, which intensified the economic burden. Intense arms race worsened the economic problems of the USSR in 1980s. The people were dissatisfied with the USSR and communist rule. It finally caused the dissolution of the USSR and end of the Cold War.    //    In cultural aspect, Spread of Western ideas to the USSR caused the end of the Cold War. The communication of two blocs became more frequent because Gorbachev actively improved relation with the US. For example, the US and USSR decided to organize annual film festival (電影節) in 1988. The Western democracy and freedom ideas therefore delivered to USSR and Eastern Europe.    //   Since the West was more prosperous and the people enjoyed more political power and freedom, delivery of Western ideas made the Eastern European people realized the supremacy of capitalist and democratic system, which resulted in the democratic movements in late 1980s to overturn the rule of communist government and caused dissolution of the USSR and end of the Cold War. (此ESSAY 字數較多，如同學時間不足，可以減少一些例子或論點)</p></div></div><div class="page" id="essay_p110"><div class="pagenum">Page 110</div><div class="ptext"><p class="prose">5** Sample: 22/25</p></div><div class="figure"><img src="../images/essay_p110_606.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/essay_p110_607.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="essay_p111"><div class="pagenum">Page 111</div><div class="figure"><img src="../images/essay_p111_612.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 3 Cold War · Essay Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

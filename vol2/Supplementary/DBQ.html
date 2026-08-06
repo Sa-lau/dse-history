@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 2 · Second World War — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 2 · Second World War — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_127">DBQ Bank — Second World War</a><ul><li><a href="#sub_dbq_127">DSE Sample Paper Q.3 — Appeasement policy</a></li><li><a href="#sub_dbq_133">DSE Practice Paper Q.3 — Rise of totalitarianism</a></li><li><a href="#sub_dbq_140">DSE 2012 Past Paper — Rise of totalitarianism</a></li><li><a href="#sub_dbq_145">DSE 2013 Past Paper — The League of Nations</a></li><li><a href="#sub_dbq_150">DSE 2014 Past Paper — Appeasement policy</a></li><li><a href="#sub_dbq_155">DSE 2015 Past Paper — League of Nations</a></li><li><a href="#sub_dbq_161">DSE 2019 Past Paper — Treaty of Versailles</a></li><li><a href="#sub_dbq_176">DSE 2021 Past Paper — Treaty of Versailles</a></li><li><a href="#sub_dbq_195">DSE 2023 Past Paper — International situation in the 1920s</a></li><li><a href="#sub_dbq_215">DSE 2024 Past Paper — Totalitarian military expansion</a></li><li><a href="#sub_dbq_230">DSE 2025 Past Paper — Solved problems of the PPC</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_127"><h2 class="bigtopic">DBQ Bank — Second World War</h2><div class="subtopic" id="sub_dbq_127"><h3>DSE Sample Paper Q.3 — Appeasement policy</h3></div><div class="page" id="dbq_p127"><div class="pagenum">Page 127</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">DSE Sample Paper Q.3</p></div><div class="figure"><img src="../images/dbq_p127_664.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p127_665.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p128"><div class="pagenum">Page 128</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) According to Source E, what was the Chamberlain’s attitude towards the Munich Agreement? Explain your answer with reference to Source E.         (1 + 2 marks) (b) Do you think Churchill would have supported the Munich Agreement? Explain answer with reference of the language and argument in Source F.      (2 + 2 marks) (c) If you were a British in 1938, whose view – Chamberlain’s or Churchill’s – would you support? Explain your answer with reference to Sources E and F, and using your own knowledge.                                                (7 marks)</p></div></div><div class="page" id="dbq_p129"><div class="pagenum">Page 129</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(1 + 2 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Attitude</strong></td>
+    <td>According to Source E, Chamberlain had supportive, optimistic and positive attitude towards the Munich Agreement.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. First clue + explain</th>
+    <th>Firstly, Chamberlain said they all meet in ‘joy and thankfulness’. It reflects that he was satisfied with the negotiation progress with Germany in Munich Conference. Therefore, he was supportive towards the agreement.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second clue + explain</strong></td>
+    <td>Secondly, Chamberlain said ‘we have got pass it’. The ‘it’ referred to the problem of Czechoslovakia. It shows that he thought the Munich Agreement was successful to solve the crisis of Czechoslovakia and protect European peace. Therefore, he was optimistic and positive towards the agreement.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Do you think Churchill would have supported the Munich Agreement? Explain answer with reference of the language and argument in Source F. (2 + 2 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>(2 + 2 marks)</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>Churchill would not have supported the Munich Agreement.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Language</strong></td>
+    <td>Churchill used ‘silent, mournful, abandoned, broken.’ to describe the situation of Czechoslovakia. It reflects that he thought the Munich Agreement could not save Czechoslovakia from the invasion of Germany and the crisis of Czechoslovakia was not yet solved. Therefore, it would finally cause a situation of ‘darkness’.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Argument</strong></td>
+    <td>He thought Britain should ‘join to defend Czechoslovakia against an unprovoked aggression’ with other countries but the British government did not do it. It shows that he thought Munich Agreement could not save Czechoslovakia without the strong action taken from Britain. Therefore, he would not support the agreement.</td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p130"><div class="pagenum">Page 130</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>If I were a British in 1938, I would support Churchill’s views. From Source E, Chamberlain indicated that ‘We have got pass it’ and the ‘it’ referred to crisis of Czechoslovakia. It reflects that he thinks Munich Agreement was able to slove the crisis of Czechchoslovakia and satisfy aggression of Nazi Germany. However, from my own knowledge, I do not agree. I think Hitler would break his promise because his aggression was unlimited. Therefore, Munich agreement would not be successful. For example, Germany violated the Treaty of Versailles to reintroduce conscription in 1935 but British government did not stop it. After that, Germany sent troops to Rhineland in 1936 which violated the Treaty of Versailles again. After that, Germany annexed Austria in 1938. It shows that the aggression of Germany was well-planned to implement stage by stage. Therefore, I do not think the Munich Agreement could satisfy Germany. Churchill sugessted in Source F that the peace must be maintained by ‘accumulation of deterrents’ and ‘sincere effort to redress grievances. From my own knowledge, I agree with his argument. Britain was the leader of democratic countries and should lead other European countries to fight against Germany. I did not agree that Britain should make concession with the totalitarian states because it would harm the British reputation and core value. From my own knowledge, the nature of Nazism was to adopt foreign expansion. Therefore, adoption of appeasement policy would not stop the aggression of Hitler. Hitler proposed to expand the ‘living space’ (生存空間). It shows the aggression of Hitler would not be satisfied before Nazi Germany took back the lost territories after WWI. Therefore, I think we should be more strong against Nazi Germany to stop the aggression of Hitler as soon as possible. From Source F, Churchill mentions that ‘Britain should declare stright out and a long time beforehand that she would, with others, join to defend Czechchoslovakiaoslovakia against an unprovoked aggression.’ From my own knowledge, I agree with his argument. Other European countries were also under the threat of Germany such as France, the USSR, Belgium, Netherlands and Poland. Therefore, Britain should form alliance with them to counter the aggression of totalitarian states in Europe rather than reaching agreement with Germany. Therefore, if I were a British in 1938, I would support Churchill’s view.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p131"><div class="pagenum">Page 131</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p131_682.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p131_683.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p132"><div class="pagenum">Page 132</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p132_688.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p132_689.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_133"><h3>DSE Practice Paper Q.3 — Rise of totalitarianism</h3></div><div class="page" id="dbq_p133"><div class="pagenum">Page 133</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1936</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE D The following cartoon was published in 1936. DSE Practice Paper Q.3</p></div><div class="figure"><img src="../images/dbq_p133_694.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p133_695.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p134"><div class="pagenum">Page 134</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) What was the cartoonist’s view of the deeds of the country represented by the gander in the event described by the cartoon? Explain your answer with reference to Source D.                                                     (4 marks) (b) Does Source D adequately reflect the threats to collective security in the period 1919-38? Explain your answer with reference to Source D, and using your own knowledge about attempts to establish collective security in the inter-war period. (8 marks)</p></div></div><div class="page" id="dbq_p135"><div class="pagenum">Page 135</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. View</th>
+    <th>The cartoonist thinks that although Germany claimed that remilitarization of Rhineland was peaceful, it actually threatened the peace.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>The gander representing Nazi Germany wore a lot of weapons and marched in the Rhineland with a ‘Goose-step’. The song also stated that ‘only through the Rhineland’. It showed that Germany remilitarized in Rhineland in 1936. At first, Germany claimed that it is a ‘Pax Germanica’ which meant the action was a ‘peace under Germany dominance’. It shows that Germany claimed that remilitarization of Rhineland was peaceful. However, the gander has its feet on ‘LOCARNO’ which was being teared. It shows that the Locarno Pact was violated by the remilitarization of Rhineland. Therefore, the remilitarization of Rhineland actually threatened the peace and was not as claimed as Germany.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p136"><div class="pagenum">Page 136</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>period. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think Source D does not adequately reflect the threats to collective security in the period 1919-38. Usefulness: The threats to collective security that are reflected in source Source D reflected the below threats to collective security. The source mentions that the goose (Nazi Germany) wore a lot of weapons in Rhineland and marched with a 'Goose-step’. It shows that Germany sent troops to remilitarize Rhineland in 1936. // Moreover, the goose had its feet on the ‘Locarno’, which was teared. It reflects that the remilitarization of Rhineland violated the Locarno Pact and threatened the collective security. Limitation: The threats to collective security that are NOT reflected in source However, the source did not reflect other threats to collective security. From my own knowledge, the totalitarian states adopted foreign expansion and threatened the collective security. For example, Italy invaded Abyssinian in 1935 – 36, which emboldened the aggression of Germany. For example, Germany annexed Austria and Sudetenland in 1938, which impaired the territorial independence of nearby countries and threatened the peace. It shows that the foreign expansion of aggressors threatened the collective security. From my own knowledge, the totalitarian states withdrew from the League of Nations which weakened its effectiveness and caused the failure of the LN. For example, Germany and Japan withdrew from the LN in 1933 and Italy withdrew in 1937. Therefore, it caused the failure of the LN and threatened the collective security. From my own knowledge, the totalitarian states formed alliance to mutually support each other’s foreign expansion and posed a serious threat to collective security. For example, Germany and Japan formed the Anti-Comintern Pact with Japan in 1936. At the same year, Germany formed the Berlin-Rome Axis with Italy in 1936. It further emboldened their aggression to adopt foreign expansion and therefore threatened the collective security.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p137"><div class="pagenum">Page 137</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Sample from HKEAA</p></div><div class="figure"><img src="../images/dbq_p137_712.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p138"><div class="pagenum">Page 138</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p138_717.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p139"><div class="pagenum">Page 139</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p139_722.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_140"><h3>DSE 2012 Past Paper — Rise of totalitarianism</h3></div><div class="page" id="dbq_p140"><div class="pagenum">Page 140</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1939</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Source C The following extract is adapted from a speech delivered by Winston Churchill to the House of Commons in 1938, three days after Germany’s annexation of Austria. The gravity of Germany’s annexation of Austria should not be underestimated. Europe is confronted with a program of aggression, nicely calculated and times, unfolding stage by stage. There is only one choice open to us and to other countries: either to submit, like Austria, or else to take effective measures to cope with it. Resistance will be hard, yet I am persuaded that His Majesty’s Government will play a great part in the effort to preserve the peace of Europe, and, if it cannot be preserved, to preserve the freedom of the nations of Europe. Source D The following cartoon was published in Britain in April 1939. DSE 2012 Q.2</p></div><div class="figure"><img src="../images/dbq_p140_727.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p141"><div class="pagenum">Page 141</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) What can you infer from Source C about the situation in Europe in 1938? Support your answer with two relevant clues from Source C.                   (3 marks) (b) Does Source D reflect a bias against Germany? Explain your view with reference to Source D and using your own knowledge.                         (4 marks) (c) If you were a spokesman of Nazi Germany at that time, how would you respond to the accusations about Nazi aggression in Sources C and D respectively? Explain your answer with reference to Sources C and D, and using your know knowledge. (7 marks)</p></div></div><div class="page" id="dbq_p142"><div class="pagenum">Page 142</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Support your answer with two relevant clues from Source C. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The European peace was threatened by Germany’s aggression.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Source C mentions that ‘Europe is confronted with a program of aggression, nicely calculated and times, unfolding stage by stage.’ // It reflects that the Germany’s aggression was well-planned. It was expected that Germany would continue the foreign expansion, which would threaten the European peace.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Does Source D reflect a bias against Germany? Explain your view with reference to Source D and using your own knowledge. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>I think to a large extent Source D reflects a bias against Germany.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Source + Own knowledge</strong></td>
+    <td>1) Quoting source to explain the main message of source From Source D, Hitler hugs the world and said in cartoon that Germany ‘shall never be encircled’ which implies that Germany was aggressive towards the whole world. 2) The source was not biased (Own knowledge) Source D reflected the historical fact. From my own knowledge, Germany annexed nearby European countries before 1939 such as annexation of Austria and Sudetenland in 1938. It reflects that Germany was aggressive in Europe. Moreover, the aim of Nazi Germany was expanding the ‘living space’. It shows that the nature of Nazism was foreign expansion. // If answer is ‘biased’ However, the cartoon was biased against Germany because it exaggerated the aggression of Germany (誇大德國的野心). From my own knowledge, Germany claimed to annex other nearby countries where many Germans populated rather than all countries. For example, 6 million Germans lived in Austria and 3.5 million lived in Czech. Hitler annexed Austria and Sudetenland in 1938 because he claimed that the Germans who lived in these countries should be entitled the self-determination (民族自決). Therefore, the accusation of source D was biased to Germany.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p143"><div class="pagenum">Page 143</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>A) First Accusation From Source C, Churchill criticized that our action in Austria threatened the European peace. Firstly, from Source C, he accused that our action was a ‘nicely calculated and timed, unfolding stage by stage.’ However, it was not fair. From my own knowledge, although we sent troops to Austria, it is because we wanted to fight for the right of self-determination of the Germans who populated in Austria. As we know, the US president Wilson proposed self-determination in the Paris Peace Conference. There were 6 million Germans living in Austria. They should be ruled by Germany according to self-determination. The intention of the military action was to realize the spirit of self-determination. From my own knowledge, I believe that many Austrians shared similar view with us. For example, when our army marched in Austria, many Austrians welcomed our army. It shows that they also support this action. Therefore, it was not a ‘nicely calculated and timed, unfolding stage by stage aggression’.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>B) Second Accusation From Source D, the British cartoon criticized Germany that we had aggression on the whole world. However, it is not unfair. In the source, Nazi Germany was described to hug the world and said ‘Germany shall never be encircled’. It implies that Germany was aggressive towards the whole world. From my own knowledge, as mentioned, the grounds of our action in Austria and Sudetenland were self-determination. Many Germans populated in these 2 regions. For example, 6 million Germans lived in Austria and 3 million populated in Sudetenland. Therefore, it was not fair to criticize that we were aggressive towards the whole world according to our actions in Austria and Sudetenland. Moreover, Britain also criticized that we invaded other countries because ‘Germany shall never be encircled’. However, it was not fair. From my own knowledge, we were not intended to invade other nearby countries such as France, Poland or the USSR. Therefore, this accusation was completely lack of justifications and was unfair to us.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p144"><div class="pagenum">Page 144</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p144_744.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_145"><h3>DSE 2013 Past Paper — The League of Nations</h3></div><div class="page" id="dbq_p145"><div class="pagenum">Page 145</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1935</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE E The following extract was adapted from a speech delivered by Woodrow Wilson, President of the USA, to the US Congress in 1919. What do the countries unite for? They enter into a solemn promise to one another that they will never use their power against one another for aggression; that they never will impair the territorial integrity of a neighbor, and that they never will interfere with the political independence of a neighbor. In other words, they consent, no matter what happens, to submit every matter of difference between them to the judgement of the international community, and just so certainly as they do that, my fellow citizens, wart will be in the far background, war will be pushed out of that foreground of terror in which it has kept the world for generation after generation, and men will know that there will be a calm time of deliberate counsel. Source F The following was adapted from a cartoon that appeared in a British magazine in 1935. DSE 2013 Q.3</p></div><div class="figure"><img src="../images/dbq_p145_749.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p146"><div class="pagenum">Page 146</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) Include two clues to prove that Wilson was speaking for the formation of the League of Nations. Support your answer with one clue from Source E.     (2 marks) (b) What is the cartoonist’s view regarding the League of Nations as a peace-keeping institution? Support your answer with one clue from Source F.           (3 marks) (c) Were Wilson’s visions about the League of Nations as reflected in Source E realized in the 1930s? Explain your answer with reference to Sources E and F, and using your own knowledge.                                       (6 marks)</p></div></div><div class="page" id="dbq_p147"><div class="pagenum">Page 147</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>League of Nations. Support your answer with one clue from Source E. (2 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. First clue</strong></td>
+    <td></td>
+    <td>According to Source E, Wilson said that the countries said, ‘they will never use their powers against one another for aggression’. It shows the countries promised to abandon aggression and maintain world peace together, which had similar aim with the LN.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second clue</strong></td>
+    <td>Wilson also said that the countries should ‘submit every matter of difference between them to the judgement of the international community.’ It reflects that the countries agreed to settle their conflicts by the League of Nations (International community). Therefore, he was speaking for the formation of the LN.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What is the cartoonist’s view regarding the League of Nations as a peace-keeping institution? Support your answer with one clue from Source F. (3 marks</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>(3 marks</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The League of Nations was incompetent to stop Italy’s aggression and maintain peace.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td>In the cartoon, the women representing the LN tried to feed Mussolini to eat ‘calming medicine’ but Mussolini refused to do it. After that, the LN had no other ways to force Mussolini to follow. // It shows that Italy did not follow the LN and continue its aggression. Therefore, the LN was ineffective in stopping Italy’s aggression and maintaining peace</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p148"><div class="pagenum">Page 148</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>and using your own knowledge. (6 marks)</th>
+  </tr>
+</table>
+<p class="prose">(c) Were Wilson’s visions about the League of Nations as reflected in Source E realized in the 1930s? Explain your answer with reference to Sources E and F, and using your own knowledge.                                 (6 marks)</p>
+<h4 class="sec-header">I think that the Wilson’s visions were not realized in 1930s.</h4>
+<p class="prose">From Source E, the first vision ‘the nations would not use their power against another for aggression’ could not be realized in 1930s. According to source F, the LN could not stop the Italy’s aggression in Abyssinia in 1935 because it could not force Mussolini to follow its order. Therefore, this vision was not realized. From Source E, the second vision ‘the nations would not interfere with political independence of another nation’ could not be realized in 1930s. From my own knowledge, German and Italy intervened in the Spanish Civil War in 1936 to 1939 to provide military support to the rebellions against the Spanish government. It shows that Germany and Italy violated political independence of Spain because the Spanish Civil War was a Spanish internal affair. Therefore, this vision was not realized. From Source E, the third vision ‘the nations would not impair the territorial integrity of another nation’ could not be realized in1930s. From my own knowledge, Germany annexed Austria and Sudetenland in 1938, and Czechoslovakia in 1939. The territorial integrity of Austria and Czechoslovakia was impaired by German aggression. Therefore, this vision was not realized. From Source E, the fourth vision - ‘solve the difference by international community’ was not realized in 1930s as well. From my own knowledge, the totalitarians states ignored the warnings from the LN and invaded other countries, which threatened the peace. For example, Japan ignored opposition of the LN and invaded Northeast China in 1931. Japan even withdrew from the LN in 1933. Therefore, this vision was not realized.</p></div></div><div class="page" id="dbq_p149"><div class="pagenum">Page 149</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p149_766.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_150"><h3>DSE 2014 Past Paper — Appeasement policy</h3></div><div class="page" id="dbq_p150"><div class="pagenum">Page 150</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2014</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE C The following is adapted from a speech of resignation made to the Cabinet by Duff Cooper, First Lord of the Admiralty of Britain, in 1938. When Mr. Hitler broke the Treaty of Versailles, he promised to keep the Treaty of Locarno, and when he broke the Treaty of Locarno, he promised not to interfere further or to have any territorial aims in Europe. When he entered Austria by force, he assured us that he can rely upon ‘the good faith of Hitler’. The Prime Minister may be right. I hope and pray that he is right, but I cannot believe what he believes. I wish I could. Therefore, I can be of no assistance to him in his Government. It is much better that I should go. I remember when we were discussing the German demand for Sudetenland, I said that if I were a party to persuading the Czechoslovakia Government to accept the demand, I should never be able to hold up my head again. I have forfeited a great deal. I have given up an office that I loved. I have ruined, perhaps, my political career. But that is a little matter; I have retained something which is to me of greater value – I can still walk about the world with my head erect. SOURCE D The following cartoon was published in 1938. DSE 2014 Q.2</p></div><div class="figure"><img src="../images/dbq_p150_771.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p151"><div class="pagenum">Page 151</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE E The following cartoon was published in the USSR in 1939. (a) According to Source C, why was Hitler not a man of ‘good faith’? Explain your answer with reference to Source C.                                 (3 marks) (b) According to the author of Source E, what was the purpose of the appeasement policy? Explain your answer with reference to Source E.                (4 marks) (c) Which Source do you think has the least negative view towards the appeasement policy in the 1930s? Explain your answer with reference to Sources C, D and E. (8 marks)</p></div><div class="figure"><img src="../images/dbq_p151_776.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p152"><div class="pagenum">Page 152</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your answer with reference to Source C. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td></td>
+    <td>The reason is that Hitler broke his promises as usual.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Clues + explanation</th>
+    <th>Source C mentions that he ‘promised to keep the Treaty of Locarno’ but he broke it. Source C also mentions that he ‘promised not to interfere further or to have any territorial aims in Europe’ but he ‘entered Austria by force’. It reflects that Hitler always broke his promise and therefore is not a man of ‘good faith’.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to the author of Source E, what was the purpose of the appeasement policy? Explain your answer with reference to Source E. (4 marks) Purpose The purpose was to sacrifice Czechoslovakia’s interest to Germany to direct Germany’s expansion to Eastern Europe to protect the security of Western Europe and counter the USSR.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Clue 1 + explanation</strong></td>
+    <td>From Source E, the two men gave a meat named ‘Czechoslovakia’ to the wolf (Nazi Germany) with a flag ‘Go East!’. It shows that the purpose of appeasement policy was to sacrifice Czechoslovakia to Germany to direct its aggression to Eastern Europe (the East) to counter USSR and Communist expansion because the USSR was on Eastern side of Germany.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Clue 2 + explanation</strong></td>
+    <td>Moreover, the cartoon was published by USSR in 1939. USSR was very suspicious of Britain and France at that time and worried that the appeasement policy aimed to direct Germany’s aggression to Eastern Europe to counter USSR.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th>appeasement policy? Explain your answer with reference to Source E. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Purpose</strong></td>
+    <td></td>
+    <td>The purpose was to sacrifice Czechoslovakia’s interest to Germany to direct Germany’s expansion to Eastern Europe to protect the security of Western Europe and counter the USSR.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p153"><div class="pagenum">Page 153</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>C, D and E. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think Source D has the least negative view towards appeasement policy. I would explain the view of the three sources. Source C mentions that ‘when he broke the Treaty of Locarno, he promised not to interfere further or to have any territorial aims in Europe’. It shows that he did not support appeasement policy because he believed that Hitler would break his promise. Moreover, he said that he would ‘never be able to hold up my head again’ if he supported the appeasement policy. It reflects that he strongly opposed the adoption of the appeasement policy. Source D mentions that appeasement policy on handing with the ‘Czechoslovakia crisis’ might lead to ‘war’ because the bridge was breaking. It shows the negative view of appeasement policy. However, it also reflects that the appeasement policy would be possible to maintain world peace because Chamberlain was moving the ‘world’ to the end of the bridge, which refers to ‘peace’. Therefore, Source D also had positive view towards the appeasement policy because it might be possible to maintain world peace. Source E shows that the two men gave a meat named ‘Czechoslovakia’ to the wolf (Nazi Germany) with a flag ‘Go East!’. It shows that the purpose of appeasement policy was to sacrifice Czechoslovakia to Germany to direct its aggression to Eastern Europe (the East) to counter USSR and Communist expansion because the USSR was on Eastern side of Germany. Therefore, the cartoonist thinks that the appeasement policy would threaten the security of the USSR. In comparison, Source D is less negative than Source C in terms of effectiveness because Source D believes that appeasement policy would be successful to maintain world peace. However, Source C believes that appeasement policy would only end up failure because Hitler would break his promise. Therefore, Source D is more positive in terms of the effectiveness. Source D is also less negative than Source E in terms of intention because Source D believes that the purpose of appeasement policy is to maintain world peace. However, Source E believes that the purpose of appeasement policy is only to direct Nazi Germany’s aggression to counter USSR by sacrificing Czechoslovakia. It shows the intention of appeasement policy would threaten the security of USSR. Therefore, Source D is more positive in terms of the intention. Moreover, only Source D delivered some positive messages because Source D shows that the appeasement policy might be possible to bring peace to Europe. Therefore, Source D has the least negative view towards appeasement policy.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p154"><div class="pagenum">Page 154</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p154_789.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_155"><h3>DSE 2015 Past Paper — League of Nations</h3></div><div class="page" id="dbq_p155"><div class="pagenum">Page 155</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1919</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE C The following is adapted from a cartoon that was published in a British newspaper in 1919. DSE 2015 Q.2</p></div><div class="figure"><img src="../images/dbq_p155_794.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p156"><div class="pagenum">Page 156</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE D The following passage is adapted from Keynes’ comments on Clemenceau in November 1919. Keynes was one of the British officials who attended the Paris Peace Conference. Clemenceau’s principles for the Peace can be expressed simply. He is a foremost believer that the German can understand nothing but intimidation, and that the German is without generosity or remorse in negotiation. Therefore, Clemenceau maintains that one must never negotiate with a German or conciliate him; one must dictate to him. According to Clemenceau, a piece of magnanimity or of fair and equal treatment, based on such ‘ideology’ as the Fourteen Points of President Wilson, could only have the effect of shortening the interval of Germany’s recovery and hastening the day when Germany will once again hurl at France its greater numbers and its superior resources and technical skills. This is the view of an old man, whose most vivid impression and most lively imagination are of the past and not of the future. He sees the issue of Peace in terms of France and Germany, not of humanity and of European civilization struggling forwards to a new order. (a) What was the cartoonist’s view on the prospect of peace? Explain your answer with reference to Source C.                             (3 marks) (b) Infer one principle that Clemenceau upheld at the Paris Peace Conference as reflected in Source D. Explain your answer with reference to Source D. (3 marks) (c) Do you think that the criticisms of the peacemakers at the Paris Peace Conference contained in Sources C and D were fair? Explain your answer with reference to Sources C and D and using your own knowledge on the situations at that time.                                                 (8 marks)</p></div></div><div class="page" id="dbq_p157"><div class="pagenum">Page 157</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>1. View</th>
+    <th>The cartoonist thinks that the peace maintained by Paris Peace Settlement was symbolic and short-term. Therefore, he was pessimistic on the prospect of peace.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>In the cartoon, the Big three mentions that ‘Madam, you are free!’ and the bird representing ‘peace’ was released. It reflected that the treaty was able to maintain peace. // However, it was symbolic and short-term. The angel of peace was chained by an iron ball named ‘Treaty 1919’. Therefore, the angel of peace could not fly freely. It shows that the treaty in 1919 could not maintain long-term peace. He was pessimistic on the prospect of peace.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Infer one principle that Clemenceau upheld at the Paris Peace Conference as reflected in Source D. Explain your answer with reference to Source D. (3 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The principle was forcing Germany to accept the treaties of the Paris Peace Conference.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>Source D mentions that ‘Clemenceau maintains that one must never negotiate with a German or conciliate him; one must dictate to him.’ It reflects that he thinks that the Big Three should force Germany to accept the treaties of the Paris Peace Conference rather than negotiating the peaceful terms with Germany.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>// Another answer</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The principle was punishing Germany harshly.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Source D mentions that the Fourteen Points ‘could only have the effect of shortening the interval of Germany’s recovery and hastening the day when Germany will once again hurl at France’. It shows that Clemenceau thinks it was necessary to punish Germany harshly to avoid Germany from recovering rapidly to take revenge on France.</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p158"><div class="pagenum">Page 158</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>that time. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think that Sources C and D were fair and not fair to the peacemakers at the same time.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Criticism of Source C The criticism in Source C is that the peacemakers failed in maintaining world peace in Europe. Big three mentions that ‘Madam, you are free!’ and the bird representing ‘peace’ was released. It reflected that the treaty was able to maintain peace in 1919. However, the legs of the ‘angel of peace’ were chained by an iron ball called ‘Treaty 1919’. It shows that the angel of peace could not fly freely. It shows that the peace in 1919 was only symbolic and short-term. Source C is fair From my own knowledge, Source C reflects the fact. ‘The Treaty of Versailles’ was very harsh to Germany. Germany lost 13% of land and 12% population. It made the Germans very dissatisfied. Therefore, the Germany greatly supported Hitler when he proposed to abolish the Treaty of Versailles and recovered the economy in 1930s. It caused the rise of Nazism. After that, Nazi Germany adopted foreign expansion and caused WWII in 1939. Source C is NOT fair However, the source was also unfair because it ignored the peace maintained by the Paris Peace conference in 1920s. In fact, the harsh terms of the Treaty of Versailles could prevent the aggression of Germany in 1920s. Moreover, the treaties successfully brought peace to Europe. For example, Germany signed the Locarno Pact in 1925 and joined the LN in 1926 to maintain peace. Moreover, Germany signed the Kellogg-Briand Peace Pact in 1928 to agree solving the conflicts through peaceful means.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Criticism of Source D Source D mentions that Fourteen Points ‘could only have the effect of shortening the interval of Germany’s recovery and hastening the day when Germany will once again hurl at France’. Moreover, he criticized that Clemenceau only cared to weaken Germany rather than considering the ‘humanity and of European civilization’. It shows that Clemenceau only cared about how to weaken Germany and secure the security of France rather than maintaining long-term peace in Europe. Source D is fair From my own knowledge, it reflects the fact. The Treaty of Versailles was very harsh to Germany. For example, it made Germany lose 13% of land and 12% population and Germany had to bear large amount of reparation. Moreover, Germany was only allowed to keep 100,000 soldiers. It shows that the Treaty of Versailles aimed to weaken the power of Germany. Therefore, it is fair.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p159"><div class="pagenum">Page 159</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Source D is NOT fair However, the source was also unfair because publishing Germany was able to maintain world peace and prevent Germany’s aggression. It was effective to maintain world peace in Europe because it could prevent Germany from adopting foreign expansion and taking revenge. For example, Germany did not violate any peace treaties in 1920s. Therefore, the source does not mention that being harsh to Germany was effective to maintain world peace.</p></div></div><div class="page" id="dbq_p160"><div class="pagenum">Page 160</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p160_815.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_161"><h3>DSE 2019 Past Paper — Treaty of Versailles</h3></div><div class="page" id="dbq_p161"><div class="pagenum">Page 161</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1921</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE G The following is adapted from a cartoon published in a British newspaper in 1921. The caption of the cartoon is ‘The Unsatisfactory Golden Egg’ DSE 2019 Q.4</p></div><div class="figure"><img src="../images/dbq_p161_820.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p162"><div class="pagenum">Page 162</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Minister (1917 – 20), published in 1930.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>In the Paris Peace Conference, we (French representatives) said, ‘Germany ought to make good in full the material damage to persons and property.’ Later, in January 1921, the French government estimated the damages caused by Germany to persons and property in France at 136 billion of gold marks. In May 1921 it had already dwindled to 68 billion. How much has France had out of Germany up to the present? Up to 1929, it was about 22 billion of gold marks. From 136 billion of gold marks we have got down to 22, or one-sixth of the agreed amount. Incredible, yet true! It is Germany, guilty of the greatest crime in the history of Europe, a crime premediated prepared, and carried out in broad daylight, who presents itself repressed at the tribunal of Europe and the civilized world and demanded terms favorable to it. Our current policy of incoherency will reduce the Treaty of Versailles to a state of nullity. Every day will see Germany requesting, demanding, to have its burdens lightened, and every day something of the burden of defeat will be transferred from Germany to France by the good graces of the Treaty’s executors. Does the French government become uneasy about this situation? Not at all, it carries on its work of peace at any price.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) What, in your opinion, was the main message of the cartoon in Source G? Explain your answer with reference to Source G. (3 marks) (b) What was the attitude of Clemenceau towards the French government regarding its execution of the Treaty of Versailles? Explain your answer with reference to the language and arguments used in Source H. (4 marks) (c) ‘As a factor in determining Europe’s international relations in the 1920s, the Treaty of Versailles became less and less important.’ Do you agree? Explain your answer with reference to Sources G and H and using your own knowledge. (8 marks)</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p163"><div class="pagenum">Page 163</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Explain your answer with reference to Source G. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Main Message</strong></td>
+    <td></td>
+    <td>The main message of the cartoon is that the German payment of reparation could not satisfy the demands of Britain and France.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>The goose (Germany) looked very painful and could only make a very small egg which named ‘German offer’. However, the size of the egg was far smaller than the ‘model of Golden Egg Desired’ held by Britain and France. Moreover, the caption of cartoon is ‘unsatisfactory Golden egg’. It reflects that Germany failed to satisfy the demands of Britain and France, which made them unsatisfied. Therefore, German payment of reparation could not fulfill the demands of Britain and France.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) What was the attitude of Clemenceau towards the French government regarding its execution of the Treaty of Versailles? Explain your answer with reference to the language and arguments used in Source H. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>reference to the language and arguments used in Source H. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Attitude</strong></td>
+    <td></td>
+    <td>Clemenceau was critical, unsatisfied and negative towards the French government.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Language + Explain</strong></td>
+    <td></td>
+    <td>For language used, he used ‘incoherency’ to describe the government’s execution of the Treaty of Versailles. Therefore, he thinks that the government did not execute the original idea of the treaty. Moreover, he used ‘state of nullity’ to describe the consequence of the Treaty of Versailles. It shows that he criticized the French government of not executing the Treaty of Versailles completely.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Argument + Explain</strong></td>
+    <td></td>
+    <td>For argument, he mentions that ‘from 136 billion of gold marks we have got down to 22, or one-sixth of the agreed amount’ and ‘burden of defeat will be transferred from Germany to France by the good graces of the Treaty’s executors’. It shows that he thinks the French government did not try their best to execute the treaty, which made the war damage transfer to France. Therefore, he was unsatisfied.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p164"><div class="pagenum">Page 164</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with this statement. Firstly, in terms of post-war indemnity, Early stage (Early 1920s) from Source G, France and Britain were not satisfied that the post-war indemnity was not sufficient in 1921. However, the Germany goose looked very painful. Its ‘German offer’ egg was much smaller than the requirement of Britain and France. It reflects Germany failed to satisfy the requirement of Britain and France regarding to the post-war indemnity, which worsened their relationship in early 1920s. // Late stage (Mid – late 1920s) However, according to Source B, Clemenceau mentions that ‘our current policy of incoherency will reduce the Treaty of Versailles to a state of nullity’ and ‘burden of defeat will be transferred from Germany to France’. It reflects that French government did not fully execute the post-war indemnity of the Treaty of Versailles, which successfully improved their relation. Therefore, its importance became less important. Secondly, in terms of post-war economic development, from my own knowledge, Early stage (Early 1920s) The Treaty of Versailles was very harsh to Germany, which caused serious economic problems to Germany. For example, Germany lost 13% of her land, 12% of population, 10% of coal, 48% of iron and 15% of agricultural production. Ruhr was also occupied by France because Germany was not able to pay the indemnity in 1923. It greatly worsened relationship of Germany with other European countries in early 1920s. Late stage (Mid – late 1920s) However, the US introduced the Dawes Plan to help Germany for economic recovery in 1924. Until late 1920s, Germany’s economy was recovered, which improved Germany’s relationship with European countries after 1924. Therefore, the importance of the Treaty of Versailles became less and less important. Moreover, in terms of post-war diplomatic policies, from my own knowledge, Early stage (Early 1920s) the Germans was very unsatisfied because the Treaty of Versailles was unfair to Germany. For example, Germany had to bear all war guilt. It greatly worsened the Germany’s relationship with European countries in early 1920s. Late stage (Mid – late 1920s) However, Germany gradually improved relations with European countries. For example, the Locarno Pact was signed in 1925, Germany was allowed to join the LN in 1926 and the Kellogg–Briand Pact was signed in 1928. It reflects that their relations improved significantly since mid-1920s, and the importance of the Treaty of Versailles became less and less important in the 1920s.</strong></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>elationship with European countries in early 1920s.</th>
+    <th>Late stage (Mid – late 1920s)</th>
+  </tr>
+</table></div></div><div class="page" id="dbq_p165"><div class="pagenum">Page 165</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p165_837.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p166"><div class="pagenum">Page 166</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1</p></div><div class="figure"><img src="../images/dbq_p166_842.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p166_843.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p167"><div class="pagenum">Page 167</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p167_848.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p168"><div class="pagenum">Page 168</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p168_853.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p169"><div class="pagenum">Page 169</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p169_858.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p169_859.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p170"><div class="pagenum">Page 170</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: Question (c)</p></div><div class="figure"><img src="../images/dbq_p170_864.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_865.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p170_866.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p171"><div class="pagenum">Page 171</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #3</p></div><div class="figure"><img src="../images/dbq_p171_871.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p171_872.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p172"><div class="pagenum">Page 172</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p172_877.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p173"><div class="pagenum">Page 173</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p173_882.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p174"><div class="pagenum">Page 174</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p174_887.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p175"><div class="pagenum">Page 175</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p175_892.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p175_893.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p175_894.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_176"><h3>DSE 2021 Past Paper — Treaty of Versailles</h3></div><div class="page" id="dbq_p176"><div class="pagenum">Page 176</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2021</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">The First World War and its peace settlement Study Source E and F. SOURCE E The following is adapted from the US president Woodrow Wilson’s Fourteen Points Speech of 8 January, 1918. It will be our wish and purpose that the processes of peace shall be absolutely open and that they shall involve no secret understandings. The day of conquest and expansion is gone by; so is able the day of secret agreements entered into in the interest of particular governments and likely at some unexpected thoughts do not still stay in an age that is dead and gone, which makes it possible for every nation whose purposes are consistent with justice and the peace of the world to state the objects it has in view. What we demand in this war, therefore, is nothing unusual to ourselves. It is that the world be made safe to live in; and particularly that it be made safe for every peace-loving nation which, like our own, wishes to live its own life, determine its own institutions, be assured of justice and fair dealing by the other peoples of the world as against force and selfish aggression. All the people if the world are in effect partners in this interest, and for our own part we see very clearly that unless justice be done to others, it will not be done to us. The programme of the world’s peace, therefore, is our programme; and that programme, the only possible programme, as we see it, is the Fourteen Points. DSE 2021 Q.3</p></div></div><div class="page" id="dbq_p177"><div class="pagenum">Page 177</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a British cartoon published in 1919.</p></div><div class="figure"><img src="../images/dbq_p177_903.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p178"><div class="pagenum">Page 178</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">(a) With reference to Source E, identify and explain one guiding principle proposed by President Wilson for the peace settlement after the First World War.     (3 marks) (b) What, in your opinion, is the main message of the cartoon is Source F? Cite two clues from Source F to support your answer.                          (4 marks) (c) ‘The peacemakers aimed to seek revenge on Germany rather than international peace at the Paris Peace Conference.’ Do you agree with this statement? Explain your answer with reference to Sources E and F and using your own knowledge.  (8 marks)</p></div></div><div class="page" id="dbq_p179"><div class="pagenum">Page 179</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(3 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The guiding principle is respecting the right and territory of each nation. (尊重各民族的權利及領土)</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>Source E mentions that a peace-loving nation should ‘live its own life, determine its own institutions, be assured of justice and fair dealing by the other peoples of the world as against force and selfish aggression’. // It shows that Wilson proposed to let the nation to decide their own life and institutions and their chose and territory should be respected by other nations to avoid aggression or expansion. Therefore, the guiding principle is ‘respecting the right and territory of each nation’.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Another answer</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>The guiding principle is open and transparent diplomatic agreement.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + explain</strong></td>
+    <td>Source E mentions that ‘processes of peace shall be absolutely open and that they shall involve no secret understandings’. // It shows that Wilson proposed that all agreement and treaty signed of the countries should be transparent and open to other countries. They should not be secret and closed-door. Therefore, the guiding principle is open and transparent diplomatic agreement.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p180"><div class="pagenum">Page 180</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>two clues from Source F to support your answer. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The main message is to criticize the post-war arrangement of Allies of being too harsh and unfair to Germany.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. 1st clue + Explain</th>
+    <th>Firstly, it shows that the hand of ‘Allies’ prepared to push man (Germany) to the sea. The man looked very scared. // It reflects that Germany was concerned about the action but she was forced to accept. It shows that the main message of the cartoon is to criticize post-war arrangement of being too harsh and unfair to Germany.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. 2nd clue + Explain</strong></td>
+    <td>Secondly, the caption of the cartoon is ‘the finishing touch’. It means that the touch of the hand (Allies) would push Germany into the sea, which became ‘The finishing touch’. The man (Germany) did not wear a life jacket and was scared. // It shows that the action of the Allies would made Germany very dangerous and dead. Therefore, the main message is to criticize the post-war arrangement of being too harsh and unfair to Germany.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p181"><div class="pagenum">Page 181</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I don’t agree because they aimed to seek revenge on Germany and international peace at the same time. Subject A I will discuss why the peacemakers aimed to seek revenge on Germany first. Source F shows that the hand of ‘Allies’ prepared to push man (Germany) to the sea, which become ‘The finishing touch’. The man looked very scared. It reflects that Germany was concerned about the action but forced to accept. It shows that the post-war arrangement was too harsh and unfair to Germany. Therefore, it aimed to seek revenge on Germany. From own knowledge, Clemenceau proposed to punish Germany harshly. Therefore, the Treaty of Versailles was very harsh to Germany and caused serious economic problem. For example, Germany lost 13% of her land, 12% of population, 10% of coal, 48% of iron and 15% of agricultural production and bear enormous reparation (£6,600 million). It greatly destructed Germany’s economy and power. It shows that they aimed to seek revenge on Germany. From own knowledge, the Treaty of Versailles was unfair to Germany. For example, Germany was only allowed to remain 100,000 soldiers and submarines and aeroplanes were forbidden. It greatly weakened the military power of Germany. Moreover, Germany had to bear all war guilt. It was very unfair to Germany. Therefore, it shows that the treaty aimed to seek revenge on Germany. Subject B After that, I would discuss why the peacemakers also aimed to seek international peace. Source E mentions that Fourteen Points all nations could ‘be assured of justice and fair dealing by the other peoples of the world as against force and selfish aggression’. It shows that Wilson hoped that the sovereignty of all nations could be respected to protect them from aggression of other countries. Therefore, the peacemakers aimed to seek international peace. From my own knowledge, the League of Nations was established in 1920. The members cooperated to solve international conflicts and maintain world peace. For example, the LN the conflict between Poland and Germany in Upper Silesia (上西里西亞) in 1920. Therefore, they aimed to maintain peace. From my own knowledge, principle of containment (圍堵原則) was adopted to maintain peace. For example, Rhineland (萊茵河區) was demilitarized and occupied by Allied troops for 15 years to establish a buffer zone between Germany and France. Moreover, the Treaty of Versailles weakened Germany’s power to avoid Germany’s aggression after 1919. Therefore, they also aimed to seek international peace.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p182"><div class="pagenum">Page 182</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Marking Scheme:</p></div><div class="figure"><img src="../images/dbq_p182_924.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p183"><div class="pagenum">Page 183</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p183_929.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p184"><div class="pagenum">Page 184</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 15/15</p></div><div class="figure"><img src="../images/dbq_p184_934.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p184_935.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p184_936.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p185"><div class="pagenum">Page 185</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p185_941.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p186"><div class="pagenum">Page 186</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p186_946.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p187"><div class="pagenum">Page 187</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p187_951.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p188"><div class="pagenum">Page 188</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 14/15</p></div><div class="figure"><img src="../images/dbq_p188_956.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p188_957.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p189"><div class="pagenum">Page 189</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p189_962.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p190"><div class="pagenum">Page 190</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p190_967.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p191"><div class="pagenum">Page 191</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p191_972.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p192"><div class="pagenum">Page 192</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #3: 15/15</p></div><div class="figure"><img src="../images/dbq_p192_977.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p192_978.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p193"><div class="pagenum">Page 193</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p193_983.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p194"><div class="pagenum">Page 194</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p194_988.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_195"><h3>DSE 2023 Past Paper — International situation in the 1920s</h3></div><div class="page" id="dbq_p195"><div class="pagenum">Page 195</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2023</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">The international situation in the early 20th century Study Sources E and F. SOURCE E The following cartoon is adapted from a publication of the League of Nations in 1923. DSE 2023 Q.3</p></div><div class="figure"><img src="../images/dbq_p195_993.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p196"><div class="pagenum">Page 196</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a speech in 1926 by Fridtjof Nansen (the winner of the 1922 Nobel Peace Prize). The purpose of the speech was to praise the contributions of four winners of the Nobel Peace Prize, including Briand (The French Foreign Minister) and Stresemann (The German Foreign Minister). The great milestone bears the name of Locarno. The initiative on this occasion came from Germany, from Chancellor Luther and Foreign Minister Stresemann. During the negotiations which preceded the Geneva Protocol, the French (and especially Briand, its warm advocate) strongly urged the necessity of guarantees to provide security against aggression and war. In a note dated 9 February 1925, Germany outlined the security guarantees. It suggested a possible form for a security treaty which could prepare the ground for a world convention of all states similar to that arranged for the Gevena Protocol by the League of Nations for the peaceful settlement of international disagreements. Following extensive negotiations, a meeting took place in Locarno from 5 October to 16 October of 1925. France was represented by Briand, Germany by Luther and Stresemann, Britain by Chamberlain, Italy by Mussolini, with representatives of Belgium, Poland and Czechoslovakia also attending. A treaty clarifying the question of the Rhineland was concluded between Germany, Belgium, France, Britain and Italy, and four arbitration agreements were made between Germany on the one side and Belgium, France, Poland, and Czechoslovakia on the other. (a) What was the attitude of the US towards the establishment of the League of Nasions? Cite one clue from Source E to explain your answer.           (3 marks) (b) According to Source F, identify two points of importance of the Locarno Treaty in contributing to world peace and explain your answer.                  (4 marks) (c) ‘The 1920s was a period of stability.’ To what extent do you agree with this statement? Explain your answer with reference to Sources E and F, and using your own knowledge.                                                (8 marks)</p></div></div><div class="page" id="dbq_p197"><div class="pagenum">Page 197</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Nasions? Cite one clue from Source E to explain your answer. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The US was ignored, indifferent and negative towards the establishment of the League of Nasions.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>In the source, the man representing the US were blind and walked along the ‘old road’. The cartoon also says that ‘he cannot see it’. // It shows that the US ignored the League of Nations and decided to solve the crisis by old method. The US was not intended to cooperate with the LN. Therefore, the US was ignored, indifferent and negative towards the establishment of the LN.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source F, identify two points of importance of the Locarno Treaty in contributing to world peace and explain your answer. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Treaty in contributing to world peace and explain your answer. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer 1 + clue + Explain</strong></td>
+    <td></td>
+    <td>The first importance is ensuring the European territory and preventing aggression. The source mentions ‘Germany outlined the security guarantees’ and ‘a treaty clarifying the question of the Rhineland was concluded’. // It shows that the powers ensured the post-war arrangement of European territory such as Rhineland and provided guarantee on security. Therefore, it could ensure the European territory and preventing aggression.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Answer 2 + clue + Explain</strong></td>
+    <td></td>
+    <td>The second importance is ensuring peaceful ways to solve the conflicts. The source mentions it would arrange ‘peaceful settlement of international disagreements’ and ‘four arbitration agreements were made’. // It shows that the powers promised to solve the crisis by arbitration and peaceful way rather than war. It could promote peace.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p198"><div class="pagenum">Page 198</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To large extent I agree. Subject A: Stable I would discuss the stability of 1920s first. From Source E, the cartoon described the League of Nations as a sun to shine the world. It reflects that the LN was effective to maintain peace in 1923. Therefore, the European situation was stable. From source F, European countries signed the Locarno Pact in 1925 to promote the stability and peace. It mentions ‘treaty clarifying the question of the Rhineland was concluded’ and ‘four arbitration agreements were made’. // It shows that Europe ensured the post-war European territory and promoted peaceful ways to solve conflicts in 1925. It could prevent aggression and improved the relations among European countries to promote stability. From my own knowledge, the countries promoted disarmament and international cooperation in 1920s. It could improve the relations of the countries and maintain stability. For example, the powers signed the Five Powers Pact, which fix the ratio of capital ships at 5:5:3:1.75:1.75 for US, Britain, Japan, France and Italy in 1922. Moreover, the countries signed the Kellogg-Briand Peace Pact in 1928 to promote solving international conflicts in peaceful means rather than war. It could maintain stability. Subject B: NOT stable After that, I would discuss the instability of 1920s. From source E, the US was not willing to cooperate with the LN, which harmed the stability. The man representing the US were blind and walked along the ‘old road’. The cartoon also says that ‘he cannot see it’. // It shows that the US ignored the League of Nations and decided to solve the crisis by old method. The US was not intended to cooperate with the LN. Therefore, it weakened the effectiveness of the LN and harmed the stability. From my own knowledge, the crisis broke out in 1920s harmed the peace and stability. For example, Italy bombarded the Greek island of Corfu in 1923, which intensified the tension between Italy and Greece. Moreover, France occupied Ruhr Valley in 1923 because Germany failed to pay the reparation. It caused the Ruhr crisis. It shows that these crises threatened the stability.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p199"><div class="pagenum">Page 199</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">In comparison, the stability is more than instability in the 1920s. Although there were crises in 1920s, they were solved peacefully and did not turn to be a large-scale war. Moreover, the disarmament and cooperation of the international community in 1920s could maintain stability and solve the conflicts by peaceful ways. Therefore, To large extent I agree. Marking:</p></div><div class="figure"><img src="../images/dbq_p199_1010.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p200"><div class="pagenum">Page 200</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 14/15</p></div><div class="figure"><img src="../images/dbq_p200_1015.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p200_1016.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p201"><div class="pagenum">Page 201</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p201_1021.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p202"><div class="pagenum">Page 202</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p202_1026.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p203"><div class="pagenum">Page 203</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p203_1031.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p204"><div class="pagenum">Page 204</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p204_1036.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p205"><div class="pagenum">Page 205</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p205_1041.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p206"><div class="pagenum">Page 206</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: 14/15</p></div><div class="figure"><img src="../images/dbq_p206_1046.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p206_1047.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p207"><div class="pagenum">Page 207</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p207_1052.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p208"><div class="pagenum">Page 208</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p208_1057.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p209"><div class="pagenum">Page 209</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p209_1062.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p210"><div class="pagenum">Page 210</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p210_1067.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p211"><div class="pagenum">Page 211</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p211_1072.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p211_1073.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p212"><div class="pagenum">Page 212</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p212_1078.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p212_1079.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p212_1080.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p213"><div class="pagenum">Page 213</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p213_1085.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p213_1086.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p213_1087.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p214"><div class="pagenum">Page 214</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p214_1092.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p214_1093.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_215"><h3>DSE 2024 Past Paper — Totalitarian military expansion</h3></div><div class="page" id="dbq_p215"><div class="pagenum">Page 215</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2024</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Europe in the 1930s Study Sources E and F. SOURCE E The following is adapted from a British cartoon published in the mid-1930s. The League of Nations was considering the imposition of an oil embargo in response to Italy’s invasion of Abyssinia. The War Salad Mussolini, ‘Is the oil going to hold out?’ DSE 2024 Q.3 Oil Oil Oil</p></div><div class="figure"><img src="../images/dbq_p215_1098.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p216"><div class="pagenum">Page 216</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following is adapted from a history book about the situation in Europe in the latter half of the 1930s. By the end of 1937, apart from the continuing civil war in Spain, a temporary equilibrium had been reached in Europe. Italy and Germany had made their conquests in Abyssinia and the Rhineland. Both needed a little time to digest these acquisitions. France and Britain were not forced to take the threat to their security seriously. Although a little late, they began large programmes of rearmament. In the election in Britain at the end of 1935, the Conservative Party proposed a defence programme that would increase the Royal Air Force to the same level as the newly created German Air Force. … From this time, rivalry in air power between Britain and Germany was almost as important as rivalry in naval power had been for them before 1914. (a) Did the cartoonist of Source E think that Mussolini would continue his military expansion? Cite one clue from Source E to explain your answer.          (3 marks) (b) Was the author of Source F pessimistic about the situation in Europe in the latter half of the 1930s? Cite two relevant clues from Source F to explain your answer. (4 marks) (c) To what extent were the relations among major European countries in the 1930s affected by the military expansion of the totalitarian states? Explain your answer with reference to Sources E and F, and using your own knowledge.            (8 marks)</p></div></div><div class="page" id="dbq_p217"><div class="pagenum">Page 217</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(3 marks</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>He would continue.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>The cartoon mentions that the League of Nations was considering the imposition of an oil embargo in response to Italy’s invasion of Abyssinia. However, Mussolini did not stop pouring ‘oil’ into the ‘war salad’. It reflects that he was not intended to stop aggression. // Besides, he asked, ‘Is the oil going to hold out?’ and there were many buckets of oil behind him. It shows that the embargo would not be effective to stop his aggression. Therefore, he would continue.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Was the author of Source F pessimistic about the situation in Europe in the latter half of the 1930s? Cite two relevant clues from Source F to explain your answer. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>answer. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>He was pessimistic.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue 1 + Explain</strong></td>
+    <td></td>
+    <td>Firstly, it mentions ‘Italy and Germany had made their conquests in Abyssinia and the Rhineland. Both needed a little time to digest these acquisitions.’ It shows that Italy and Germany only stopped expansion for a short period and their aggression was not satisfied. Therefore, he was pessimistic.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Clue 2 + Explain</strong></td>
+    <td></td>
+    <td>Secondly, it mentions ‘France and Britain were not forced to take the threat to their security seriously’ and ‘they began large programmes of rearmament’. It shows that France and Britain determined to expand military power to counter totalitarian aggression, which accelerated European arms race. Therefore, he was pessimistic.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p218"><div class="pagenum">Page 218</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent I agree. Impact of Factor A: Military expansion of the totalitarian states Firstly, I would discuss how military expansion of the totalitarian states affected the relations among major European countries. Source E shows that the League of Nations was considering the imposition of an oil embargo in response to Italy’s invasion of Abyssinia. However, Mussolini did not stop pouring ‘oil’ into the ‘war salad’. It reflects that he was not intended to stop aggression. // Besides, he asked, ‘Is the oil going to hold out?’ and there were many buckets of oil behind him. It shows that the embargo would not be effective to stop his aggression. Therefore, aggression of Italy harmed her relations with Britain and France. Source F mentions that Britain ‘would increase the Royal Air Force to the same level as the newly created German Air Force’. It shows that German military expansion threatened security of Britain and France. It made them increase military budget to counter this military threat, which intensified arms race and worsened relations among them. From my own knowledge, German foreign expansion threatened security of Western Europe. For example, Germany annexed Austria and Sudetenland in 1938 respectively and invaded Czechoslovakia and Poland in 1939. It made Britain and France declare war on Germany, which significantly harmed their relations. Impact of other factors and comparison Other factors also affected relations of European countries. From my own knowledge, adoption of appeasement policy worsened relations among Britain, France and the USSR. The USSR thinks that appeasement policy aimed to direct German expansion to Eastern Europe to protect Western Europe, which threatened security of the USSR. Therefore, it caused the signing of Nazi-Soviet Non-aggression Pact in 1939. In comparison, appeasement policy is more important. In terms of causal relations, appeasement policy failed to deter aggressors and even emboldened their aggression. It caused more totalitarian military expansion. Therefore, it is more important.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p219"><div class="pagenum">Page 219</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">From my own knowledge, Europe suffered from economic crisis after the Great Depression. It caused the rise of Nazism. Nazi Foreign expansion such as annexation of Austria and Sudetenland in 1938 worsened relations of Germany and other Western European countries. In comparison, the Great Depression is more important. In terms of causal relations, the Great Depression directly caused the rise of Nazism and Nazi aggression. Besides, it destructed economic development of Italy and caused the military and colonial expansion of Italy such as invasion of Abyssinia in 1935. Therefore, it is more important. Marking:</p></div><div class="figure"><img src="../images/dbq_p219_1115.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p220"><div class="pagenum">Page 220</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: M: 15/15 / C1: 15/15 / C2:15/15</p></div><div class="figure"><img src="../images/dbq_p220_1120.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p220_1121.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p221"><div class="pagenum">Page 221</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p221_1126.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p222"><div class="pagenum">Page 222</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p222_1131.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p223"><div class="pagenum">Page 223</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p223_1136.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p224"><div class="pagenum">Page 224</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p224_1141.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p225"><div class="pagenum">Page 225</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p225_1146.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p226"><div class="pagenum">Page 226</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p226_1151.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p227"><div class="pagenum">Page 227</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2: M: 13/15</p></div><div class="figure"><img src="../images/dbq_p227_1156.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p227_1157.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p228"><div class="pagenum">Page 228</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p228_1162.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p229"><div class="pagenum">Page 229</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p229_1167.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p229_1168.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_230"><h3>DSE 2025 Past Paper — Solved problems of the PPC</h3></div><div class="page" id="dbq_p230"><div class="pagenum">Page 230</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2025</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Paris Peace Conference and Europe in the 1910s and the 1920s Study Sources E and F. SOURCE E The following two maps of Europe in the early 20th century are adapted from different teaching resources. Map (1) shows Europe before the First World War (1914). Map (2) shows Europe after the First World War (1919). DSE 2025 Q.3</p></div><div class="figure"><img src="../images/dbq_p230_1173.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p230_1174.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p231"><div class="pagenum">Page 231</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>5</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">SOURCE F The following cartoon was published in 1919 about the Paris Peace Settlement. Wounded rat at the hands of vengeful cats</p>
+<ul class="content-list"><li>Marshal Ferdinand Foch was the commander of the French and Allien armies as the</li></ul>
+<p class="prose">peace conference got underway. (a) (i) According to Source E, identify one major territorial change in Europe between 1914 and 1919.                                                 (1 mark) (a) (ii) With reference to the historical facts in the period 1914-19, explain one reason for the territorial change you identified in (a)(i).                       (3 marks) (b) According to Source F, what was the cartoonist’s view towards the Paris Peace Conference in 1919? Cite one clue from Source F to explain your answer.  (3 marks) (c) ‘The Paris Peace Conference solved the problems leading to the First World War.’ To what extent do you agree with this statement? Explain your answer with reference to Sources E and F, and relevant historical facts in the period 1914-29.     (8 marks)</p></div><div class="figure"><img src="../images/dbq_p231_1179.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p232"><div class="pagenum">Page 232</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>4</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>reason for the territorial change you identified in (a)(i). (3 marks)</th>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>The change is due to self-determination proposed by US president Wilson in the Fourteen points. The principle of self-determination advocates that different nations in Europe should establish their own states. As a result, Austria-Hungary was divided into four countries: Austria, Hungary, Czechoslovakia, and Yugoslavia, allowing Austrians, Hungarians, Czechs, Slovaks, and Yugoslavs to create their own nations.</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source F, what was the cartoonist’s view towards the Paris Peace Conference in 1919? Cite one clue from Source F to explain your answer. (3 marks)</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>(3 marks)</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. View</strong></td>
+    <td></td>
+    <td>The Paris Peace conference dominated by France aimed to punish harshly and seek revenge on Germany.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Clue + Explain</strong></td>
+    <td></td>
+    <td>The cats ‘Foch’ and ‘Paris Peace Conference’ angrily stared at the “Germany’ rat. The caption of the cartoon is ‘Wounded rat at the hands of vengeful cats’. // It shows that the Paris Peace conference dominated by France aimed to punish harshly and seek revenge on Germany which could not resist.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p233"><div class="pagenum">Page 233</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>1914-29. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent. Subject A: Solved problems Firstly, I would explain how the PPC solved the problems leading to WWI. From Source F, the PPC solved the pre-war racial problems. Map 1 shows that some nations did not enjoy self-determination, and the ethnic conflicts and contradictions before the war led to the outbreak of WWI. // Map 2 shows that self-determination advocates that different nations in Europe should establish their own states. As a result, Austria-Hungary was divided into four countries: Austria, Hungary, Czechoslovakia, and Yugoslavia, allowing Austrians, Hungarians, Czechs, Slovaks, and Yugoslavs to create their own nations. From Source F, the PPC solved the German aggression. German strong military power and ambitions before WWI contributed to its outbreak, and this issue was addressed at the PPC. // The cats ‘Foch’ and ‘Paris Peace Conference’ angrily stared at the “Germany’ rat. The caption of the cartoon is ‘Wounded rat at the hands of vengeful cats’. // It shows that the Paris Peace conference dominated by France aimed to punish Germany harshly. It could prevent German aggression and solve the problem leading to WWI. From my own knowledge, the PPC established the LN to resolve international conflicts and address the issues that led to WWI. Before the war, there was a lack of an international organization to maintain peace, and conflicts between nations often escalated into large-scale wars, such as the Sarajevo incident leading to WWI. // The establishment of the LN at the PPC helped resolve international conflicts and prevent wars, as evidenced by its successful mediation in the 1920 dispute between Finland and Sweden over the Aland Islands. From my own knowledge, the PPC also addressed the issues of secret treaties and the alliance system before the war. The alliance system before WWI intensified suspicions between nations and divided Europe into two major hostile camps, laying the groundwork for the outbreak of the war. // The Fourteen Points advocated that all charters or treaties must be made public, which helped resolve the issue of countries forming secret alliances after the PPC.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p234"><div class="pagenum">Page 234</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">Subject B: NOT solved problems Secondly, I would explain the issues that were not solved by the PPC. From my own knowledge, the hatred between France and Germany, which led to the outbreak of WWI, was not resolved by the PPC. After its defeat in the Franco-Prussian War, France had always sought revenge against Germany, ultimately forming the Triple Entente to balance Germany&#x27;s power, laying the groundwork for WWI.   //   However, the Treaty of Versailles was extremely harsh on Germany, causing it to face severe economic problems after the war. In 1923, France and Belgium occupied the Ruhr region of Germany due to Germany’s failure to make reparations payments, further deteriorating Franco-German relations. Thus, the PPC did not resolve this issue. Comparison In comparison, the solved problems were more than unsolved. Although Franco-German relations remained poor after the war, most of the issues that led to the outbreak of WWI were addressed at the PPC. Europe remained in a period of peace from 1919 to 1929, and Germany did not violate the treaty or seek revenge against the victorious nations. Therefore, the PPC resolved the problems to a large extent.</p></div></div><div class="page" id="dbq_p235"><div class="pagenum">Page 235</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #1: 14/15</p></div><div class="figure"><img src="../images/dbq_p235_1196.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p235_1197.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p236"><div class="pagenum">Page 236</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p236_1202.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p237"><div class="pagenum">Page 237</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p237_1207.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p238"><div class="pagenum">Page 238</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p238_1212.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p238_1213.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p239"><div class="pagenum">Page 239</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">5** Sample #2 (c): 7/8 立場: 小程度 Small extent</p></div><div class="figure"><img src="../images/dbq_p239_1218.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p239_1219.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p240"><div class="pagenum">Page 240</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p240_1224.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p241"><div class="pagenum">Page 241</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p241_1229.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p242"><div class="pagenum">Page 242</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="figure"><img src="../images/dbq_p242_1234.png" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 2 Second World War · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vol 7 · Japan — Supplementary: DBQ Bank</title>
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"Noto Sans CJK SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+       background:#f5f6f8; color:#1a1a2e; line-height:1.75; }
+header { background:linear-gradient(135deg,#1a1a2e,#16213e); color:#e8e8e8;
+         padding:24px 32px; border-bottom:4px solid #e94560; }
+header h1 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+header .subtitle { font-size:13px; color:#a0a0b8; margin-top:6px; }
+.layout { display:flex; align-items:flex-start; min-height:100vh; }
+nav { width:300px; min-width:300px; max-height:calc(100vh - 80px); position:sticky;
+      top:0; overflow-y:auto; background:#fff; border-right:2px solid #e2e6ec; padding:20px 16px; }
+nav h4 { font-size:11px; text-transform:uppercase; letter-spacing:1.5px; color:#e94560;
+         margin:0 0 12px; padding-bottom:8px; border-bottom:2px solid #e94560; }
+.toc { list-style:none; padding:0; margin:0; font-size:13px; }
+.toc ul { list-style:none; padding-left:14px; margin:2px 0; border-left:2px solid #eee; }
+.toc li { margin:5px 0; }
+.toc a { color:#1a1a2e; text-decoration:none; display:block; padding:3px 6px; border-radius:4px;
+          transition:background .15s; }
+.toc a:hover { background:#fff0f3; color:#e94560; }
+main { flex:1; padding:24px 36px 80px; max-width:1000px; }
+.sec { background:#fff; border:1px solid #dde1e7; border-radius:12px;
+       padding:22px 26px; margin-bottom:24px;
+       box-shadow:0 1px 3px rgba(0,0,0,.04); }
+.bigtopic { color:#1a1a2e; font-size:18px; font-weight:700;
+            border-bottom:3px solid #e94560; padding-bottom:8px; margin-bottom:16px; }
+.subtopic { background:linear-gradient(90deg,#fef0f3,#fff); border-left:5px solid #e94560;
+            padding:10px 16px; margin:18px 0 12px; border-radius:0 6px 6px 0; }
+.subtopic h3 { margin:0; font-size:15px; color:#c41e3a; font-weight:600; }
+.page { border-top:1px dashed #ddd; padding:14px 0 6px; margin-top:6px; }
+.pagenum { font-size:10px; color:#aaa; letter-spacing:.8px; text-transform:uppercase;
+           margin-bottom:4px; }
+.ptext p.prose { margin:8px 0; white-space:pre-wrap; font-size:14.5px; line-height:1.8; }
+.ptext .datatable { margin:14px 0; }
+.sec-header { font-size:15px; font-weight:700; color:#1a1a2e;
+               margin:18px 0 10px; padding-bottom:6px; border-bottom:2px solid #eee; }
+.sub-header { font-size:13.5px; font-weight:600; color:#333; margin:12px 0 8px; }
+.dbqtext { background:#fffbf0; border:1px solid #f0d890; border-radius:8px;
+           padding:12px 16px; margin:8px 0; }
+.figure { margin:18px 0; text-align:center; position:relative; }
+.figure img.zoomable { max-width:100%; cursor:zoom-in; border:1px solid #dde1e7;
+              border-radius:8px; background:#fafafa;
+              box-shadow:0 2px 8px rgba(0,0,0,.06); transition:transform .2s; }
+.figure img.zoomable:hover { box-shadow:0 4px 16px rgba(0,0,0,.12); }
+.lightbox-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,.88); z-index:9999; overflow:hidden; cursor:grab; }
+.lightbox-overlay.active { display:block; }
+.lightbox-overlay img { position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%); border-radius:8px;
+    box-shadow:0 0 40px rgba(0,0,0,.5); transform-origin:center center; }
+.lightbox-overlay .lb-close { position:fixed; top:16px; right:24px; color:#fff;
+    font-size:32px; line-height:1; cursor:pointer; z-index:10001; opacity:.85; }
+.lightbox-overlay .lb-close:hover { opacity:1; }
+.lightbox-overlay .lb-hint { position:fixed; bottom:16px; left:50%; transform:translateX(-50%);
+    color:#fff; background:rgba(0,0,0,.55); padding:7px 16px; border-radius:20px;
+    font-size:13px; pointer-events:none; white-space:nowrap; }
+.datatable { width:100%; border-collapse:collapse; margin:14px 0; font-size:13.5px;
+             border:2px solid #1a1a2e; border-radius:10px; overflow:hidden;
+             box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.datatable th { background:linear-gradient(135deg,#0d1b2a,#1b263b); color:#fff;
+               padding:14px 16px; text-align:left; font-weight:700; font-size:13px;
+               letter-spacing:.5px; text-transform:uppercase; border-bottom:3px solid #e94560; }
+.datatable th:first-child { border-left:3px solid #e94560; }
+.datatable td { padding:10px 14px; border-bottom:1px solid #e0e0e0; vertical-align:top; line-height:1.8; }
+.datatable tr:nth-child(even) td { background:#f8f9fb; }
+.datatable tr:hover td { background:#fff4ed; }
+.datatable td.rowlabel { background:#fef3f4; font-size:13px; min-width:180px;
+                       border-left:3px solid #e94560; }
+.datatable td.rowlabel strong { color:#c41e3a; }
+.table-sub { display:block; padding-left:14px; color:#444; font-size:12.8px;
+             position:relative; line-height:1.7; }
+.table-sub::before { content:"—"; position:absolute; left:2px; color:#1565c0; }
+.qlist { margin:14px 0; display:flex; flex-direction:column; gap:10px; }
+.qcard { background:#fff; border:1px solid #dde1e7; border-radius:10px;
+         padding:14px 18px; box-shadow:0 1px 4px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+.qcard:hover { transform:translateY(-2px); box-shadow:0 4px 12px rgba(233,69,96,.12); }
+.qcard-header { display:flex; align-items:center; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+.qcard-type { background:linear-gradient(135deg,#e94560,#c41e3a); color:#fff;
+               padding:3px 10px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.qcard-year { background:#1a1a2e; color:#ffd54f; padding:3px 10px; border-radius:12px; font-size:12px; font-weight:700; }
+.qcard-qnum { color:#e94560; font-size:15px; font-weight:700; }
+.qcard-topic { font-size:12px; color:#666; margin-bottom:6px; padding-left:4px; border-left:3px solid #e94560; }
+.qcard-text { font-size:14px; color:#333; line-height:1.7; padding:10px 14px; background:#f8f9fa; border-radius:8px; border-left:4px solid #e94560; }
+.qcard-dbq .qcard-type { background:linear-gradient(135deg,#1565c0,#0d47a1); }
+.qcard-essay .qcard-type { background:linear-gradient(135deg,#2e7d32,#1b5e20); }
+.dse-past-section { margin:20px 0 14px; padding:18px; border:2px dashed #90caf9; border-radius:12px; background:#e3f2fd; }
+.dse-past-title { font-size:16px; color:#1565c0; margin-bottom:10px; font-weight:700; }
+.dse-past-placeholder { background:#fff; border-radius:8px; padding:14px 18px; }
+.dse-past-note { font-size:13px; color:#1565c0; font-weight:600; margin-bottom:8px; }
+.dse-past-placeholder ul { margin:6px 0 10px 20px; padding:0; }
+.dse-past-placeholder li { font-size:13px; color:#444; margin:4px 0; line-height:1.6; }
+.dse-past-coming { font-size:12px; color:#888; font-style:italic; margin-top:8px; padding:6px 10px; background:#fff8e1; border-radius:6px; }
+.dbqmeta { display:flex; gap:16px; flex-wrap:wrap; background:linear-gradient(90deg,#fff8e1,#fffde7);
+           border:1px solid #ffd54f; border-radius:8px; padding:8px 14px; font-size:13px; margin:6px 0 10px; }
+.dbqmeta span { font-weight:500; color:#333; }
+.dbqmeta b { color:#e65100; }
+.content-list { margin:10px 0 14px 0; padding-left:0; list-style:none; }
+.content-list > li { margin:6px 0; padding:8px 12px 8px 28px; position:relative; font-size:14.5px; line-height:1.7;
+                    background:#fafbfc; border-radius:6px; border-left:4px solid #e94560; }
+.content-list > li::before { content:"▸"; position:absolute; left:10px; top:8px; color:#e94560; font-weight:bold; font-size:14px; }
+.content-list .sub-list { margin:4px 0 4px 0; padding-left:0; list-style:none; }
+.content-list .sub-list li { margin:3px 0; padding:5px 10px 5px 22px; position:relative; font-size:14px;
+                      background:#fff; border-radius:4px; border-left:3px solid #1565c0; }
+.content-list .sub-list li::before { content:"◦"; position:absolute; left:7px; top:5px; color:#1565c0; font-size:12px; }
+.content-list li.sub-item { font-size:14px; color:#444; background:#f0f7ff; border-left:3px solid #1565c0; }
+.content-list li.num-item::before { content:counter(list-item) "."; counter-increment:list-item; color:#e94560; font-weight:700; }
+.backlink { display:inline-block; margin-bottom:16px; font-size:13px; }
+.backlink a { color:#e94560; text-decoration:none; font-weight:600; }
+.backlink a:hover { text-decoration:underline; }
+footer { text-align:center; color:#999; font-size:12px; padding:30px; }
+</style>
+</head><body>
+<header>
+  <h1>Vol 7 · Japan — Supplementary: DBQ Bank</h1>
+  <p class="subtitle">Data-based Questions · Past Papers · Suggested Answers · Source: Johnnyma History</p>
+</header>
+<div class="layout">
+  <nav><div class="backlink"><a href="../index.html">← Back to Main Notes</a></div><h4>DBQ Bank</h4><ul class="toc"><li><a href="#sec_dbq_115">DBQ Bank — Japan</a><ul><li><a href="#sub_dbq_115">DBQ Bank (intro)</a></li><li><a href="#sub_dbq_126">HKDSE 2012 Q.1</a></li><li><a href="#sub_dbq_132">HKDSE 2013 Q.2</a></li><li><a href="#sub_dbq_140">HKDSE 2015 Q.3</a></li><li><a href="#sub_dbq_150">DSE 2019 Q.2</a></li><li><a href="#sub_dbq_170">DSE 2022 Q.1</a></li><li><a href="#sub_dbq_183">DSE 2023 Q.2</a></li></ul></li></ul></nav>
+  <main><section class="sec" id="sec_dbq_115"><h2 class="bigtopic">DBQ Bank — Japan</h2><div class="subtopic" id="sub_dbq_115"><h3>DBQ Bank (intro)</h3></div><div class="page" id="dbq_p115"><div class="pagenum">Page 115</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2012</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>DBQ Practice Japanese post-war economic miracle</th>
+    <th>P. 116</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2012 Rise of militarism</strong></td>
+    <td>P. 126</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2013 Japanese post-war economic miracle</strong></td>
+    <td>P. 132</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2015 Japanese post-war economic miracle</strong></td>
+    <td>P. 140</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2019 Japanese post-war economic miracle</strong></td>
+    <td>P. 150</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2022 Japanese development in early 20th century</strong></td>
+    <td>P. 170</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>HKDSE 2023 Japanese post-war economic development (Mid-1960s to 1990s)</strong></td>
+    <td>P. 183</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p116"><div class="pagenum">Page 116</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Year</th>
+    <th></th>
+    <th>* GNP (in billion US dollars)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1955</strong></td>
+    <td></td>
+    <td>24</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1960</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1960</td>
+    <td>43</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1965</td>
+    <td>88</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1970</td>
+    <td>203</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1975</td>
+    <td>484</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p117"><div class="pagenum">Page 117</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE B The following passage was adapted from an article published in Time magazine in 1955. It is now ten years since the Allies drove the Japanese back to the cage of their meagre* islands and forbade them ever to bear arms again. It is three years since the West ruefully reversed course, gave the Japanese their independence, and bade them rearm and join in the defence against Communism. The Japan of ten years later is imprinted with the indelible mark of the U.S. occupation…Land reform has broken down the prewar imbalance under which only 30% of the farmers owned the land they farmed: by last year, only about 1,200,000 acres were tenant-farmed versus 6,000,000 in 1945. The purging of imperialistic textbooks and the broadening of public education have improved a system which even before the war achieved a literacy of 97%. Women have the vote and use it. … ‘If, under economic pressures, Japan should feel forced to accept political arrangements with the Communist mainland,’ said the U.S. Secretary of State Foster Dulles in Bangkok last fortnight, ‘that would surely have a grave effect upon the entire free world position in Asia……If there should be combined at any time under international Communism the power of Soviet Russia in Asia, of Communist China, and the industrial capability of Japan - if all three were a united force, then, I think, we must recognise that our position would be extremely precarious**.’ *meagre: lacking desirable qualities **precarious: giving rise to an uncertain and doubtful outcome (a) Using clues from Source A, describe Japan’s economic development in the period 1955-75.                                                      (3 marks) (b) With reference to Source B, identify two changes of the Allied power’s policy towards Japan in the decade after the Second World War.                (4 marks) (c) ‘The economic development in Japan in the period 1945-75 was primarily due to foreign factors.’ Do you agree? Explain your answer with reference to Sources A and</p>
+<h4 class="sec-header">B and using your own knowledge.                                  (8 marks)</h4></div></div><div class="page" id="dbq_p118"><div class="pagenum">Page 118</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>period 1955-75. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>According to source A, Japanese economy expanded continuously in the period 1955 - 75.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th></th>
+    <th>Source A indicates that the GNP of Japan in 1955 was 24 billion US dollars; it then increased to 88 billion US dollars in 1965 and 484 in 1975.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Explain</strong></td>
+    <td></td>
+    <td>From the above data, Japanese GNP expanded increasingly in the period 1955-75 with almost 20 times increase. Since GNP represented the increase of Japanese economic production, Japanese economy expanded with fast movement in this period.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) With reference to Source B, identify two changes of the Allied power’s policy towards Japan in the decade after the Second World War. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>towards Japan in the decade after the Second World War. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. First change + Clue + Explain</strong></td>
+    <td></td>
+    <td>The first change is from forbidding to allowing Japanese rearmament. Source B indicates that the Allies ‘forbade Japanese from bearing arms again before ten years’ and also mentioned that they ‘allowed Japanese rearm before three years’. It reflects that the policy changed from forbidding Japan’s rearmament from allowing.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. Second change + Clue + Explain</strong></td>
+    <td></td>
+    <td>The second change is from occupying to allowing Japanese independence. Source B mentioned the ‘Allies drove Japanese e back to the cage meager islands’ and used ‘US occupation’ to describe this period. It reflects that Japan was occupied by the US. Then Source B mentioned that the Allies granted Japanese independence, which marked the end of occupation. Therefore, the policy changes from occupying to allowing Japanese to be independent.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p119"><div class="pagenum">Page 119</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>A and B and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>agree with the statement. Importance of Factor A (Foreign factors) Firstly, I will explain the importance of foreign factors first. Source A mentions that Japanese GNP increased from USD 24 billion in 1955 to USD 88 illion in 1965 and USD 484 billion in 1975. It shows that Japan realized rapid economic rowth in 1955 to 1975. It was contributed by the domestic and foreign factors. Source B mentions that ‘by last year, only 1,200,000 acres were tenant-farmed versus 6,000,000 n 1945.’ It shows that the land reforms implemented by the US during the Occupation period istributed more land to Japanese peasants for agricultural production, which promoted the gricultural development after WWII. Moreover, the source mentions that ‘broadening of public ducation’. It shows that the US increased the Japanese education level to promote the conomic development. Therefore, it helped to realize the rapid economic growth. From my own knowledge, the Korean War broke out in 1950. Since Japan was located close to Korea, the US purchased war supplies and military equipment from Japan, which provided a olden opportunity for the expansion of Japanese factories. From 1951-53, war procurements mounted to 2 billion, which was equal to 60% of Japanese export. It also made the US trengthen Japan to counter the Communist expansion in Asia, which increased U.S. aid to apan. Other factors (internal factors) + Compare Apart from foreign factors, internal factors also affected Japanese economic development. From my own knowledge, successful policies of Japanese government promoted post-war conomic development. Firstly, the Ministry of International Trade and Industry (MITI) was stablished to formulate an export-oriented economic direction. Secondly, Japanese government et up many 5 year plans to unite the people and promote economic development such as the Five Year Plan of Economic Independence (1955) and the Income Doubling Plan (1960). n comparison, the successful policies were based on the successful foundation established n the Occupation period and economic aid by the US. For example, the economic reforms of he SCAP recovered the Japanese economy quicky from destruction of the WWII. Moreover, the apan-US security treaty reduced Japanese military spending and enabled Japan invest more esource to develop economy after 1952. Therefore, the foundation of the Occupation period</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p120"><div class="pagenum">Page 120</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) was more important. From my own knowledge, outstanding Japanese characters also contributed to the success of economic recovery. Japanese used to learn and absorb new knowledge and transform them to become their culture and skills. It made Japan become an Asian power in the Meiji modernization. After the WWII, the Japanese absorbed the Western industrial skills and improve their weaknesses. Many high-quality electric products were produced and exported to Europe and the US. In comparison, the foundation of the SCAP is more important. Japanese only played an assistant role. The impact is indirect. Outstanding Japanese characters had to be led by a successful policy to make the economic development successful. The successful economic recovery and rapid growth was mainly led by the policies adopted in the Occupation period. Therefore, it is more important</p></div></div><div class="page" id="dbq_p121"><div class="pagenum">Page 121</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Sample from HKEAA</p></div><div class="figure"><img src="../images/dbq_p121_1188.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p122"><div class="pagenum">Page 122</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p122_1198.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p123"><div class="pagenum">Page 123</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p123_1208.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p124"><div class="pagenum">Page 124</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p124_1218.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p125"><div class="pagenum">Page 125</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p125_1228.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p125_1229.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_126"><h3>HKDSE 2012 Q.1</h3></div><div class="page" id="dbq_p126"><div class="pagenum">Page 126</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2012</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Study Sources A and B. SOURCE A The following extract is adapted from a commentary written in 1924 by Yoshino Sakuzo, an influential Japanese political scientist. The commentary expressed his view on a coalition cabinet that was soon to be established. Doubtless the Japanese public’s greatest hope is that the forthcoming cabinet will be strong, regardless of whether it is formed by a single party or a coalition. But the word ‘strong’ can have two meanings. One is that the cabinet should govern by controlling a majority in the House of Representatives, without hostile opposition from the Hose of Peers and Privy Council, or from the military and genro. The other meaning is that it should bravely confront unreasonable opposition from these quarters. Which of these meanings do I base my hopes on for the forthcoming cabinet?... A cabinet that tries to please everybody by deferring actions is utterly useless. The cabinet I seek must be determined to fight and repel any enemies of its beliefs, irrespective of whether such enemies have the support of genro, the House of Peers or the military. That is the only way for a cabinet to be welcomed for the first time as the people’s true friend. HKDSE 2012 Q.1</p></div></div><div class="page" id="dbq_p127"><div class="pagenum">Page 127</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE B The following extract is adapted from a manifesto issued by the Cherry Blossom Society, a Japanese ultranationalist organization, in 1930 when it was founded. The party politicians have forgotten basic principles, lack the courage to carry out state policies, and completely neglect the spiritual values that are essential for the ascendancy of the Yamato people. They are wholly preoccupied with their selfish pursuit of political power and material wealth. They deceive both the Tenno and the people. Political corruption has become worse. Now the poisonous sword of the thoroughly degenerate party politicians is being pointed at the military. This was clearly demonstrated in the controversy over the London Naval Treaty. It is obvious that the party politicians’ sword, which was used against the navy, will soon be used to reduce the size of the army. Hence, as the mainstay of the army, we must arouse ourselves and wash out the bowels of these completely immoral politicians. (a) What, according to Yoshino Sakuzo, should a strong cabinet do? List two of his suggestions, and support your answer with relevant clues from Source A. (4 marks) (b) According to Source B, what was the attitude of the Cherry Blossom Society towards the party politicians of Japan? Explain your answer with reference to the language used in Source B.                                       (4 marks) (c) Who – party politicians or the military – were more responsible for the failure of party politics in Japan in 1930s? Explain your answer with reference to Sources A and B, and using your own knowledge.                                 (7 marks)</p></div></div><div class="page" id="dbq_p128"><div class="pagenum">Page 128</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>A. (4 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>First suggestion + explain</strong></td>
+    <td></td>
+    <td>Firstly, a strong cabinet should control the legislative power. Yoshino Sakuzo said that the cabinet should ‘govern by controlling a majority in the House of Representative’. The House of Representative was responsible for the legislative duties. Controlling the House of Representative means that the cabinet can control legislative power.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Second suggestion + explain</strong></td>
+    <td></td>
+    <td>Secondly, a strong cabinet should be independent from the opposition. // Yoshino Sakuzo said that the cabinet should ‘be determined to fight and repel any enemies of its beliefs.’ It reflects that the cabinet should not be influenced by the opposite ideas and bravely stand firm for their political stance.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source B, what was the attitude of the Cherry Blossom Society towards the party politicians of Japan? Explain your answer with reference to the language used in Source B. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>The Cherry Blossom Society had hateful, hostile and negative attitude towards the party politicians of Japan.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. First clue + explain</strong></td>
+    <td></td>
+    <td>Firstly, the Cherry Blossom Society described the cabinet by using words ‘selfish’, ‘degenerate’ and ‘immoral’. It reflects that it thinks that the cabinet was only selfish to pursue political power but ignored the whole interest of Japan. Moreover, it described the decision in London Naval Treaty as ‘poisonous sword’. It reflects that they were very hateful towards the result in the treaty.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p129"><div class="pagenum">Page 129</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>Sources A and B, and using your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I think party politicians should be more responsible for the failure of party politics in Japan in 1930s. Subject A: Party Politicians I would talk about the responsibility of party politicians first. Source A indicates that it is a commentary that expressed his view on a ‘coalition cabinet that was soon to be established’. It shows the power of party politicians was not strong enough so that the political parties needed to form a coalition cabinet, which paved the way for failure of party politics. Moreover, the source mentions that ‘that is the only way for a cabinet to be welcomed for the first time as the people’s true friend.’ It shows that the party politicians did not gain the support of Japanese, which caused the failure of party politics. Source B mentions that the political parties ‘lack the courage to carry out state policies, and completely neglect the spiritual values that are essential for the ascendancy of the Yamato people.’ Moreover, the source mentions ‘they are wholly preoccupied with their selfish pursuit of political power and material wealth’. It shows that the rule of political parties failed to strengthen Japan and caused the corruption, which caused the failure of party politics. From my own knowledge, the political parties fail to solve the economic problem. The Great Depression caused serious economic destruction to Japanese economy in 1929. For example, total export decreased by 31.6% in 1930 and 3 million Japanese became unemployed in 1931. The people were discontented that the government failed to solve the economic problem. Therefore, they turned to support the militarists because they believed that the foreign expansion could solve the economic problem, which caused the failure of party politics.</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Subject B: Military I would turn to discuss the importance of military now. Source A mentions that the political parties should ‘bravely confront unreasonable opposition’ from military. It shows that the military would oppose the governance of political parties unreasonably. Therefore, it made the governance of political parties more difficult and caused the failure of party politics. Moreover, from Source B, the Cherry Blossom Society formed by military mentions that the political parties would ‘reduce the size of the army’ and proposed to ‘wash out the bowels of these completely immoral politicians.’ It shows that the military were dissatisfied with the rule of political parties and organized assassinations which caused the failure of political parties.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p130"><div class="pagenum">Page 130</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) From my own knowledge, some extreme nationalists promoted the idea of foreign expansion. For example, Kita Ikki (北一輝) articulated An Outline Plan for the Reorganization of Japan to propose adopting foreign expansion under the leadership of the Emperor. It caused the rise of militarism and failure of party politics. Moreover, the military organized assassinations to seize the political power and threaten the rule of political parties such as the May 15 Incident (五一五事件). Therefore, it caused the failure of party politics. Comparison In comparison, a strong cabinet could suppress the confrontation of military. However, political parties failed to consolidate its power and suppress the rise of military, which directly caused the rise of militarism and failure of party politics. Moreover, political parties failed to solve political, economic and diplomatic problems in early 1930s, which made the Japanese and military dissatisfied and weakened the rule of political parties. It directly caused the failure of party politics. Therefore, party politicians was more responsible. Marking:</p></div><div class="figure"><img src="../images/dbq_p130_1271.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p130_1272.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p131"><div class="pagenum">Page 131</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p131_1282.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_132"><h3>HKDSE 2013 Q.2</h3></div><div class="page" id="dbq_p132"><div class="pagenum">Page 132</div><div class="dbqmeta"><span>📅 DBQ Year: <b>1951</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Study Sources C and D. SOURCE C The following extract is adapted from an editorial published in The Asahi Shimbun, a Japanese newspaper, in 1951. Since the end of the War we have lived with General MacArthur. For the Japanese people, the highest leader of the Allied forces occupying Japan is General MacArthur, and we think our relationship with the General will continue until the signing of a peace treaty. Whatever the reasons for his dismissal might have been, the Japanese people will regard General MacArthur’s departure from his position as commander to be most regrettable. At a time when the Japanese people faced an unprecedented defeat in war and when they were in a state of total collapse, it was General MacArthur who taught us democracy and peace, and who gently led the Japanese people down a bright road. It was also General MacArthur-who, like a father delighted to watch his children grow, happily watched the Japanese people, his one-time enemies, march forward on the road to democracy, and who continued to encourage them all along. SOURCE D The following passage was adapted from a history book about the Allied Occupation of Japan (1945-52), published in 1983. The Allied Occupation was vastly significant in some ways…It was significant in speeding up some of the changes that occurred in postwar Japan. It was also significant in establishing certain detailed aspects of the Japanese system which still linger on. But it was far less significant than is often assumed in creating the generally pacifistic, world trading, affluent, homogeneous, culturally mass-oriented Japan we find today. This Japan is much more the result of Japanese skills and past experience together with general world conditions than it is the product of any specific American planning during or since the Occupation. HKDSE 2013 Q.2</p></div></div><div class="page" id="dbq_p133"><div class="pagenum">Page 133</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) What role did MacArthur play in Japan during the Occupation period? Support your answer with one clue from Source C.                           (2 marks) (b) Do Sources C and D share the same view regarding the importance of the Japanese themselves in Japan’s post-war reconstruction? Explain your answer with reference to Sources C and D.                                     (4 marks) (c) ‘After the Second World War, Japan developed into an Asian power primarily because of the foundation laid down during the Occupation Period.’ Comment on the validity of this statement with reference to Sources C and D, and using your own knowledge.                                                    (7 marks)</p></div></div><div class="page" id="dbq_p134"><div class="pagenum">Page 134</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Answer</th>
+    <th>According to Source C, MacArthur was a leader in the Occupation period.</th>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>Clue + Explain</th>
+    <th>Source C indicates that MacArthur taught Japanese ‘democracy and peace’ and ‘continued to encourage them all along’. ‘Them’ refer to Japanese. It reflects that MacArthur was a leader to lead Japanese to democratic road.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Do Sources C and D share the same view regarding the importance of the Japanese themselves in Japan’s post-war reconstruction? Explain your answer with reference to Sources C and D. (4 marks)</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Answer</strong></td>
+    <td>Sources C and D do not share the same view regarding the importance of the Japanese themselves in Japan’s post-war reconstruction. Source C thinks that leader of Allies was more important, but Source D thinks Japanese was more important.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Source C view</strong></td>
+    <td>From Source C, the Allies especially MacArthur played a more important role than Japanese. It indicates that they were the leader to teach Japan ‘democracy and peace’ and like a ‘father’ to lead Japanese in achieving democracy. The author described MacArthur as a father and Japanese as the son. Moreover, MacArthur taught Japanese many things. It shows that MacArthur played a more important role than Japanese.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Source D view</strong></td>
+    <td>From Source D, Japanese are more important. It indicates that the economic success was the ‘result of Japanese skills and past experience together’, but not the ‘American planning during or since Occupation’. Therefore, he thinks that the contribution of Allies was less important than Japanese.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p135"><div class="pagenum">Page 135</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>your own knowledge. (7 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>agree with this statement.</strong></td>
+    <td></td>
+  </tr>
+</table>
+<p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (c) ‘After the Second World War, Japan developed into an Asian power primarily because of the foundation laid down during the Occupation Period.’ Comment on the validity of this statement with reference to Sources C and D, and using your own knowledge.                                          (7 marks)</p>
+<h5 class="sub-header">I agree with this statement.</h5>
+<p class="prose">Importance of foreign factors (Factor A) Firstly, I will explain the importance of the foundation laid down during the Occupation Period. From Source C, it indicates that MacArthur taught Japanese ‘democracy and peace’ and ‘continued to encourage them all along’. It reflects that the Allies established a democratic system, which lea Japan ‘a bright road’ and promoted the economic development. From Source D, in also indicates that the Allies’ contribution was obvious such as ‘establishing detailed aspects of Japanese system’ and made Japanese become ‘pacifistic’. The Japanese system created a more stable political environment for Japan to focus on economic development. From my own knowledge, the US also had other contributions in building Japan as Asian power. For example, the US formulated the Nine Economic Principles which established a balanced budget and stabilized the Yen to assist the economic recovery. Besides, the San Francisco Peace Treaty (1951) made Japan export more industrial products to the Southeast Asian market. Besides, the Japan-US security treaty reduced Japanese military spending and enabled Japan invest more resource to develop economy after 1952. Other factors (internal factors) importance &amp; Comparison Apart from foreign factors, internal factors also affected Japanese economic development. Japanese also contributed to development of an Asian power. Source D indicates that it is ‘the result of Japanese skills and past experience’. It shows that the industrial skills of the Japanese established in the WWII enabled the Japanese used the skills to promote post-war economic industrial development and realized rapid economic growth. In comparison, the foundation of the SCAP is more important. Japanese only played an assistant role. The impact is indirect. Outstanding Japanese characters had to be led by a successful policy to make the economic development successful. The successful economic recovery and rapid growth was mainly led by the policies adopted in the Occupation period. Therefore, it is more important.</p></div></div><div class="page" id="dbq_p136"><div class="pagenum">Page 136</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) From my own knowledge, successful policies of Japanese government promoted post-war economic development. Firstly, the Ministry of International Trade and Industry (MITI) was established to formulate an export-oriented economic direction. Secondly, Japanese government set up many 5-year plans to unite the people and promote economic development such as the Five-Year Plan of Economic Independence (1955) and the Income Doubling Plan (1960). In comparison, the successful policies were based on the successful foundation established in the Occupation period and economic aid by the US. For example, the economic reforms of the SCAP recovered the Japanese economy quicky from destruction of the WWII. Moreover, the Japan-US security treaty reduced Japanese military spending and enabled Japan invest more resource to develop economy after 1952. Therefore, the foundation of the Occupation period was more important.</p></div></div><div class="page" id="dbq_p137"><div class="pagenum">Page 137</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p137_1332.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p137_1333.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p137_1334.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p138"><div class="pagenum">Page 138</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample</p></div><div class="figure"><img src="../images/dbq_p138_1344.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p138_1345.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p139"><div class="pagenum">Page 139</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p139_1355.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_140"><h3>HKDSE 2015 Q.3</h3></div><div class="page" id="dbq_p140"><div class="pagenum">Page 140</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2015</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Study Source E. SOURCE E The following are the lyrics of Moving Forward with Time, a company song of Matsushita Electric Industrial Company Limited, which produced brands such as National, after the Second World War. Matsushita, renamed Panasonic in 2008, is a Japanese multinational electronics corporation. Let’s now advance Let’s work to exhaustion to revitalize the new Japan Today with heartening smiles With high moral we gather together again, Matsushita Ah~ Since its founding Matsushita has been moving forward with time Bringing the happiness of using electric devices to this generation and its people We’re proud of ourselves For upholding the traditional noble aspirations, Matsushita Arise! The age of leaping forward has come Hold high the trademark of National Let’s go across the oceans and on the way turn sand into tower Unity is strength, Matsushita (a) What was Matsushita’s dream for Japan? Explain your answer with one relevant clue from Source E.                                             (3 marks) (b) ‘Japan’s economic development after the Second World War up to the 1980s was primarily influenced by internal factors.’ Do you agree? Explain your answer with reference to Source E and using your own knowledge. (Source: 3 marks; own knowledge: 5 marks) HKDSE 2015 Q.3</p></div></div><div class="page" id="dbq_p141"><div class="pagenum">Page 141</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>relevant clue from Source E. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td></td>
+    <td>Matsushita’s dream for Japan was to speed up the Japanese economic recovery.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th>According to Source E, the lyrics states that ‘Let’s work to exhaustion to revitalize the new Japan’. Japanese economic development was destroyed after the WWII. It reflects that Matsushita wanted to help Japan to recover from the economic destruction of the WWII.</th>
+  </tr>
+</table>
+<p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Suggested Answer (a) What was Matsushita’s dream for Japan? Explain your answer with one relevant clue from Source E.                                (3 marks) recovery. + explain to revitalize the new Japan’. Japanese economic development was destroyed after the WWII. It reflects that Matsushita wanted to help Japan to recover from the economic destruction of the WWII. (b) ‘Japan’s economic development after the Second World War up to the 1980s was primarily influenced by internal factors.’ Do you agree? Explain your answer with reference to Source E and using your own knowledge. (Source: 3 marks; own knowledge: 5 marks)</p>
+<h5 class="sub-header">I do not agree with this statement.</h5>
+<p class="prose">Importance of domestic factors (Factor A) Firstly, I will explain the importance of internal factors first. From Source E, the company song of Matsushita states that ‘Matsushita has been moving forward with time’ and bringing ‘electric devices’ to the people. It reflects that the Japanese companies were able to grab the global chance to produce high-tech products, which stimulated the economic development.    //   The lyrics also stated that ‘Let’s work to exhaustion’ and ‘with high morale we gather together again’. It reflects that the Japanese employees were hard-working with high morale to speed up the economic recovery From my own knowledge, Japanese government adopted economic plans and participated in international organizations such as GATT. It successfully caused the rapid economic growth after the Occupation period. For example, it introduced the Income Doubling Program in 1960 which successfully increased Japanese income for 4 times in 1970 comparing to 1960. Importance of other factors (External factors) &amp; comparison Apart from internal factors, external factors also affected Japanese economic development. From my own knowledge, the foundation of the SCAP also stimulated the economic development. the US formulated the Nine Economic Principles which established a balanced</p></div></div><div class="page" id="dbq_p142"><div class="pagenum">Page 142</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) budget and stabilized the Yen to assist the economic recovery. Moreover, the Japan-US security treaty reduced the Japanese military spending and enabled Japan invest more resource to develop economy after 1952. In comparison, the successful policies were based on the successful foundation established in the Occupation period and economic aid by the US. For example, the economic reforms of the SCAP recovered the Japanese economy quicky from destruction of the WWII. Moreover, the Japan-US security treaty reduced Japanese military spending and enabled Japan invest more resource to develop economy after 1952. Therefore, the foundation of the Occupation period was more important.. From my own knowledge, favorable international circumstances was also beneficial to the economic development. Under the leadership of the US, the GATT was signed in 1947, which greatly boosted the global trade. The international trade tripled in 1950 and 1960s. Since Japanese economy was export-led focused, it provided chance for Japan to export the industrial products to other countries. Moreover, the special procurement of the Korean War also boosted the Japanese industrial development. In comparison, favorable international environment is more important. Favorable international environment enhanced the demand of international trade. Since Japanese economy was export-led, increase of global trade provided a golden chance for Japan to promote the economic development after the WWII. Moreover, the special procurement also enabled Japan recover from the economic destruction after the WWII quickly. Therefore, it is more important</p></div></div><div class="page" id="dbq_p143"><div class="pagenum">Page 143</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p143_1389.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p143_1390.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p144"><div class="pagenum">Page 144</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #1</p></div><div class="figure"><img src="../images/dbq_p144_1400.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p144_1401.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p145"><div class="pagenum">Page 145</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p145_1411.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p146"><div class="pagenum">Page 146</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p146_1421.png" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p147"><div class="pagenum">Page 147</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #2</p></div><div class="figure"><img src="../images/dbq_p147_1431.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p147_1432.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p148"><div class="pagenum">Page 148</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p148_1442.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p149"><div class="pagenum">Page 149</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p149_1452.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_150"><h3>DSE 2019 Q.2</h3></div><div class="page" id="dbq_p150"><div class="pagenum">Page 150</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2019</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE C The following is adapted from an article in a Japanese magazine published in 1956. ‘Post-war’ is really a convenient term. News magazines would use the word to carelessly summarize certain chaotic phenomena that may not be related to the Second World War. We should release ourselves from the ‘post-war’ consciousness quickly, focus on looking ahead to the future, and live on with the scar of defeat in war buried deep in our heart. In order to begin our next ten years, we cannot merely stick to the mentality of reviving the old Japan. This is especially obvious in handling our relationship with Korea. There are always people speaking with the tone of Seikanron* of the past. Not long ago, boasts like ‘Japan will not be defeated if it now launches military campaigns against Korea’ still came out of the Japanese Diet. Japan used to show off itself as a first-rate nation, a great power. Yet, apart from its military strength, it was nothing. After the war, the Japanese often depict themselves. However, there’s nothing bad about being a small country or third-rate country. For instance, small countries like the three northern European countries have established a high-quality standard of living that greatly surpasses ours. In this sense, the three northern European countries are indeed outstanding first-rate nations. The meaning of ‘small nation’ has changed. Therefore, we who have graduated from ‘post-war’ should accept the new meaning of small nation, and use it to grasp the new ideals for human wellbeing. Farewell, ancient illusory dreams! *Seikanron: a view during Japan’s Meiji period advocating the use of military force to open up Korea. DSE 2019 Q.2</p></div></div><div class="page" id="dbq_p151"><div class="pagenum">Page 151</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) SOURCE D The following is adapted from a speech made by the president of the International Olympic Committee shortly before the opening of the 1964 Tokyo Olympic Games. The 1964 Games were the first Olympics held in Asia. Many sports venues built for the 1964 Olympic Games remain in use today. Next Saturday, in the National Stadium in Meiji Olympic Park, the 1964 Olympic Games will open. No finer facilities have ever been offered than those provided by our Japanese friends. The Governor of Tokyo has estimated that preparatory expenditure will probably exceed three billion US dollars. The program of civic improvements of the Municipality for the next ten years has been advanced and huge sums have been spent in the construction of new hotels and other private buildings. Thus, citizens of Tokyo will enjoy living in a much more attractive and efficient city after the Games. Why are Japanese hosts interested in the Olympics and to warrant expenditure of over three billion US dollars? It is the same reason that led bomb-shattered London, world capital, even before the damage was repaired to undertake the 1948 Olympic Game as its first major project after the close of the disastrous World War. The Olympic Games have become and are generally recognized as the greatest of all international events. Olympic cities are set apart with a certain prestige that can be gained no other way and that is why at times there have been as many as seventeen submitting invitations to stage the Games despite the trouble and expense involved. (a) Conclude from Source C one problem that might have hindered Japan’s development. Explain your answer with reference to Source.             (3 marks) (b) Do you think that the author of Source C would have agreed to Japan&#x27;s hosting the Olympic Games, as mentioned in Source D? Explain your answer with reference to Sources C and D.                                               (4 marks) (c) How important was the domestic factor in bringing about Japan&#x27;s economic miracle? Explain your answer with reference to Sources C and D and using your own knowledge concerning Japan&#x27;s historical development in the period 1945-80. (8 marks)</p></div></div><div class="page" id="dbq_p152"><div class="pagenum">Page 152</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>2. Clue</th>
+    <th></th>
+    <th>Source C mentions that ‘In order to begin our next ten years, we cannot merely stick to the mentality of reviving the old Japan’ and ‘There are always people speaking with the tone of Seikanron* of the past.’</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Explain</strong></td>
+    <td></td>
+    <td>It reflects that the author thinks that Japanese should give up the thought of restoring the old Japan and militarism (Invasion to Korea) and overcome the difficulties in the future to accelerate the development of Japan. Therefore, this thought will hinder the development of Japan.</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Do you think that the author of Source C would have agreed to Japan's hosting the Olympic Games, as mentioned in Source D? Explain your answer with reference to Sources C and D. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>with reference to Sources C and D. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. View of Source D</th>
+    <th>Source D mentions that the reasons of hosting the Games is like London, ‘as its first major project after the close of the disastrous World War’. Moreover, he mentions that ‘citizens of Tokyo will enjoy living in a much more attractive and efficient city after the Games’. It shows that hosting Olympic Games can be seen as a way for rise of Japan after WWII and brought many opportunities to Japan.</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>3. Reply from Source C</strong></td>
+    <td>At the same time, Source C author mentions that “we should release ourselves from the ‘post-war’ consciousness quickly” and ‘live on with the scar of defeat in war buried deep in our heart’. It shows that he thinks Japan should forget the defeat of WWII and grab different opportunities to develop after WWII for a better future. Therefore, he will agree with the hosting.</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p153"><div class="pagenum">Page 153</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>(8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>To small extent domestic factor was important in bringing about Japan’s economic miracle in 1945 – 80. Importance of domestic factors (Factor A) I will explain the importance of domestic factors first. Source C mentions that “we should release ourselves from the ‘post-war’ consciousness quickly”, ‘live on with the scar of defeat in war buried deep in our heart’ and ‘cannot merely stick to the mentality of reviving the old Japan.’ It shows that the Japanese abandoned the idea of militarism and focused on developing more opportunities after WWII, which therefore created economic miracle. Source D mentions that Japanese government ‘the program of civic improvements of the Municipality for the next ten years has been advanced’ and ‘citizens of Tokyo will enjoy living in a much more attractive and efficient city after the Games.’ It shows that the government successfully grabbed the opportunities, hosted Olympic Games for cities construction, which accelerated the development of Japanese cities after WWII. From my own knowledge, Japanese corporations had transformed to produce high-technology electronic products in 1970s such as Radio, Television, Calculators, automatic cameras. Moreover, they launched a movement of Quality control to enhance the quality of the products by special department and division of labor. The Japanese technological products therefore were able to export to European and American market and created economic miracle. Importance of other factors (external factors) and comparison Apart from domestic factors, external factors also caused the economic miracle. From my own knowledge, the foundation of the SCAP also stimulated economic development. the US formulated the Nine Economic Principles which established a balanced budget and stabilized the Yen to assist the economic recovery. Moreover, the Japan-US security treaty reduced the Japanese military spending and enabled Japan invest more resource to develop economy after 1952. In comparison, the successful policies were based on the successful foundation established in the Occupation period and economic aid by the US. For example, the economic reforms of the SCAP recovered the Japanese economy quicky from destruction of the WWII. Moreover, the Japan-US security treaty reduced Japanese military spending and enabled Japan invest more</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p154"><div class="pagenum">Page 154</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) resource to develop economy after 1952. Therefore, the foundation of the Occupation period was more important.. From my own knowledge, favorable international circumstances were also beneficial to economic development. Under the leadership of the US, the GATT was signed in 1947, which greatly boosted global trade. The international trade tripled in 1950 and 1960s. Since Japanese economy was export-led focused, it provided chance for Japan to export the industrial products to other countries. Moreover, the special procurement of the Korean War also boosted the Japanese industrial development. In comparison, a favorable international environment is more important. The favorable international environment enhanced the demand of international trade. Since Japanese economy was export-led, increase of global trade provided a golden chance for Japan to promote the economic development after the WWII. Moreover, the special procurement also enabled Japan recover from the economic destruction after the WWII quickly. Therefore, it is more important</p></div></div><div class="page" id="dbq_p155"><div class="pagenum">Page 155</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Marking:</p></div><div class="figure"><img src="../images/dbq_p155_1502.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p156"><div class="pagenum">Page 156</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #1: 15/15</p></div><div class="figure"><img src="../images/dbq_p156_1512.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p156_1513.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p157"><div class="pagenum">Page 157</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p157_1523.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p158"><div class="pagenum">Page 158</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p158_1533.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p159"><div class="pagenum">Page 159</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p159_1543.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p160"><div class="pagenum">Page 160</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples (2): 13/15</p></div><div class="figure"><img src="../images/dbq_p160_1553.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p160_1554.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p161"><div class="pagenum">Page 161</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p161_1564.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p162"><div class="pagenum">Page 162</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p162_1574.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p163"><div class="pagenum">Page 163</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p163_1584.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p164"><div class="pagenum">Page 164</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p164_1594.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p165"><div class="pagenum">Page 165</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Samples #3</p></div><div class="figure"><img src="../images/dbq_p165_1604.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p165_1605.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p166"><div class="pagenum">Page 166</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p166_1615.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p167"><div class="pagenum">Page 167</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p167_1625.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p168"><div class="pagenum">Page 168</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p168_1635.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p169"><div class="pagenum">Page 169</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p169_1645.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_170"><h3>DSE 2022 Q.1</h3></div><div class="page" id="dbq_p170"><div class="pagenum">Page 170</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2022</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Japan in the first half of the 20th century Study Sources A and B SOURCE A The following is adapted from a French postcard about the Russo-Japanese War (1904-05). DSE 2022 Q.1</p></div><div class="figure"><img src="../images/dbq_p170_1655.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p171"><div class="pagenum">Page 171</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>Grade Subjects</th>
+    <th>First Year Second Year Third Year Fourth Year Firth Year Sixth Year</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Weekly subject hours</strong></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Morals</strong></td>
+    <td>2 2 2 2 2 2</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Japanese language</strong></td>
+    <td>10 12 12 12 9 9</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Arithmetic</strong></td>
+    <td>5 5 6 6 4 4</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Japanese History</strong></td>
+    <td>- - - - 2 2</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Geography</strong></td>
+    <td>- - - - 2 2</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Science</strong></td>
+    <td>- - - 2 2 2</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Drawing</strong></td>
+    <td>- - 1 1 Boys 2 Girls 1 Boys 2 Girls 1</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Singing</strong></td>
+    <td>4 4 1 1 2 2</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Physical training</strong></td>
+    <td>3 3 3 3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Sewing (for girls)</strong></td>
+    <td>- - - Girls 2 Girls 3 Girls 3</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Total</strong></td>
+    <td>21 23 25 Boys 27 Girls 29 Boys 28 Girls 30 Boys 28 Girls 30</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(a) What was the role played by the USA in the Russo-Japanese War as shown in the postcard? Explain your answer with reference to Source A. (3 marks) (b) Identify two characteristics of Japan’s elementary education in the early 20th century. Explain your answer with reference to Source B. (4 marks) (c) ‘Japan could be regarded as a strong and westernized country in the period 1900-26.’ Do you agree with this statement? Explain your answer with reference to Sources A and B and using your own knowledge. (8 marks)</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p172"><div class="pagenum">Page 172</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>Yes</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>the postcard? Explain your answer with reference to Source A. (3 marks)</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1.Answer</strong></td>
+    <td></td>
+    <td>The role of the USA in the Russo-Japanese War was a mediator.</td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + explain</th>
+    <th></th>
+    <th>Firstly, the USA stood in the middle between Japan and Russia and persuaded them to drop the weapons and stop the fight. Moreover, Roosevelt said ‘Enough !’ It shows that the USA was mediating the conflicts between Japan and Russia and wanted to achieve ‘pax’ (peace). Therefore, the USA was a mediator.</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) Identify two characteristics of Japan’s elementary education in the early 20th century. Explain your answer with reference to Source B. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>century. Explain your answer with reference to Source B. (4 marks)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. 1st cha + clue + explain</strong></td>
+    <td></td>
+    <td>The first characteristic is co-existence of traditional Japanese and Western subjects. The source mentions that the Japanese students need to study the traditional Japanese subjects such as ‘Japanese language’ and ‘Japanese history’. Moreover, the student needs to study Western subjects such as ‘Geography’ and ‘Science’. Therefore, the Japanese students need to study Japanese and Western subjects at the same time. The characteristic is co-existence of traditional Japanese and Western subjects.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>2. 2nd cha + clue + explain</strong></td>
+    <td></td>
+    <td>The second characteristic is equal study opportunity for boys and girls. The source mentions that the weekly subject hours of boys and girls in fourth, fifth and sixth year are 27 and 29, 28 and 30 and 28 and 30 respectively. It shows that boys and girls had similar subject hours and equal study opportunity.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p173"><div class="pagenum">Page 173</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>to Sources A and B and using your own knowledge. (8 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>I agree with the statement. Subject A: Japan was regarded as a strong country I would explain why Japan was regarded as a strong country first. From source A, the Japanese in the cartoon was physically abled while the Russian lost one lag and arm. Moreover, the casualties of Russia were much higher than Japanese. It shows that Japanese military power was stronger than Russia in the Russo-Japanese War. Therefore, Japan had strong military power. From my own knowledge, Japan was an economic power. Japan implemented the industrial revolution (產業革命) to promote the industrialization. The rapid industrial growth accelerated development of infrastructure. Japan had constructed 3,400 miles railways, which laid down a solid foundation to the economic development. Therefore, Japan became an economic power. From my own knowledge, Japanese international status was high, which shows that Japan was a strong country. Firstly, Japan formed the Anglo-Japanese alliance in 1902 which shows that Japan is an important ally of Britain in Asia. Moreover, Japan became one of the four permanent members in the League of Nations in 1920 with Britain, France and Italy. Therefore, Japan was a strong country. Subject B: Japan was regarded as a westernized country After that, I would explain why Japan was a westernized country. From source B, the Japanese students need to study Western subjects such as ‘Geography’ and ‘Science’. It shows that the school would teach Western knowledge which shaped Japan to a westernized country. // Besides, the source mentions that the weekly subject hours of boys and girls in fourth, fifth and sixth year are 27 and 29, 28 and 30 and 28 and 30 respectively. It shows that boys and girls also had equal study opportunities. It shows that Japan was influenced by gender equality idea, and it is a westernized country. From my own knowledge, Japan learned from the Western countries to adopt constitution such as passing the ‘Meiji constitution’. Moreover, Japan implemented party politics in 1918. Hara Takashi (原敬) was appointed as Prime Minister. Moreover, Japan also promoted democratic development. For example, ‘General Election Law’ was passed in 1925. All males aged 25 or above had the power to vote. It shows that the political system and development became more westernized.</strong></td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p174"><div class="pagenum">Page 174</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) From my own knowledge, the Japanese military development was westernized. Japan implemented military reforms by following Germany’s army model and Britain’s naval model. Therefore, Japan successfully established a modernized and powerful army, which greatly strengthened the military power of Japan. It shows that the Japanese military development was westernized.</p></div></div><div class="page" id="dbq_p175"><div class="pagenum">Page 175</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #1: 14/15</p></div><div class="figure"><img src="../images/dbq_p175_1697.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p175_1698.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p176"><div class="pagenum">Page 176</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p176_1708.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p177"><div class="pagenum">Page 177</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p177_1718.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p178"><div class="pagenum">Page 178</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p178_1728.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p179"><div class="pagenum">Page 179</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p179_1738.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p180"><div class="pagenum">Page 180</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: 14/15</p></div><div class="figure"><img src="../images/dbq_p180_1748.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p180_1749.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p181"><div class="pagenum">Page 181</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p181_1759.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p182"><div class="pagenum">Page 182</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p182_1769.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p182_1770.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="subtopic" id="sub_dbq_183"><h3>DSE 2023 Q.2</h3></div><div class="page" id="dbq_p183"><div class="pagenum">Page 183</div><div class="dbqmeta"><span>📅 DBQ Year: <b>2023</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th>1966</th>
+    <th>1969</th>
+    <th>1972</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Exports</strong></td>
+    <td>9,776</td>
+    <td>15,990</td>
+    <td>29,088</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports</strong></td>
+    <td>9,523</td>
+    <td>15,023</td>
+    <td>23,863</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Exports</strong></td>
+    <td>10,982</td>
+    <td>15,194</td>
+    <td>26,449</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports</strong></td>
+    <td>11,859</td>
+    <td>17,371</td>
+    <td>26,999</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Exports</strong></td>
+    <td>20,157</td>
+    <td>28,852</td>
+    <td>46,737</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports</strong></td>
+    <td>18,167</td>
+    <td>24,876</td>
+    <td>40,378</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Exports</strong></td>
+    <td>14,770</td>
+    <td>17,645</td>
+    <td>23,985</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports</strong></td>
+    <td>16,663</td>
+    <td>19,961</td>
+    <td>27,661</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Exports</strong></td>
+    <td>29,379</td>
+    <td>37,332</td>
+    <td>49,199</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Imports</strong></td>
+    <td>27,745</td>
+    <td>38,312</td>
+    <td>58,852</td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p184"><div class="pagenum">Page 184</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>3</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (a) According to the data of imports and exports shown in Source C, describe the trade performance of Japan from 1966 to 1972 in comparison to any two other countries listed. Cite relevant data from Source C to support your answer.          (3 marks) (b) According to Source D, identify two problems faced by Japan in terms of its economic development in the late 20th century and explain your answer.   (4 marks) (c) ‘Japan’s economy was progressing well from the mid-1960s to the end of the 1990s.’ To what extent do you agree with this statement? Explain your answer with reference to Sources C and D and using your own knowledge.           (8 marks)</p></div></div><div class="page" id="dbq_p185"><div class="pagenum">Page 185</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>2</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th></th>
+    <th></th>
+    <th>(3 marks)</th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>1. Answer</strong></td>
+    <td>Growth of Japanese trade was rapider than Britain and France.</td>
+    <td></td>
+  </tr>
+</table>
+<table class="datatable">
+  <tr>
+    <th>2. Clue + Explain</th>
+    <th>Firstly, Japanese export increased by 198% from 9,776 million US dollars in 1966 to 29,088 in 1972. Moreover, Japanese import increased by 151% from 9,523 million US dollars in 1966 to 23,863 in 1972. // Oppositely, growth of British and French trade was slower than Japan. For example, British and French export only increased by 63% and 140% in 1966 to 1972. Their import only increased by 66% and 127%. It shows that growth of Japanese export and import was more than Britain and France. Therefore, growth of Japanese trade was rapider than other countries.</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>(b) According to Source D, identify two problems faced by Japan in terms of its economic development in the late 20th century and explain your answer. (4 marks)</strong></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>(4 marks)</td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Problem 1 + Clue + explain</strong></td>
+    <td>Firstly, innovative power weakened because technological development slowed down. The source mentions ‘drive for the lead in many key technologies has temporarily stalled’. It shows that the Japanese technological development slowed down in the 1990s, which weakened the innovation and slowed down the economic development.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td class="rowlabel"><strong>Problem 2 + Clue + explain</strong></td>
+    <td>Secondly, competition from other countries intensified. The source mentions ‘South Korea and other newly industrializing Asian economies are mounting an even sterner challenge to Japan’s superior manufacturing’. It shows that industrial development of other Asian countries became more mature, which weakened the industrial advantage of Japan. Therefore, it slowed down the economic development.</td>
+    <td></td>
+  </tr>
+</table></div></div><div class="page" id="dbq_p186"><div class="pagenum">Page 186</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>1</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><table class="datatable">
+  <tr>
+    <th>with reference to Sources C and D and using your own knowledge. (8 marks)</th>
+  </tr>
+</table>
+<p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) (c) ‘Japan’s economy was progressing well from the mid-1960s to the end of the 1990s.’ To what extent do you agree with this statement? Explain your answer To large extent I agree. Subject A: Japanese economic growth Firstly, I would discuss the Japanese economic growth in the mid-1960s to the 1980s. From Source C, growth of Japanese trade was very rapid. It promoted Japanese economic development. Japanese export increased by 198% from 9,776 million US dollars in 1966 to 29,088 in 1972. Moreover, Japanese import increased by 151% from 9,523 million US dollars in 1966 to 23,863 in 1972. Japan exported many industrial products to other countries to boost the economic development in this period. From my own knowledge, Japan realized many economic booms in this period. For example, the Izanagi Boom (伊奘諾景氣) was realized in 1965 – 1970. The heavy industry and high technology industry further expanded such as ‘new three sacred regalia’(新三神器) (Car, Air-conditioner and Color TV). It greatly promoted economic development. Japan even became the third largest economic entity in the 1970s and became the second largest economic entity after that. From my own knowledge, foreign investment of Japanese corporations also promoted Japanese economic development. For example, Mitsubishi Estate (三菱地所) bought the Rockefeller Center in New York (紐約的洛克菲勒中心) in 1989. The economic prosperity also boosted the stock price. By the end of 1989, the Nikkei stock Index (日經 股票指數) tripled from 1986 to 1989. Subject B: Stall of Japanese economy However, Japanese economic development stalled in the 1990s. From Source D, it mentions ‘drive for the lead in many key technologies has temporarily stalled’ and ‘growing competitiveness of its East Asian neighbors’. It shows that Japanese innovative power weakened in the 1990s and faced more intense competition in the 1990s. It hindered the economic and industrial development in the 1990s. From my own knowledge, the price of assets dropped significantly due to the burst of Economic Bubble and increase of interest rate in late 1980. It finally affected the real economy. Japanese economy turned to decline in 1990s.    //   The Nikkei stock Index also fell from nearly 40,000 in 1989 to 20,000 in 1990 and 14,000 in 1992.</p></div></div><div class="page" id="dbq_p187"><div class="pagenum">Page 187</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) Comparison From my own knowledge, in comparison, Japanese economy was progressing well to large extent. In terms of duration, Japanese economy was continuously growing after the WWII till the 1980s. Japanese economy only stalled in the 1990s. Therefore, the progressing period was much longer.   //   Moreover, although Japan experienced a ‘lost decade’ in the 1990s, she kept the position of a second largest economic entity. It shows that the economic problem was not very serious. Therefore, to large extent I agree. 5** Sample #1: 13/15</p></div><div class="figure"><img src="../images/dbq_p187_1812.png" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p187_1813.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p188"><div class="pagenum">Page 188</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p188_1823.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p189"><div class="pagenum">Page 189</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p189_1833.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p190"><div class="pagenum">Page 190</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p190_1843.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p190_1844.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p191"><div class="pagenum">Page 191</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #2: 12/15</p></div><div class="figure"><img src="../images/dbq_p191_1854.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p191_1855.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p192"><div class="pagenum">Page 192</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p192_1865.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p193"><div class="pagenum">Page 193</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p193_1875.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p194"><div class="pagenum">Page 194</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p194_1885.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p194_1886.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p195"><div class="pagenum">Page 195</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25) 5** Sample #3: 13/15</p></div><div class="figure"><img src="../images/dbq_p195_1896.jpeg" loading="lazy" alt="Figure" class="zoomable"></div><div class="figure"><img src="../images/dbq_p195_1897.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p196"><div class="pagenum">Page 196</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p196_1907.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p197"><div class="pagenum">Page 197</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p197_1917.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p198"><div class="pagenum">Page 198</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p198_1927.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div><div class="page" id="dbq_p199"><div class="pagenum">Page 199</div><div class="dbqmeta"><span>📅 DBQ Year: <b>—</b></span><span>❓ Sub-questions: <b>—</b></span><span>✅ Suggested Answer: <b>See below</b></span></div><div class="ptext"><p class="prose">答題技巧．史例論據．配套．操練 一應俱全 | 23DSE 5**x19 5*x29 24DSE 5**x19 5*x59 Johnnyma History (Ver. 2024-25)</p></div><div class="figure"><img src="../images/dbq_p199_1937.jpeg" loading="lazy" alt="Figure" class="zoomable"></div></div></section>
+    <footer>DSE History Study Kit · Vol 7 Japan · DBQ Bank · Click images to zoom</footer>
+  </main>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var lb=document.createElement('div');lb.className='lightbox-overlay';
+  lb.innerHTML='<span class="lb-close">&times;</span><img src="" alt="enlarged"><div class="lb-hint">點擊空白關閉 · 拖動平移 · 滾輪縮放</div>';
+  document.body.appendChild(lb);
+  var img=lb.querySelector('img');
+  var hint=lb.querySelector('.lb-hint');
+  var scale=1.5, ox=0, oy=0, panning=false, sx=0, sy=0;
+  function render(){
+    var base=parseFloat(img.dataset.base||img.naturalWidth||300);
+    var w=base*scale;
+    img.style.width=w+'px';
+    img.style.transform='translate(calc(-50% + '+ox+'px), calc(-50% + '+oy+'px))';
+    hint.textContent='目前 '+scale.toFixed(1)+'×（點擊空白關閉 · 拖動平移 · 滾輪縮放）';
+  }
+  lb.addEventListener('mousedown',function(e){ if(e.target===img){panning=true;sx=e.clientX-ox;sy=e.clientY-oy;lb.style.cursor='grabbing';}});
+  window.addEventListener('mouseup',function(){panning=false;lb.style.cursor='grab';});
+  window.addEventListener('mousemove',function(e){ if(panning){ox=e.clientX-sx;oy=e.clientY-sy;render();}});
+  lb.addEventListener('wheel',function(e){e.preventDefault();scale+=(e.deltaY<0?0.2:-0.2);scale=Math.max(0.5,Math.min(6,scale));render();},{passive:false});
+  lb.addEventListener('click',function(e){ if(e.target!==img){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;}});
+  lb.querySelector('.lb-close').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;});
+  document.querySelectorAll('img.zoomable').forEach(function(z){
+    z.addEventListener('click',function(e){
+      e.stopPropagation();
+      var rect=z.getBoundingClientRect();
+      img.dataset.base=Math.round(rect.width);
+      scale=1.5; ox=0; oy=0;
+      img.src=z.src;
+      render();
+      lb.classList.add('active');
+    });
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){lb.classList.remove('active');img.style.transform='translate(-50%,-50%)';ox=0;oy=0;} });
+});
+</script>
+
+</body></html>

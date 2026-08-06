@@ -1,0 +1,87 @@
+{
+ "vol": "vol5",
+ "questions": [
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Political dev",
+   "q": "How far did Hong Kong develop towards democracy before 1997?",
+   "parts": [],
+   "a": "Limited: no full universal suffrage; appointed governors, partly elected LegCo from 1985/91, District Boards. Reform blocked by Beijing (1990s). 'consultative' rather than democratic."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Econ stages",
+   "q": "Source A on the entrepot period. What does it show?",
+   "parts": [
+    "(a) Main activity.",
+    "(b) Why it declined."
+   ],
+   "a": "(a) Re-export trade. (b) Declined after 1950s due to Korean War embargo / UN boycott on China."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Industrialisation",
+   "q": "Why did Hong Kong succeed as a manufacturing centre in the 1960s-70s?",
+   "parts": [],
+   "a": "Cheap labour, entrepreneurial refugees, free port, US/Vietnam-war procurement, textile exports to US/UK. Small government, export orientation."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "1997",
+   "q": "Source B (Sino-British Joint Declaration). What was agreed?",
+   "parts": [
+    "(a) Key term.",
+    "(b) Meaning of 'One Country Two Systems'."
+   ],
+   "a": "(a) HK returned to China 1997, high autonomy 50 yrs. (b) Capitalism/society unchanged under Chinese sovereignty."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Relationship",
+   "q": "How did Hong Kong's relationship with mainland China change 1900-2000?",
+   "parts": [],
+   "a": "1900-49: trading link; 1950s-70s: severed by embargo; 1980s-: reintegrated via investment/trade, 1997 handover. From separation to deep integration."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Social",
+   "q": "To what extent did social welfare develop in Hong Kong?",
+   "parts": [],
+   "a": "Late but real: public housing after 1953 fire, 1970s 'social welfare decade' (9-year education, medical). Initially minimal (laissez-faire), expanded under pressure."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Handover",
+   "q": "Source C on 1997 handover. Perspective?",
+   "parts": [
+    "(a) Whose?",
+    "(b) Tone."
+   ],
+   "a": "(a) Official/ceremonial. (b) Optimistic, emphasising stability; note propaganda tone."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Tertiary",
+   "q": "Why did Hong Kong shift to a service/tertiary economy by the 1980s?",
+   "parts": [],
+   "a": "Manufacturing moved to China (open policy), rise of finance/trade/logistics, financial hub status. Structural upgrade."
+  },
+  {
+   "type": "Paper 1 Source",
+   "topic": "Housing",
+   "q": "Source D on public housing. Usefulness?",
+   "parts": [
+    "(a) Use.",
+    "(b) Limit."
+   ],
+   "a": "(a) Shows state response to squatters. (b) May overstate generosity; cross-check with wait-times."
+  },
+  {
+   "type": "Paper 2 Essay",
+   "topic": "Identity",
+   "q": "How did a Hong Kong identity emerge in the late 20th c.?",
+   "parts": [],
+   "a": "Cantonese culture, local media, 'Hongkonger' self-view distinct from mainland, especially post-1980s. But identity remained layered (British/Chinese/local)."
+  }
+ ]
+}
